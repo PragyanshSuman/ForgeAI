@@ -2,37 +2,77 @@
   {
     "iteration": 0,
     "version": 0,
-    "score": 0.917,
+    "score": 0.85,
     "kept": true,
     "metrics": {
-      "overall_score": 0.917,
-      "passed": 22,
-      "failed": 2,
-      "groundedness": 0.958,
-      "correctness": 0.917,
+      "overall_score": 0.85,
+      "passed": 17,
+      "failed": 3,
+      "groundedness": 0.925,
+      "correctness": 0.867,
       "citation_accuracy": 1.0,
-      "refusal_accuracy": 0.958,
+      "refusal_accuracy": 0.9,
       "failure_categories": {
-        "prompt_defect": 1,
+        "wrong_refusal": 2,
         "hallucination": 1
       },
       "by_category": {
         "answerable": {
-          "total": 11,
-          "passed": 11,
-          "pass_rate": 1.0
+          "total": 9,
+          "passed": 7,
+          "pass_rate": 0.778
         },
         "edge": {
-          "total": 7,
+          "total": 6,
           "passed": 6,
-          "pass_rate": 0.857
+          "pass_rate": 1.0
         },
         "out_of_scope": {
+          "total": 5,
+          "passed": 4,
+          "pass_rate": 0.8
+        }
+      },
+      "suspect_cases": [],
+      "score_excluding_suspect": 0.85
+    }
+  },
+  {
+    "iteration": 1,
+    "version": 1,
+    "score": 0.8,
+    "kept": false,
+    "metrics": {
+      "overall_score": 0.8,
+      "passed": 16,
+      "failed": 4,
+      "groundedness": 0.95,
+      "correctness": 0.833,
+      "citation_accuracy": 1.0,
+      "refusal_accuracy": 0.85,
+      "failure_categories": {
+        "wrong_refusal": 3,
+        "hallucination": 1
+      },
+      "by_category": {
+        "answerable": {
+          "total": 9,
+          "passed": 7,
+          "pass_rate": 0.778
+        },
+        "edge": {
           "total": 6,
           "passed": 5,
           "pass_rate": 0.833
+        },
+        "out_of_scope": {
+          "total": 5,
+          "passed": 4,
+          "pass_rate": 0.8
         }
-      }
+      },
+      "suspect_cases": [],
+      "score_excluding_suspect": 0.8
     }
   }
 ]

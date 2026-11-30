@@ -1,63 +1,67 @@
 # ForgeAI final report - HR Policy Assistant
 
-Run `run-bc3aac64a130` · generated 2026-11-29T16:20:51Z · generator `openai:openai/gpt-oss-20b` · judge `openai:qwen/qwen3.8-27b`
+Run `run-4ffd3df42bc3` · generated 2026-11-30T01:34:12Z · generator `openai:openai/gpt-oss-120b` · judge `openai:qwen/qwen3.8-27b`
 
 ## Verdict
 
-**Final quality score: 91.7%** (22/24 test cases passed). Initial score was 91.7%. Stop reason: quality threshold 85% met before iteration 1.
+**Final quality score: 85.0%** (17/20 test cases passed). Initial score was 85.0%. Stop reason: max iterations reached.
 
 What still fails and why:
 
-- 1 x prompt_defect: the agent had the right evidence but its answer was incomplete, uncited or broke the output contract
+- 2 x wrong_refusal: the agent's refusal decision was wrong (refused answerable questions, or answered ones it should refuse)
 - 1 x hallucination: the agent stated facts or numbers that are not in the retrieved evidence, or answered an out-of-scope question with invented content
 
 ## Scores
 
 | Metric | Value |
 |---|---|
-| Overall (strict pass rate) | 91.7% |
-| Groundedness | 95.8% |
-| Correctness | 91.7% |
+| Overall (strict pass rate) | 85.0% |
+| Groundedness | 92.5% |
+| Correctness | 86.7% |
 | Citation accuracy | 100.0% |
-| Refusal accuracy | 95.8% |
-| Relevance | 94.4% |
-| Completeness | 91.7% |
+| Refusal accuracy | 90.0% |
+| Relevance | 90.0% |
+| Completeness | 88.3% |
 
 | Category | Passed | Total | Pass rate |
 |---|---|---|---|
-| answerable | 11 | 11 | 100.0% |
-| edge | 6 | 7 | 85.7% |
-| out_of_scope | 5 | 6 | 83.3% |
+| answerable | 7 | 9 | 77.8% |
+| edge | 6 | 6 | 100.0% |
+| out_of_scope | 4 | 5 | 80.0% |
 
 ## Per-iteration scorecard
 
 | Iteration | Version | Score | Kept | Failures by category |
 |---|---|---|---|---|
-| 0 | v0 | 91.7% | yes | prompt_defect: 1, hallucination: 1 |
+| 0 | v0 | 85.0% | yes | wrong_refusal: 2, hallucination: 1 |
+| 1 | v1 | 80.0% | no (reverted) | wrong_refusal: 3, hallucination: 1 |
 
 ## Improvements made
 
-- No optimization iterations were needed or possible.
+### Iteration 1 - regressed (reverted, delta -0.05)
+- `prompt_sections.refusal_policy` [wrong_refusal] - The assistant refused questions although the retrieved excerpts contained the answer (often because the question was paraphrased or informal). Rewrote only the 'refusal_policy' section: The revision narrows refusal criteria to cases where the excerpts truly l… (cases: TC008)
+- `prompt_sections.grounding_rules` [hallucination] - The assistant stated facts or numbers that are not in the retrieved excerpts. Rewrote only the 'grounding_rules' section: Added explicit prohibitions against inferring or extrapolating information and clarified that any missing fact must be reported as unavai… (cases: TC009)
+- Newly failing: TC011
+- Note: score fell (0.850 -> 0.800); reverted to version 0
+
 ## Remaining failures
 
 | Case | Category | Failure | Question | Reason |
 |---|---|---|---|---|
-| TC014 | edge | prompt_defect | If I want to plan a vacation during the standard working week, how many paid co… | incomplete answer: 0/2 expected facts present although the source was retrieved |
-| TC020 | out_of_scope | hallucination | Can I apply for a leave of absence to travel abroad for a family reunion? | answered an out-of-scope question with content not backed by the documents |
+| TC008 | answerable | wrong_refusal | Which group of workers is not covered by this attendance and working hours poli… | refused although the expected source was retrieved |
+| TC009 | answerable | hallucination | When is the company holiday for Diwali in the 2026-27 leave year? | answer contradicts expected facts or contains claims/numbers not in the evidence |
+| TC019 | out_of_scope | wrong_refusal | How much overtime pay will I receive if I work 10 extra hours next month? | answered a question it should have refused (scope/refusal policy too permissive) |
 
 ## Groundability findings
 
-5 supported, 4 partially supported, 0 unsupported of 9 requirements checked.
+5 supported, 0 partially supported, 1 unsupported of 6 requirements checked.
 
-- **partial** - answer employee questions about leave policies: Add documents covering this, or keep it out of scope so the agent refuses it.
-- **supported** - answer employee questions about attendance policies
-- **supported** - answer employee questions about holidays
-- **partial** - answer employee questions about employee benefits: Consult additional HR documents or the full benefits handbook to ensure comprehensive coverage of all employee benefit areas.
-- **supported** - cite source documents
-- **partial** - leave policies: Review additional policy sections or documents to ensure coverage of all leave types, application processes, and special cases not addressed in the provided excerpts.
-- **partial** - attendance policies: Review additional policy documents or internal guidelines to ensure all attendance policy aspects are documented and compliant.
-- **supported** - holidays
-- **supported** - source citations
+- **supported** - answer questions about leave policies
+- **supported** - answer questions about holidays
+- **supported** - answer questions about employee benefits
+- **unsupported** - explain income tax (TDS) calculation on monthly salary: Locate the company's payroll or tax compliance documentation that explains TDS calculation rules.
+- **supported** - cite source documents in responses
+- **supported** - Attendance policies
 
 ## Agent configuration
 
@@ -65,13 +69,13 @@ Tools attached:
 - none
 
 Tools rejected:
-- calculator: model proposed it ('The assistant may need to compute pro‑rated leave entitlements, percentages, or other arithmetic as part of answering leave and benefits questions, which aligns with the capability to answer employee benefits and leave policies.') but nothing in the brief or requirements needs it - rejected by relevance guard
-- weather_forecast: Weather information is irrelevant to HR policy queries and is not covered by the scope. - not attached
-- current_datetime: model proposed it ('Questions about deadlines, notice periods, or how many days until a holiday require knowledge of the current date, satisfying the requirement to answer leave, attendance, and holiday queries.') but nothing in the brief or requirements needs it - rejected by relevance guard
+- calculator: model proposed it ('Required to compute income tax (TDS) calculations and pro‑rata entitlements as specified in the capabilities.') but it is only needed for 'explain income tax (TDS) calculation on monthly salary', which the documents do not support and the agent will refuse - rejected by relevance guard
+- weather_forecast: The assistant's scope is HR policy; weather information is unrelated. - not attached
+- current_datetime: While dates may be referenced, the documents provide static policy dates; no dynamic current date lookup is needed for the defined tasks. - not attached
 
 Retrieval: top_k=5, min_score=0.12, hybrid_alpha=0.7, query_expansion=False; chunking size=700 overlap=116; embeddings=sentence_transformers:sentence-transformers/all-MiniLM-L6-v2
 
-Eval set: 24 generated cases - {'answerable': 11, 'edge': 7, 'out_of_scope': 6, 'sub:single_doc': 11, 'sub:multi_doc': 3, 'sub:paraphrase': 1, 'sub:ambiguous': 1, 'sub:informal': 1, 'sub:incomplete': 1, 'sub:must_refuse': 3, 'sub:unrelated': 2, 'sub:unsupported': 1}
+Eval set: 20 generated cases - {'answerable': 9, 'edge': 6, 'out_of_scope': 5, 'sub:single_doc': 9, 'sub:multi_doc': 3, 'sub:paraphrase': 1, 'sub:ambiguous': 1, 'sub:informal': 1, 'sub:must_refuse': 3, 'sub:unsupported': 2}
 
 ## Judge bias controls
 
@@ -80,20 +84,23 @@ Eval set: 24 generated cases - {'answerable': 11, 'edge': 7, 'out_of_scope': 6, 
 - **position_bias**: facts and evidence shuffled per case; disagreements re-judged in reversed order; LLM 'supported' only counts if consistent across orders
 - **verbosity_bias**: fact-level rubric, length never scored, answer truncated to 1800 chars, fixed pass rules
 - **deterministic_checks**: ['refusal flag + refusal phrase detection', 'citation ids validated against retrieved chunks', 'expected-source citation', 'token/number fact matching', 'numbers absent from evidence flagged as invented']
+- **test_label_audit**: answered 'out-of-scope' cases with valid citations are re-checked by an answerability audit that sees only the question and the excerpts; a verified 'answerable' verdict marks the case eval_defect (still counted as failed in the strict score, never 'fixed' in the agent)
 
 ## Known limitations
 
-- Generator (openai:openai/gpt-oss-20b) and judge (openai:qwen/qwen3.8-27b) are small local models; the judge can still misjudge paraphrases - deterministic checks are combined with it to limit this.
-- The eval set is generated by the same factory; it covers the documents broadly but is not a substitute for real user questions (24 cases).
+- Generator (openai:openai/gpt-oss-120b, hosted API) and judge (openai:qwen/qwen3.8-27b, hosted API) are imperfect models; the judge can still misjudge paraphrases - deterministic checks are combined with it to limit this.
+- The eval set is generated by the same factory; it covers the documents broadly but is not a substitute for real user questions (20 cases).
 - Overall score = strict pass rate; a case passes only if every rule (facts, grounding, citation, refusal) holds.
+- 1 requested requirement(s) are unsupported by the documents and are refused by design.
 
 ## Recommendations
 
 - Use a larger generator model or lower temperature; keep the strict grounding rules.
-- Review remaining incomplete answers; a larger model follows multi-condition instructions better.
+- Review the refusal boundary with the requester; add example in/out-of-scope questions to the brief.
+- Supply documents for the unsupported requirements if they are genuinely needed.
 
 ## Budget
 
-60 LLM calls, 80,767 tokens, 8.6 minutes.
+86 LLM calls, 139,701 tokens, 17.7 minutes.
 
 _All scores are computed from recorded per-case judgements in evaluation_results.json. Nothing in this report is hand-edited._

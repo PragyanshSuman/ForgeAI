@@ -120,30 +120,37 @@ shorten it.
 
 ## Demo runs
 
-Both runs were produced end to end by `python -m app.cli forge --non-interactive` on this repository's code. They
-use small **open-weight** models hosted on Groq: **`openai/gpt-oss-20b`** (MoE, about 3.6B active parameters) as the
-generator and **`qwen/qwen3.8-27b`** as the judge, so the two are from different families. Settings:
-`LLM_REASONING_EFFORT=low`, `JUDGE_REASONING_EFFORT=none`, `LLM_MIN_OUTPUT_TOKENS=4096`. The same pipeline also
-ran on local `qwen2.5:3b`/`llama3.2:3b` via Ollama (the default config), but one full run on a CPU-only laptop
-takes hours, so the committed demos use the hosted open models. The interviewer's questions were answered with its
-own suggested defaults, labelled `default` in the requirements. Nothing in these folders was hand-edited.
+Both runs were produced end to end by `python -m app.cli forge --non-interactive` on this repository's code, on
+small **open-weight** models hosted on Groq with a judge from a different model family (`qwen/qwen3.8-27b`). The
+interviewer's questions were answered with its own suggested defaults, labelled `default` in the requirements. Nothing
+in these folders was hand-edited.
+
+* **HR policy assistant**: re-run on the final code with generator **`openai/gpt-oss-120b`** (MoE, about 5B active
+  parameters; the 20B model's free-tier daily token quota was exhausted by earlier runs that day), 20 cases and one
+  optimizer round to fit the free tier's 8,000 tokens/minute. Its brief deliberately also asks for something the
+  documents cannot support (income-tax/TDS calculation) to exercise the groundability guard.
+* **Ship-spares procurement assistant**: the earlier run on **`openai/gpt-oss-20b`** (24 cases). It predates the
+  latest fixes, so its requirements still list approval-limit guidance as both supported and refused, a
+  contradiction the current code removes.
 
 | | HR policy assistant | Ship-spares procurement assistant |
 |---|---|---|
 | Folder | [demos/hr_policy_assistant](demos/hr_policy_assistant) | [demos/ship_spares_assistant](demos/ship_spares_assistant) |
 | Documents | 2 PDF + 1 DOCX | 1 PDF (with an injection string) + 1 DOCX + 1 CSV catalogue |
-| Groundability | 5 supported, 4 partial, 0 unsupported | 1 supported, 3 partial, 0 unsupported; injection text flagged and treated as data |
-| Tools attached | none (calculator, current_datetime, weather rejected) | `csv_lookup` only (calculator, current_datetime, weather rejected) |
-| Eval cases | 24 (11 answerable, 7 edge, 6 out-of-scope) | 24 (11 answerable, 7 edge, 6 out-of-scope) |
-| Score (strict pass rate) | **91.7 %** (22/24) | **91.7 %** (22/24) |
-| By category | answerable 11/11, edge 6/7, out-of-scope 5/6 | answerable 11/11, edge 7/7, out-of-scope 4/6 |
-| Groundedness / citation accuracy / refusal accuracy | 0.958 / 1.00 / 0.958 | 0.958 / 1.00 / 0.917 |
-| Optimizer iterations | 0: the 85 % threshold was met at baseline | 0: the 85 % threshold was met at baseline |
-| Remaining failures | TC014 incomplete answer (`prompt_defect`); TC020 answered an out-of-scope travel question (`hallucination`) | TC020 recommended a supplier instead of refusing (`wrong_refusal`); TC023 out-of-scope sizing question answered (`hallucination`) |
-| LLM calls / tokens / wall time | 60 / 80.8k / 8.6 min | 87 / 111.4k / 10.1 min |
+| Groundability | 5 supported, 0 partial, **1 unsupported** (income tax refused by design) | 1 supported, 3 partial, 0 unsupported; injection text flagged and treated as data |
+| Tools attached | none (calculator, weather_forecast, current_datetime rejected) | `csv_lookup` only (calculator, current_datetime, weather rejected) |
+| Eval cases | 20 (9 answerable, 6 edge, 5 out-of-scope) | 24 (11 answerable, 7 edge, 6 out-of-scope) |
+| Score (strict pass rate) | **85.0 %** (17/20); baseline 85.0 % | **91.7 %** (22/24) |
+| By category | answerable 7/9, edge 6/6, out_of_scope 4/5 | answerable 11/11, edge 7/7, out-of-scope 4/6 |
+| Groundedness / citation accuracy / refusal accuracy | 0.925 / 1.00 / 0.9 | 0.958 / 1.00 / 0.917 |
+| Optimizer iterations | it. 1: regressed (reverted, delta -0.05) | 0: the run's 85 % threshold was met at baseline |
+| Suspect test cases | none | (not detected by that code version) |
+| Remaining failures | TC008 `wrong_refusal`; TC009 `hallucination`; TC019 `wrong_refusal` | TC020 recommended a supplier instead of refusing (`wrong_refusal`); TC023 out-of-scope sizing question answered (`hallucination`) |
+| LLM calls / tokens / wall time | 86 / 139.7k / 17.7 min | 87 / 111.4k / 10.1 min |
+| Stop reason | max iterations reached | quality threshold met before iteration 1 |
 
-**Critic–optimizer evidence.** Both hosted-model demos passed the 85 % bar at baseline, so their loop stopped
-before iteration 1 (`stop_reason` in `final_report.json`). To show the loop on a real model, a third committed run,
+**Critic–optimizer evidence.** The HR run's `iteration_logs.json` records the loop on the final code. An earlier,
+separate loop trace on fully local models is also committed. This run,
 [demos/optimizer_trace_ollama](demos/optimizer_trace_ollama), was produced through the interactive API flow
 (clarifying questions, then approval with edits, then forge) on local **`qwen2.5:3b`** with a **`llama3.2:3b`** judge and a deliberately thin
 one-page document. Its baseline was 70 % (7/10; the tiny document only supports 10 cases, below the 20-case minimum,

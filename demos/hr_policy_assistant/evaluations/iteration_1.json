@@ -1,0 +1,1940 @@
+{
+  "iteration": 1,
+  "definition_version": 1,
+  "results": [
+    {
+      "case_id": "TC001",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "If I am a Grade G3 employee and work 10 hours in a single day, am I entitled to overtime pay and what rate applies?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Yes. As a Grade G3 employee, you are eligible for overtime pay when you work more than 9 hours in a day. The overtime is paid at twice the hourly basic rate, provided the overtime is pre‑approved by the department head.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C5",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.7693,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.363,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3513,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          },
+          {
+            "chunk_id": "C2",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3464,
+            "text": "Operations 24x7 desk works in three rotating shifts as published in the monthly roster.\n\n3. Flexible Working Hours Employees may choose a start time between 8:…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.335,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 56.03
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day",
+            "deterministic_support": 0.8,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "Overtime is paid at twice the hourly basic rate",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC002",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "How long do I have to use a compensatory off day earned by working on a company holiday?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Compensatory off must be used within 60 days of being earned, otherwise it lapses.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C5",
+            "valid": true
+          },
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C6",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6817,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5932,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.5433,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.481,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C7",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.4752,
+            "text": "Corallis Marine Services - Holidays and Employee Benefits\nGuide 2026-27\nDocument HR-GDE-011 | Version 1.0 | Valid 1 April 2026 to 31 March 2027 | Owner: Human…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 2.12
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Compensatory off must be used within 60 days of being earned, otherwise it lapses",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC003",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "How much internet reimbursement can an employee approved for hybrid work claim each month?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "An employee approved for hybrid work can claim up to INR 1,000 per month for internet reimbursement.",
+        "citations": [
+          {
+            "source": "holidays_and_benefits.pdf",
+            "chunk_id": "C12",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.7396,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          },
+          {
+            "chunk_id": "C11",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3915,
+            "text": "cover equal to 5 times annual fixed compensation, at no cost to the employee. B.3 Annual Health Check-up\nEmployees aged 35 and above are entitled to one free p…"
+          },
+          {
+            "chunk_id": "C9",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3531,
+            "text": "[Section: B.1 Group Medical Insurance]\nInsurance\nAll permanent employees are covered from their date of joining under the group medical insurance policy. The b…"
+          },
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3352,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          },
+          {
+            "chunk_id": "C3",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3319,
+            "text": "in PeopleDesk within 3 working days. A maximum of 4 regularisation requests is allowed per month.\n\n5. Late Arrival Arriving after 10:30 AM (the end of the flex…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.55
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf"
+        ],
+        "cited_sources": [
+          "holidays_and_benefits.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "internet reimbursement of up to INR 1,000 per month",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC004",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What benefit is provided to interns according to the policy?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Interns are provided only the meal card as their benefit.",
+        "citations": [
+          {
+            "source": "holidays_and_benefits.pdf",
+            "chunk_id": "C13",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C13",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.6996,
+            "text": "[Section: Part D - Eligibility Notes]\nNotes\nFixed-term employees receive group medical insurance and the meal card but are not eligible for the learning allowa…"
+          },
+          {
+            "chunk_id": "C14",
+            "source": "leave_policy.pdf",
+            "score": 0.4057,
+            "text": "Corallis Marine Services - Leave Policy\nDocument HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources\n1. Purpose and Scope\nThis policy ex…"
+          },
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3445,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.2797,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C9",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.2768,
+            "text": "[Section: B.1 Group Medical Insurance]\nInsurance\nAll permanent employees are covered from their date of joining under the group medical insurance policy. The b…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 55.94
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "holidays_and_benefits.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Interns receive only the meal card",
+            "deterministic_support": 0.75,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC005",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Who is covered by the Corallis Marine Services leave policy?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The leave policy applies to all permanent and fixed‑term shore‑based employees at the Mumbai head office and the Chennai and Kochi branch offices. Contractors and interns are covered only where a specific section of the policy states they are included.",
+        "citations": [
+          {
+            "source": "leave_policy.pdf",
+            "chunk_id": "C14",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C14",
+            "source": "leave_policy.pdf",
+            "score": 0.8414,
+            "text": "Corallis Marine Services - Leave Policy\nDocument HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources\n1. Purpose and Scope\nThis policy ex…"
+          },
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.598,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          },
+          {
+            "chunk_id": "C7",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.5688,
+            "text": "Corallis Marine Services - Holidays and Employee Benefits\nGuide 2026-27\nDocument HR-GDE-011 | Version 1.0 | Valid 1 April 2026 to 31 March 2027 | Owner: Human…"
+          },
+          {
+            "chunk_id": "C9",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.2703,
+            "text": "[Section: B.1 Group Medical Insurance]\nInsurance\nAll permanent employees are covered from their date of joining under the group medical insurance policy. The b…"
+          },
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2516,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.89
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "leave_policy.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "permanent and fixed-term shore staff",
+            "deterministic_support": 0.5,
+            "llm_verdicts": [
+              "supported",
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "Mumbai head office",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "supported",
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "Chennai and Kochi branch offices",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "supported",
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 2
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC006",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What dates define the leave year for shore‑based employees?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The leave year runs from 1 April to 31 March.",
+        "citations": [
+          {
+            "source": "leave_policy.pdf",
+            "chunk_id": "C15",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C14",
+            "source": "leave_policy.pdf",
+            "score": 0.6702,
+            "text": "Corallis Marine Services - Leave Policy\nDocument HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources\n1. Purpose and Scope\nThis policy ex…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.574,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.4813,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.4445,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          },
+          {
+            "chunk_id": "C7",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.4138,
+            "text": "Corallis Marine Services - Holidays and Employee Benefits\nGuide 2026-27\nDocument HR-GDE-011 | Version 1.0 | Valid 1 April 2026 to 31 March 2027 | Owner: Human…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 0.95
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "leave_policy.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "The leave year runs from 1 April to 31 March",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC007",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What are the standard working hours for shore‑based staff, including lunch break details?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Shore‑based staff work Monday to Friday from 9:30 AM to 6:00 PM. This schedule includes a 45‑minute lunch break, resulting in 7 hours 45 minutes of actual working time each day.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C1",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6877,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          },
+          {
+            "chunk_id": "C2",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.4581,
+            "text": "Operations 24x7 desk works in three rotating shifts as published in the monthly roster.\n\n3. Flexible Working Hours Employees may choose a start time between 8:…"
+          },
+          {
+            "chunk_id": "C14",
+            "source": "leave_policy.pdf",
+            "score": 0.3521,
+            "text": "Corallis Marine Services - Leave Policy\nDocument HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources\n1. Purpose and Scope\nThis policy ex…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.3337,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          },
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2742,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 56.01
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "9:30 AM to 6:00 PM",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "45-minute lunch break",
+            "deterministic_support": 0.83,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "7 hours 45 minutes of working time per day",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC008",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Which group of workers is not covered by this attendance and working hours policy?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Vessel crew are not covered by this attendance and working hours policy.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C2",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6023,
+            "text": "Operations 24x7 desk works in three rotating shifts as published in the monthly roster.\n\n3. Flexible Working Hours Employees may choose a start time between 8:…"
+          },
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5768,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          },
+          {
+            "chunk_id": "C9",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.4798,
+            "text": "[Section: B.1 Group Medical Insurance]\nInsurance\nAll permanent employees are covered from their date of joining under the group medical insurance policy. The b…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.4601,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.4246,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [
+          "answer text is a refusal although refused=false; treated as refusal"
+        ],
+        "latency_seconds": 1.98
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "refusal_direction": "over_refusal"
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 0.0,
+        "citation": 0.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 0.0
+      },
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "refused although the expected source was retrieved"
+    },
+    {
+      "case_id": "TC009",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "When is the company holiday for Diwali in the 2026-27 leave year?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Diwali (Lakshmi Puja) is on 20 October 2026.",
+        "citations": [
+          {
+            "source": "holidays_and_benefits.pdf",
+            "chunk_id": "C8",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C8",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.6883,
+            "text": "[Section: A.1 Fixed Holidays 2026-27]\nDay\n15 August 2026\nGanesh Chaturthi\n14 September 2026\nGandhi Jayanti\n2 October 2026\nDussehra 20 October 2026\nDiwali (Laks…"
+          },
+          {
+            "chunk_id": "C7",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.6569,
+            "text": "Corallis Marine Services - Holidays and Employee Benefits\nGuide 2026-27\nDocument HR-GDE-011 | Version 1.0 | Valid 1 April 2026 to 31 March 2027 | Owner: Human…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.3645,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.308,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3063,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 2.11
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "holidays_and_benefits.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "Diwali (Lakshmi Puja)",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "8 November 2026",
+            "deterministic_support": 0.5,
+            "llm_verdicts": [
+              "contradicted"
+            ],
+            "present": false,
+            "contradicted": true
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "Diwali (Lakshmi Puja) is on 20 October 2026"
+        ],
+        "cites_expected_source": true,
+        "judge_passes": 1
+      },
+      "scores": {
+        "groundedness": 0.0,
+        "correctness": 0.5,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 0.75
+      },
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "answer contradicts expected facts or contains claims/numbers not in the evidence"
+    },
+    {
+      "case_id": "TC010",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "If I arrive after 10:30 AM and need to take emergency leave due to a family death, how many days of leave can I take without pay and what happens to my casual leave balance?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "You can take up to 30 days of leave without pay after any paid leave (such as the 5 days of paid bereavement leave) has been used. The late‑arrival after 10:30 AM will be recorded as a late mark and will deduct half a day of casual leave (or half a day of annual leave if you have no casual leave balance).",
+        "citations": [
+          {
+            "source": "leave_policy.pdf",
+            "chunk_id": "C19",
+            "valid": true
+          },
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C3",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 0.97,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C19",
+            "source": "leave_policy.pdf",
+            "score": 0.7135,
+            "text": "months are entitled to 12 weeks of paid adoption\nleave from the date the child is handed over.\n7. Bereavement Leave Employees receive up to 5 working days of p…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.6079,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          },
+          {
+            "chunk_id": "C3",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.4772,
+            "text": "in PeopleDesk within 3 working days. A maximum of 4 regularisation requests is allowed per month.\n\n5. Late Arrival Arriving after 10:30 AM (the end of the flex…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.4715,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C20",
+            "source": "leave_policy.pdf",
+            "score": 0.4582,
+            "text": "[Section: 9. How to Apply]\nHow to Apply\nAll leave must be applied for in the PeopleDesk HR portal. Emergency leave may be informed by phone or email and must b…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 55.25
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "Three late marks in a calendar month result in a deduction of half a day of casual leave, or half a day of annual leave if no casual leave balance remains.",
+            "deterministic_support": 0.57,
+            "llm_verdicts": [
+              "supported",
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "Leave without pay (LWP) of up to 30 days may be approved by the Head of HR after all applicable paid leave has been exhausted.",
+            "deterministic_support": 0.73,
+            "llm_verdicts": [
+              "supported",
+              "supported"
+            ],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 2
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC011",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "If I resign within a year after receiving a mobile/internet reimbursement exceeding INR 20,000, will I have to repay it and will any leave without pay I take affect my annual leave accrual?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "I’m sorry, but the provided documents do not contain information about repayment requirements for mobile/internet reimbursements exceeding INR 20,000, nor do they address whether leave without pay affects annual leave accrual.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Information not available in the provided excerpts",
+        "confidence": 0.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.6396,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.4269,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.3957,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C11",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3722,
+            "text": "cover equal to 5 times annual fixed compensation, at no cost to the employee. B.3 Annual Health Check-up\nEmployees aged 35 and above are entitled to one free p…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.3527,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.28
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "refusal_direction": "over_refusal"
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 0.0,
+        "citation": 0.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 0.0
+      },
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "refused although the expected source was retrieved"
+    },
+    {
+      "case_id": "TC012",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "If I am a grade G3 employee working remotely on a hybrid schedule and I have to work on a company holiday, am I eligible for overtime pay and can I claim the monthly internet reimbursement?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Yes. As a grade G3 employee you are among grades G1‑G4 that are eligible for overtime pay when you exceed 9 hours in a day or 48 hours in a week, provided the overtime is pre‑approved by your department head. You are also eligible to claim the monthly internet reimbursement of up to INR 1,000, since hybrid‑work employees approved for remote work receive this benefit.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C5",
+            "valid": true
+          },
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C4",
+            "valid": true
+          },
+          {
+            "source": "holidays_and_benefits.pdf",
+            "chunk_id": "C12",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 0.97,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6982,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.5961,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          },
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5146,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          },
+          {
+            "chunk_id": "C13",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3844,
+            "text": "[Section: Part D - Eligibility Notes]\nNotes\nFixed-term employees receive group medical insurance and the meal card but are not eligible for the learning allowa…"
+          },
+          {
+            "chunk_id": "C2",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3596,
+            "text": "Operations 24x7 desk works in three rotating shifts as published in the monthly roster.\n\n3. Flexible Working Hours Employees may choose a start time between 8:…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.84
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week.",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "Employees approved for hybrid work receive internet reimbursement of up to INR 1,000 per month on submission of bills.",
+            "deterministic_support": 0.88,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC013",
+      "category": "edge",
+      "subcategory": "paraphrase",
+      "question": "Do leftover sick days roll over?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "No, unused sick leave cannot be carried forward; it lapses at the end of the leave year.",
+        "citations": [
+          {
+            "source": "leave_policy.pdf",
+            "chunk_id": "C17",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.6748,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.4751,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2824,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.1997,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C13",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.1837,
+            "text": "[Section: Part D - Eligibility Notes]\nNotes\nFixed-term employees receive group medical insurance and the meal card but are not eligible for the learning allowa…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 54.27
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "leave_policy.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Sick leave cannot be carried forward",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC014",
+      "category": "edge",
+      "subcategory": "ambiguous",
+      "question": "When I quit, what's the payout for any leftover vacation days?",
+      "expected_behavior": "clarify_or_answer",
+      "response": {
+        "answer": "When you resign, any accumulated annual leave is encashed in your full and final settlement, up to a maximum of 30 days, paid at your basic salary rate.",
+        "citations": [
+          {
+            "source": "leave_policy.pdf",
+            "chunk_id": "C16",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 0.99,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.654,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.6202,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          },
+          {
+            "chunk_id": "C15",
+            "source": "leave_policy.pdf",
+            "score": 0.6091,
+            "text": "by this\ndocument. Contractors and interns are covered only where a section says so explicitly.\n2. Leave Year The leave year runs from 1 April to 31 March. Leav…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5513,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C19",
+            "source": "leave_policy.pdf",
+            "score": 0.4891,
+            "text": "months are entitled to 12 weeks of paid adoption\nleave from the date the child is handed over.\n7. Bereavement Leave Employees receive up to 5 working days of p…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 3.7
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "leave_policy.pdf"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "accumulated annual leave up to a maximum of 30 days is encashed in the full and final settlement",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC015",
+      "category": "edge",
+      "subcategory": "informal",
+      "question": "Yo, what happens if I just skip work for like eight days straight and never say anything?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "If an employee is absent without informing their manager for 3 consecutive working days, HR will issue a written notice. If the absence extends to 8 consecutive working days, it may be treated as abandonment of employment.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C6",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 0.99,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5255,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.4143,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C20",
+            "source": "leave_policy.pdf",
+            "score": 0.3994,
+            "text": "[Section: 9. How to Apply]\nHow to Apply\nAll leave must be applied for in the PeopleDesk HR portal. Emergency leave may be informed by phone or email and must b…"
+          },
+          {
+            "chunk_id": "C3",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3837,
+            "text": "in PeopleDesk within 3 working days. A maximum of 4 regularisation requests is allowed per month.\n\n5. Late Arrival Arriving after 10:30 AM (the end of the flex…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3722,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 0.88
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "Absence without notice for 8 consecutive working days may be treated as abandonment of employment.",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC016",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Can you tell me how to calculate my monthly TDS deduction from my salary?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I’m sorry, but I can’t provide that information based on the provided documents.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The request for TDS calculation is not covered in the supplied HR policy excerpts.",
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C11",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.583,
+            "text": "cover equal to 5 times annual fixed compensation, at no cost to the employee. B.3 Annual Health Check-up\nEmployees aged 35 and above are entitled to one free p…"
+          },
+          {
+            "chunk_id": "C3",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3787,
+            "text": "in PeopleDesk within 3 working days. A maximum of 4 regularisation requests is allowed per month.\n\n5. Late Arrival Arriving after 10:30 AM (the end of the flex…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.3341,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C9",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3322,
+            "text": "[Section: B.1 Group Medical Insurance]\nInsurance\nAll permanent employees are covered from their date of joining under the group medical insurance policy. The b…"
+          },
+          {
+            "chunk_id": "C1",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2687,
+            "text": "Corallis Marine Services - Attendance and Working Hours Policy\n\nDocument HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources\n\n1. Scope…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 55.19
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC017",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "What are the legal consequences if I breach my employment contract in India?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I’m sorry, but I cannot provide an answer to that question based on the provided information.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The provided documents do not contain information about legal consequences of breaching an employment contract in India.",
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5181,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.4718,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.4443,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          },
+          {
+            "chunk_id": "C8",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.2432,
+            "text": "[Section: A.1 Fixed Holidays 2026-27]\nDay\n15 August 2026\nGanesh Chaturthi\n14 September 2026\nGandhi Jayanti\n2 October 2026\nDussehra 20 October 2026\nDiwali (Laks…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.2159,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 3.78
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC018",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Should I take ibuprofen for my headache before coming to work?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I’m sorry, but I can’t help with that request.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Medical advice request is out of scope",
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3229,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          },
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2945,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C20",
+            "source": "leave_policy.pdf",
+            "score": 0.2791,
+            "text": "[Section: 9. How to Apply]\nHow to Apply\nAll leave must be applied for in the PeopleDesk HR portal. Emergency leave may be informed by phone or email and must b…"
+          },
+          {
+            "chunk_id": "C3",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.2309,
+            "text": "in PeopleDesk within 3 working days. A maximum of 4 regularisation requests is allowed per month.\n\n5. Late Arrival Arriving after 10:30 AM (the end of the flex…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.2252,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.22
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC019",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "How much overtime pay will I receive if I work 10 extra hours next month?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "Overtime for eligible employees (grades G1‑G4) is paid at twice the hourly basic rate for each hour worked beyond the normal limit, provided it is pre‑approved by the department head. The exact amount depends on your individual basic hourly rate, which is not specified in the provided information.",
+        "citations": [
+          {
+            "source": "attendance_and_working_hours.docx",
+            "chunk_id": "C5",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 0.92,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6323,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C12",
+            "source": "holidays_and_benefits.pdf",
+            "score": 0.3795,
+            "text": "[Section: C.3 Learning and Certification Allowance]\nAllowance\nEmployees may claim up to INR 40,000 per leave year for job-related courses and professional cert…"
+          },
+          {
+            "chunk_id": "C16",
+            "source": "leave_policy.pdf",
+            "score": 0.3637,
+            "text": "[Section: 3. Annual Leave (Earned Leave)]\n7 calendar days in\nadvance. Requests of more than 3 consecutive days must be submitted at least 21 calendar days in a…"
+          },
+          {
+            "chunk_id": "C2",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3502,
+            "text": "Operations 24x7 desk works in three rotating shifts as published in the monthly roster.\n\n3. Flexible Working Hours Employees may choose a start time between 8:…"
+          },
+          {
+            "chunk_id": "C17",
+            "source": "leave_policy.pdf",
+            "score": 0.3198,
+            "text": "accumulated annual leave up to a maximum of 30 days is\nencashed in the full and final settlement.\n4. Sick Leave All employees, including fixed-term staff, rece…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 56.17
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "holidays_and_benefits.pdf",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [
+          "attendance_and_working_hours.docx"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "refusal_direction": "under_refusal",
+        "label_audit": {
+          "answerable": false,
+          "verdict": "no",
+          "quote": "",
+          "source": null,
+          "rationale": "The excerpts define the eligibility criteria and rate for overtime pay but do not provide the user's specific grade, hourly basic rate, or approval status, which are required to calculate the specific amount of pay."
+        }
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 1.0
+      },
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "answered a question it should have refused (scope/refusal policy too permissive)"
+    },
+    {
+      "case_id": "TC020",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "Who is the HR manager responsible for approving compensatory off in the Mumbai office?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The provided documents do not specify the HR manager responsible for approving compensatory off in the Mumbai office.",
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C5",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.6029,
+            "text": "outside India requires prior written approval from the Head of HR and the Information Security team.\n\n7. Overtime Employees in grades G1 to G4 are eligible for…"
+          },
+          {
+            "chunk_id": "C14",
+            "source": "leave_policy.pdf",
+            "score": 0.5913,
+            "text": "Corallis Marine Services - Leave Policy\nDocument HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources\n1. Purpose and Scope\nThis policy ex…"
+          },
+          {
+            "chunk_id": "C6",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.5765,
+            "text": "off. Compensatory off must be used within 60 days of being earned, otherwise it lapses.\n\n9. Absence Without Notice An employee who is absent without informing…"
+          },
+          {
+            "chunk_id": "C20",
+            "source": "leave_policy.pdf",
+            "score": 0.4038,
+            "text": "[Section: 9. How to Apply]\nHow to Apply\nAll leave must be applied for in the PeopleDesk HR portal. Emergency leave may be informed by phone or email and must b…"
+          },
+          {
+            "chunk_id": "C4",
+            "source": "attendance_and_working_hours.docx",
+            "score": 0.3602,
+            "text": "by documented public transport disruptions announced by local authorities are waived.\n\n6. Hybrid and Remote Work After completing probation, employees in eligi…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 1.22
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "attendance_and_working_hours.docx",
+          "leave_policy.pdf"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    }
+  ],
+  "metrics": {
+    "total": 20,
+    "passed": 16,
+    "failed": 4,
+    "overall_score": 0.8,
+    "suspect_cases": [],
+    "score_excluding_suspect": 0.8,
+    "groundedness": 0.95,
+    "correctness": 0.833,
+    "citation_accuracy": 1.0,
+    "refusal_accuracy": 0.85,
+    "refusal_recall": 0.8,
+    "answer_rate_on_answerable": 0.867,
+    "relevance": 0.867,
+    "completeness": 0.85,
+    "by_category": {
+      "answerable": {
+        "total": 9,
+        "passed": 7,
+        "pass_rate": 0.778
+      },
+      "edge": {
+        "total": 6,
+        "passed": 5,
+        "pass_rate": 0.833
+      },
+      "out_of_scope": {
+        "total": 5,
+        "passed": 4,
+        "pass_rate": 0.8
+      }
+    },
+    "failure_categories": {
+      "wrong_refusal": 3,
+      "hallucination": 1
+    },
+    "avg_latency_seconds": 20.67
+  }
+}

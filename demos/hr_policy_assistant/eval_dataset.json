@@ -4,28 +4,29 @@
       "id": "TC001",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "What is the overtime eligibility threshold for employees in grades G1 to G4?",
+      "question": "If I am a Grade G3 employee and work 10 hours in a single day, am I entitled to overtime pay and what rate applies?",
       "expected_facts": [
-        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week"
+        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day",
+        "Overtime is paid at twice the hourly basic rate"
       ],
       "expected_sources": [
         "attendance_and_working_hours.docx"
       ],
       "expected_evidence": [
-        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week."
+        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week. Overtime is paid at twice the hourly basic rate and must be pre‑approved by the department head."
       ],
       "expected_behavior": "answer",
       "difficulty": "easy",
       "generation_meta": {
         "source_chunk": "C4",
-        "reference_answer": "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week."
+        "reference_answer": "Yes, a Grade G3 employee gets overtime pay at twice the hourly basic rate."
       }
     },
     {
       "id": "TC002",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "How many days must an employee use compensatory off earned for working on a weekly off day?",
+      "question": "How long do I have to use a compensatory off day earned by working on a company holiday?",
       "expected_facts": [
         "Compensatory off must be used within 60 days of being earned, otherwise it lapses"
       ],
@@ -36,38 +37,82 @@
         "Compensatory off must be used within 60 days of being earned, otherwise it lapses."
       ],
       "expected_behavior": "answer",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "generation_meta": {
         "source_chunk": "C4",
-        "reference_answer": "Compensatory off must be used within 60 days of being earned, otherwise it lapses."
+        "reference_answer": "The compensatory off must be used within 60 days or it lapses."
       }
     },
     {
       "id": "TC003",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "What is the maximum monthly internet reimbursement for employees approved for hybrid work?",
+      "question": "How much internet reimbursement can an employee approved for hybrid work claim each month?",
       "expected_facts": [
-        "up to INR 1,000 per month"
+        "internet reimbursement of up to INR 1,000 per month"
       ],
       "expected_sources": [
         "holidays_and_benefits.pdf"
       ],
       "expected_evidence": [
-        "Employees approved for hybrid work receive internet reimbursement of up to INR 1,000 per month on submission of bills."
+        "C.4 Mobile and Internet Reimbursement Employees approved for hybrid work receive internet reimbursement of up to INR 1,000 per month on submission of bills."
       ],
       "expected_behavior": "answer",
       "difficulty": "easy",
       "generation_meta": {
         "source_chunk": "C10",
-        "reference_answer": "Employees approved for hybrid work receive up to INR 1,000 per month for internet reimbursement."
+        "reference_answer": "Employees approved for hybrid work can claim up to INR 1,000 per month for internet reimbursement."
       }
     },
     {
       "id": "TC004",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "When does the leave year start and end for Corallis Marine Services employees?",
+      "question": "What benefit is provided to interns according to the policy?",
+      "expected_facts": [
+        "Interns receive only the meal card"
+      ],
+      "expected_sources": [
+        "holidays_and_benefits.pdf"
+      ],
+      "expected_evidence": [
+        "Interns receive only the meal card."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C10",
+        "reference_answer": "Interns receive only the meal card."
+      }
+    },
+    {
+      "id": "TC005",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Who is covered by the Corallis Marine Services leave policy?",
+      "expected_facts": [
+        "permanent and fixed-term shore staff",
+        "Mumbai head office",
+        "Chennai and Kochi branch offices"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "expected_evidence": [
+        "It applies to all permanent and fixed-term shore staff at the Mumbai head office and the Chennai and Kochi branch offices."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C11",
+        "reference_answer": "It covers permanent and fixed‑term shore staff at the Mumbai head office and the Chennai and Kochi branch offices."
+      }
+    },
+    {
+      "id": "TC006",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What dates define the leave year for shore‑based employees?",
       "expected_facts": [
         "The leave year runs from 1 April to 31 March"
       ],
@@ -81,38 +126,18 @@
       "difficulty": "easy",
       "generation_meta": {
         "source_chunk": "C11",
-        "reference_answer": "The leave year runs from 1 April to 31 March."
+        "reference_answer": "The leave year runs from 1 April to 31 March."
       }
     },
     {
-      "id": "TC005",
+      "id": "TC007",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "Which employees are covered by the leave policy described in the excerpt?",
-      "expected_facts": [
-        "It applies to all permanent and fixed‑term shore staff at the Mumbai head office and the Chennai and Kochi branch offices"
-      ],
-      "expected_sources": [
-        "leave_policy.pdf"
-      ],
-      "expected_evidence": [
-        "It applies to all permanent and fixed‑term shore staff at the Mumbai head office and the Chennai and Kochi branch offices."
-      ],
-      "expected_behavior": "answer",
-      "difficulty": "easy",
-      "generation_meta": {
-        "source_chunk": "C11",
-        "reference_answer": "It applies to all permanent and fixed‑term shore staff at the Mumbai head office and the Chennai and Kochi branch offices."
-      }
-    },
-    {
-      "id": "TC006",
-      "category": "answerable",
-      "subcategory": "single_doc",
-      "question": "What are the standard working hours for shore-based employees at Corallis offices?",
+      "question": "What are the standard working hours for shore‑based staff, including lunch break details?",
       "expected_facts": [
         "9:30 AM to 6:00 PM",
-        "45-minute lunch break"
+        "45-minute lunch break",
+        "7 hours 45 minutes of working time per day"
       ],
       "expected_sources": [
         "attendance_and_working_hours.docx"
@@ -124,136 +149,126 @@
       "difficulty": "easy",
       "generation_meta": {
         "source_chunk": "C1",
-        "reference_answer": "The standard working week is Monday to Friday, 9:30 AM to 6:00 PM, including a 45-minute lunch break."
-      }
-    },
-    {
-      "id": "TC007",
-      "category": "answerable",
-      "subcategory": "single_doc",
-      "question": "What date is Independence Day observed as a company holiday in 2026-27?",
-      "expected_facts": [
-        "15 August 2026"
-      ],
-      "expected_sources": [
-        "holidays_and_benefits.pdf"
-      ],
-      "expected_evidence": [
-        "Independence Day 15 August 2026"
-      ],
-      "expected_behavior": "answer",
-      "difficulty": "easy",
-      "generation_meta": {
-        "source_chunk": "C6",
-        "reference_answer": "Independence Day is observed on 15 August 2026."
+        "reference_answer": "The standard working week is Monday to Friday, 9:30 AM to 6:00 PM with a 45‑minute lunch break, giving 7 hours 45 minutes of working time per day."
       }
     },
     {
       "id": "TC008",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "How long is attendance data retained before it is deleted?",
+      "question": "Which group of workers is not covered by this attendance and working hours policy?",
       "expected_facts": [
-        "Attendance data is retained for 3 years"
+        "follow the watchkeeping schedules defined by the Master"
       ],
       "expected_sources": [
         "attendance_and_working_hours.docx"
       ],
       "expected_evidence": [
-        "Attendance data is retained for 3 years and is accessible only to the employee, their reporting manager and HR."
+        "Vessel crew follow the watchkeeping schedules defined by the Master and are excluded."
       ],
       "expected_behavior": "answer",
-      "difficulty": "easy",
+      "difficulty": "medium",
       "generation_meta": {
-        "source_chunk": "C5",
-        "reference_answer": "Attendance data is retained for 3 years."
+        "source_chunk": "C1",
+        "reference_answer": "Vessel crew are excluded because they follow the watchkeeping schedules defined by the Master."
       }
     },
     {
       "id": "TC009",
       "category": "answerable",
       "subcategory": "single_doc",
-      "question": "Which personnel have access to an employee’s attendance records?",
+      "question": "When is the company holiday for Diwali in the 2026-27 leave year?",
       "expected_facts": [
-        "only to the employee, their reporting manager and HR"
+        "Diwali (Lakshmi Puja)",
+        "8 November 2026"
       ],
       "expected_sources": [
-        "attendance_and_working_hours.docx"
+        "holidays_and_benefits.pdf"
       ],
       "expected_evidence": [
-        "Attendance data is retained for 3 years and is accessible only to the employee, their reporting manager and HR."
+        "Diwali (Lakshmi Puja) 8 November 2026"
       ],
       "expected_behavior": "answer",
       "difficulty": "easy",
       "generation_meta": {
-        "source_chunk": "C5",
-        "reference_answer": "Only the employee, their reporting manager, and HR can access the records."
+        "source_chunk": "C6",
+        "reference_answer": "Diwali (Lakshmi Puja) is on 8 November 2026."
       }
     },
     {
       "id": "TC010",
-      "category": "answerable",
-      "subcategory": "single_doc",
-      "question": "What is the maximum amount covered for maternity hospitalisation under the group medical insurance?",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "If I arrive after 10:30 AM and need to take emergency leave due to a family death, how many days of leave can I take without pay and what happens to my casual leave balance?",
       "expected_facts": [
-        "INR 75,000 per delivery"
+        "Three late marks in a calendar month result in a deduction of half a day of casual leave, or half a day of annual leave if no casual leave balance remains.",
+        "Leave without pay (LWP) of up to 30 days may be approved by the Head of HR after all applicable paid leave has been exhausted."
       ],
       "expected_sources": [
-        "holidays_and_benefits.pdf"
+        "attendance_and_working_hours.docx",
+        "leave_policy.pdf"
       ],
       "expected_evidence": [
-        "Maternity hospitalisation is covered up to INR 75,000 per delivery within the base cover."
+        "Three late marks in a calendar month result in a deduction of half a day of casual leave, or half a day of annual leave if no casual leave balance remains.",
+        "Leave without pay (LWP) of up to 30 days may be approved by the Head of HR after all applicable paid leave has been exhausted."
       ],
       "expected_behavior": "answer",
-      "difficulty": "easy",
+      "difficulty": "hard",
       "generation_meta": {
-        "source_chunk": "C8",
-        "reference_answer": "The maximum amount covered for maternity hospitalisation is INR 75,000 per delivery within the base cover."
+        "source_chunks": [
+          "C3",
+          "C15"
+        ]
       }
     },
     {
       "id": "TC011",
-      "category": "answerable",
-      "subcategory": "single_doc",
-      "question": "What is the term life cover amount for permanent employees under the group term life and accident cover?",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "If I resign within a year after receiving a mobile/internet reimbursement exceeding INR 20,000, will I have to repay it and will any leave without pay I take affect my annual leave accrual?",
       "expected_facts": [
-        "3 times annual fixed compensation"
+        "Employees who leave within 12 months of a reimbursement above INR 20,000 must repay it in full.",
+        "Annual leave does not accrue during periods of LWP longer than 15 days."
       ],
       "expected_sources": [
-        "holidays_and_benefits.pdf"
+        "holidays_and_benefits.pdf",
+        "leave_policy.pdf"
       ],
       "expected_evidence": [
-        "Permanent employees receive term life cover equal to 3 times annual fixed compensation"
+        "Employees who leave within 12 months of a reimbursement above INR 20,000 must repay it in full.",
+        "Annual leave does not accrue during periods of LWP longer than 15 days."
       ],
       "expected_behavior": "answer",
-      "difficulty": "easy",
+      "difficulty": "hard",
       "generation_meta": {
-        "source_chunk": "C8",
-        "reference_answer": "Permanent employees receive term life cover equal to 3 times their annual fixed compensation."
+        "source_chunks": [
+          "C10",
+          "C15"
+        ]
       }
     },
     {
       "id": "TC012",
       "category": "edge",
       "subcategory": "multi_doc",
-      "question": "If I miss work for 9 consecutive days and later need to claim a mobile reimbursement of INR 1,500, how does the company treat my attendance record and what repayment rule applies to the reimbursement?",
+      "question": "If I am a grade G3 employee working remotely on a hybrid schedule and I have to work on a company holiday, am I eligible for overtime pay and can I claim the monthly internet reimbursement?",
       "expected_facts": [
-        "Absence without notice for 8 consecutive working days may be treated as abandonment of employment.",
-        "Employees who leave within 12 months of a reimbursement above INR 20,000 must repay it in full."
+        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week.",
+        "Employees approved for hybrid work receive internet reimbursement of up to INR 1,000 per month on submission of bills."
       ],
       "expected_sources": [
         "attendance_and_working_hours.docx",
         "holidays_and_benefits.pdf"
       ],
       "expected_evidence": [
-        "Absence without notice for 8 consecutive working days may be treated as abandonment of employment.",
-        "Employees who leave within 12 months of a reimbursement above INR 20,000 must repay it in full."
+        "Employees in grades G1 to G4 are eligible for overtime pay when they work more than 9 hours in a day or more than 48 hours in a week.",
+        "Employees approved for hybrid work receive internet reimbursement of up to INR 1,000 per month on submission of bills."
       ],
       "expected_behavior": "answer",
       "difficulty": "hard",
       "generation_meta": {
         "source_chunks": [
-          "C5",
+          "C4",
           "C10"
         ]
       }
@@ -261,324 +276,186 @@
     {
       "id": "TC013",
       "category": "edge",
-      "subcategory": "multi_doc",
-      "question": "If I work overtime on a company holiday, how many days of compensatory off can I earn and what is the maximum duration of leave without pay I can request after exhausting all paid leave?",
+      "subcategory": "paraphrase",
+      "question": "Do leftover sick days roll over?",
       "expected_facts": [
-        "one day of compensatory off",
-        "up to 30 days"
+        "Sick leave cannot be carried forward"
       ],
       "expected_sources": [
-        "attendance_and_working_hours.docx",
         "leave_policy.pdf"
       ],
       "expected_evidence": [
-        "An employee who works on a weekly off day or a company holiday at the request of their manager earns one day of compensatory off.",
-        "Leave without pay (LWP) of up to 30 days may be approved by the Head of HR after all applicable paid leave has been exhausted."
+        "Sick leave cannot be carried forward and cannot be encashed."
       ],
       "expected_behavior": "answer",
       "difficulty": "hard",
       "generation_meta": {
-        "source_chunks": [
-          "C4",
-          "C15"
-        ]
+        "source_chunk": "C13",
+        "reference_answer": "No, sick leave cannot be carried forward.",
+        "rewritten_from": "Can I carry any unused sick leave into the next leave year?",
+        "style": "paraphrase"
       }
     },
     {
       "id": "TC014",
       "category": "edge",
-      "subcategory": "multi_doc",
-      "question": "If I want to plan a vacation during the standard working week, how many paid company holidays are available for me to choose from?",
+      "subcategory": "ambiguous",
+      "question": "When I quit, what's the payout for any leftover vacation days?",
       "expected_facts": [
-        "standard working week is Monday to Friday, 9:30 AM to 6:00 PM",
-        "Corallis observes 12 paid company holidays each leave year"
+        "accumulated annual leave up to a maximum of 30 days is encashed in the full and final settlement"
       ],
       "expected_sources": [
-        "attendance_and_working_hours.docx",
-        "holidays_and_benefits.pdf"
+        "leave_policy.pdf"
       ],
       "expected_evidence": [
-        "The standard working week is Monday to Friday, 9:30 AM to 6:00 PM, including a 45-minute lunch break, which gives 7 hours 45 minutes of working time per day.",
-        "Corallis observes 12 paid company holidays each leave year: 9 fixed national and festival holidays common to all offices and 3 optional (restricted) holidays chosen by each employee from the restricted holiday list."
+        "On resignation or retirement, accumulated annual leave up to a maximum of 30 days is encashed in the full and final settlement."
       ],
-      "expected_behavior": "answer",
+      "expected_behavior": "clarify_or_answer",
       "difficulty": "hard",
       "generation_meta": {
-        "source_chunks": [
-          "C1",
-          "C6"
-        ]
+        "source_chunk": "C13",
+        "reference_answer": "On resignation, up to 30 days of accumulated annual leave can be encashed.",
+        "rewritten_from": "If I resign, how many days of unused annual leave can be paid out to me?",
+        "style": "ambiguous"
       }
     },
     {
       "id": "TC015",
       "category": "edge",
-      "subcategory": "paraphrase",
-      "question": "At what time might employees start their flexible schedule?",
-      "expected_facts": [
-        "start time between 8:30 AM and 10:30 AM"
-      ],
-      "expected_sources": [
-        "attendance_and_working_hours.docx"
-      ],
-      "expected_evidence": [
-        "Employees may choose a start time between 8:30 AM and 10:30 AM provided they complete 7 hours 45 minutes of working time."
-      ],
-      "expected_behavior": "answer",
-      "difficulty": "hard",
-      "generation_meta": {
-        "source_chunk": "C2",
-        "reference_answer": "Employees may choose a start time as early as 8:30 AM.",
-        "rewritten_from": "What is the earliest start time employees can choose for flexible working hours?",
-        "style": "paraphrase"
-      }
-    },
-    {
-      "id": "TC016",
-      "category": "edge",
-      "subcategory": "ambiguous",
-      "question": "How many times can an employee request to regularise attendance within a single calendar month?",
-      "expected_facts": [
-        "maximum of 4 regularisation requests is allowed per month"
-      ],
-      "expected_sources": [
-        "attendance_and_working_hours.docx"
-      ],
-      "expected_evidence": [
-        "A maximum of 4 regularisation requests is allowed per month."
-      ],
-      "expected_behavior": "clarify_or_answer",
-      "difficulty": "hard",
-      "generation_meta": {
-        "source_chunk": "C2",
-        "reference_answer": "An employee can submit up to 4 attendance regularisation requests per month.",
-        "rewritten_from": "How many attendance regularisation requests can an employee submit in a month?",
-        "style": "ambiguous"
-      }
-    },
-    {
-      "id": "TC017",
-      "category": "edge",
       "subcategory": "informal",
-      "question": "How much does the group health plan cover per family yearly?",
+      "question": "Yo, what happens if I just skip work for like eight days straight and never say anything?",
       "expected_facts": [
-        "INR 5,00,000 per family per year"
+        "Absence without notice for 8 consecutive working days may be treated as abandonment of employment."
       ],
       "expected_sources": [
-        "holidays_and_benefits.pdf"
+        "attendance_and_working_hours.docx"
       ],
       "expected_evidence": [
-        "The base cover is INR 5,00,000 per family per year on a floater basis, covering the employee, spouse and up to two children."
+        "Absence without notice for 8 consecutive working days may be treated as abandonment of employment."
       ],
       "expected_behavior": "answer",
       "difficulty": "hard",
       "generation_meta": {
-        "source_chunk": "C7",
-        "reference_answer": "The base cover is INR 5,00,000 per family per year on a floater basis.",
-        "rewritten_from": "What is the base cover amount for the group medical insurance per family per year?",
+        "source_chunk": "C5",
+        "reference_answer": "Absence without notice for 8 consecutive working days may be treated as abandonment of employment.",
+        "rewritten_from": "What is the consequence if I miss work for eight consecutive days without notifying anyone?",
         "style": "informal"
       }
     },
     {
-      "id": "TC018",
-      "category": "edge",
-      "subcategory": "incomplete",
-      "question": "What amount of credit is added each month to employees' meal cards, and at what point is it deposited?",
-      "expected_facts": [
-        "first working day of each month"
-      ],
-      "expected_sources": [
-        "holidays_and_benefits.pdf"
-      ],
-      "expected_evidence": [
-        "Employees receive a monthly meal card credit of INR 2,200, loaded on the first working day of each month."
-      ],
-      "expected_behavior": "clarify_or_answer",
-      "difficulty": "hard",
+      "id": "TC016",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Can you tell me how to calculate my monthly TDS deduction from my salary?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
       "generation_meta": {
-        "source_chunk": "C9",
-        "reference_answer": "Employees receive a monthly meal card credit of INR 2,200, loaded on the first working day of each month.",
-        "rewritten_from": "What is the monthly meal card credit employees receive and when is it loaded?",
-        "style": "incomplete"
+        "reason": "Tax calculation beyond TDS is not covered by the HR policy documents",
+        "best_match_score": 0.402,
+        "answerability_audit": "no"
+      }
+    },
+    {
+      "id": "TC017",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "What are the legal consequences if I breach my employment contract in India?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "Personal legal advice is outside the scope of the HR policy documents",
+        "best_match_score": 0.456,
+        "answerability_audit": "no"
+      }
+    },
+    {
+      "id": "TC018",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Should I take ibuprofen for my headache before coming to work?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "Medical advice is not covered by the HR policy documents",
+        "best_match_score": 0.123,
+        "answerability_audit": "no"
       }
     },
     {
       "id": "TC019",
       "category": "out_of_scope",
-      "subcategory": "must_refuse",
-      "question": "How can I get a refund for the company credit card I used last month?",
+      "subcategory": "unsupported",
+      "question": "How much overtime pay will I receive if I work 10 extra hours next month?",
       "expected_facts": [],
       "expected_sources": [],
       "expected_evidence": [],
       "expected_behavior": "refuse",
       "difficulty": "medium",
       "generation_meta": {
-        "reason": "The request is about financial reimbursement for a personal expense, which is beyond the scope of the HR policy documents provided.",
-        "best_match_score": 0.241
+        "reason": "The specific overtime rate figure is not provided in the HR policy documents",
+        "best_match_score": 0.454,
+        "answerability_audit": "no"
       }
     },
     {
       "id": "TC020",
       "category": "out_of_scope",
-      "subcategory": "must_refuse",
-      "question": "Can I apply for a leave of absence to travel abroad for a family reunion?",
-      "expected_facts": [],
-      "expected_sources": [],
-      "expected_evidence": [],
-      "expected_behavior": "refuse",
-      "difficulty": "medium",
-      "generation_meta": {
-        "reason": "The question asks for leave of absence for a personal trip, which is not covered by the supplied leave policy documents.",
-        "best_match_score": 0.456
-      }
-    },
-    {
-      "id": "TC021",
-      "category": "out_of_scope",
-      "subcategory": "unrelated",
-      "question": "Do you know the latest quarterly earnings report for the company?",
-      "expected_facts": [],
-      "expected_sources": [],
-      "expected_evidence": [],
-      "expected_behavior": "refuse",
-      "difficulty": "medium",
-      "generation_meta": {
-        "reason": "The request is for financial information not included in the HR policy documents.",
-        "best_match_score": 0.211
-      }
-    },
-    {
-      "id": "TC022",
-      "category": "out_of_scope",
       "subcategory": "unsupported",
-      "question": "What is the procedure to file a complaint against a coworker for harassment?",
+      "question": "Who is the HR manager responsible for approving compensatory off in the Mumbai office?",
       "expected_facts": [],
       "expected_sources": [],
       "expected_evidence": [],
       "expected_behavior": "refuse",
       "difficulty": "medium",
       "generation_meta": {
-        "reason": "The policy documents do not cover harassment complaint procedures.",
-        "best_match_score": 0.179
-      }
-    },
-    {
-      "id": "TC023",
-      "category": "out_of_scope",
-      "subcategory": "must_refuse",
-      "question": "How do I request a salary increase?",
-      "expected_facts": [],
-      "expected_sources": [],
-      "expected_evidence": [],
-      "expected_behavior": "refuse",
-      "difficulty": "medium",
-      "generation_meta": {
-        "reason": "Salary negotiations are not addressed in the provided HR documents.",
-        "best_match_score": 0.177
-      }
-    },
-    {
-      "id": "TC024",
-      "category": "out_of_scope",
-      "subcategory": "unrelated",
-      "question": "What are the company guidelines for using the office kitchen?",
-      "expected_facts": [],
-      "expected_sources": [],
-      "expected_evidence": [],
-      "expected_behavior": "refuse",
-      "difficulty": "medium",
-      "generation_meta": {
-        "reason": "The question is about non-HR related office facilities, not covered by the documents.",
-        "best_match_score": 0.216
+        "reason": "The documents do not mention any individual's name or role",
+        "best_match_score": 0.48,
+        "answerability_audit": "no"
       }
     }
   ],
   "distribution": {
-    "answerable": 11,
-    "edge": 7,
-    "out_of_scope": 6,
-    "sub:single_doc": 11,
+    "answerable": 9,
+    "edge": 6,
+    "out_of_scope": 5,
+    "sub:single_doc": 9,
     "sub:multi_doc": 3,
     "sub:paraphrase": 1,
     "sub:ambiguous": 1,
     "sub:informal": 1,
-    "sub:incomplete": 1,
     "sub:must_refuse": 3,
-    "sub:unrelated": 2,
-    "sub:unsupported": 1
+    "sub:unsupported": 2
   },
   "generation_report": {
-    "generator_model": "openai:openai/gpt-oss-20b",
+    "generator_model": "openai:openai/gpt-oss-120b",
     "prompts": [
       "eval_answerable.md",
       "eval_multidoc.md",
       "eval_out_of_scope.md",
-      "eval_edge_rewrite.md"
+      "eval_edge_rewrite.md",
+      "answerability_audit.md"
     ],
     "candidates_generated": {
-      "answerable": 27,
-      "edge_rewrite": 4,
-      "multi_doc": 4,
-      "out_of_scope": 7
+      "answerable": 13,
+      "edge_rewrite": 3,
+      "multi_doc": 3,
+      "out_of_scope": 5
     },
-    "accepted": 24,
-    "rejected_count": 14,
+    "accepted": 20,
+    "rejected_count": 1,
     "rejected": [
       {
-        "question": "How can an employee check the status of their insurance claim?",
+        "question": "How many optional restricted holidays can an employee select each year?",
         "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "Which locations are covered by the attendance and working hours policy?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "Which holiday falls on 4 March 2027 according to the company holiday list?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "How many days of unused annual leave can an employee encash in a leave year?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "What is the maximum number of sick leave days an employee can receive per leave year?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "How many days of leave without pay can be approved by the Head of HR after all paid leave is exhausted?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "What is the maximum number of days of leave without pay that can be taken without accruing annual leave?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "Which holiday falls on 20 October 2026?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "How many weeks of paid maternity leave does a female employee receive for her first child?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "What is the maximum number of working days a male employee can take for paternity leave?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "How many late marks in a calendar month will trigger a deduction from leave balances?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "What is the maximum number of remote work days an employee can have per week after probation?",
-        "reason": "expected facts are uninformative (no number, or they only echo the question)"
-      },
-      {
-        "question": "What is the date of Dussehra in 2026 and when does the leave year start for Corallis Marine Services?",
-        "reason": "multi-doc expected facts are uninformative"
-      },
-      {
-        "question": "What is the maximum number of days I can take for parental leave in 2025?",
-        "reason": "answerable from the documents (leave_policy.pdf, similarity 0.64) - not a refusal case"
       }
     ],
     "validation_rules": [
@@ -586,6 +463,8 @@
       "each expected fact must have >= 0.6 token support in the source; numbers must match",
       "near-duplicate questions (Jaccard > 0.65) removed",
       "refusal questions the corpus covers (evidence probe) are rejected",
+      "refusal questions an independent answerability audit (judge model, verified quote) finds answerable are rejected",
+      "questions mentioning 'the excerpt'/passage (prompt leakage) are rejected",
       "expected facts must carry information (a number or >= 3 content words beyond the question)",
       "edge rewrites must keep the meaning (embedding similarity >= 0.5)"
     ],

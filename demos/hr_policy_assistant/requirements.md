@@ -1,42 +1,29 @@
 # Requirements - HR Policy Assistant
 
-**Purpose:** Provide clear answers to employee questions about HR policies and cite source documents
+**Purpose:** Provide shore‑based employees, contractors, and interns with clear answers to HR policy questions and cite the source documents.
 
 ## Brief
 
-> Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits. It should provide clear answers and cite the source documents.
+> Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits, and that explains how income tax (TDS) is calculated on their monthly salary. It should provide clear answers and cite the source documents.
 
 ## Scope
 
-The assistant answers questions about leave, attendance, holidays, and employee benefits for all staff categories covered by the supplied documents. It does not provide information on policies outside these documents, personal legal or medical advice, or details for seafarers, vessel crew, or contractors not explicitly mentioned.
+The assistant covers attendance and working‑hours rules, leave types and procedures, company holidays, and employee benefit programmes as described in the supplied HR‑POL‑005, HR‑POL‑003, and HR‑GDE‑011 documents. It does not address vessel crew policies, tax matters beyond the brief, or any personal/legal/medical/financial advice not explicitly covered in these documents.
 
-**Target audience:** Company employees  
-**Tone:** professional, concise
+**Target audience:** Shore‑based employees, contractors, and interns of Corallis Marine Services.  
+**Tone:** Professional and concise.
 
 ## Requested capabilities (from the brief)
 
-- answer employee questions about leave policies
-- answer employee questions about attendance policies
-- answer employee questions about holidays
-- answer employee questions about employee benefits
-- cite source documents
+- answer questions about leave policies
+- answer questions about attendance policies
+- answer questions about holidays
+- answer questions about employee benefits
+- explain income tax (TDS) calculation on monthly salary
+- cite source documents in responses
 
 ## Supported topics
 
-- Leave Year
-- Annual Leave
-- Carry Forward
-- Leave Encashment
-- Sick Leave
-- Casual Leave
-- Parental Leave
-- Maternity Leave
-- Paternity Leave
-- Adoption Leave
-- Bereavement Leave
-- Leave Without Pay
-- How to Apply
-- Contacts
 - Standard Working Hours
 - Flexible Working Hours
 - Recording Attendance
@@ -46,12 +33,20 @@ The assistant answers questions about leave, attendance, holidays, and employee 
 - Compensatory Off
 - Absence Without Notice
 - Attendance Records and Privacy
-- Company Holidays
-- Fixed Holidays
-- Restricted Holiday List
+- Annual/Earned Leave
+- Carry Forward of Leave
+- Leave Encashment
+- Sick Leave
+- Casual Leave
+- Parental Leave (Maternity, Paternity, Adoption)
+- Bereavement Leave
+- Leave Without Pay
+- Leave Application Process
+- Company Fixed Holidays
+- Restricted (Optional) Holidays
 - Group Medical Insurance
 - Group Term Life and Accident Cover
-- Annual Health Check-up
+- Annual Health Check‑up
 - Provident Fund and Gratuity
 - Meal Card
 - Learning and Certification Allowance
@@ -60,33 +55,29 @@ The assistant answers questions about leave, attendance, holidays, and employee 
 
 ## Must-answer topics
 
-- leave policies
-- attendance policies
-- holidays
-- employee benefits
-- source citations
+- Leave policies
+- Attendance policies
+- Company holidays
+- Employee benefits
 
 ## Must-refuse topics
 
-- questions about policies not documented in the supplied files
-- personal legal advice
-- medical advice
-- financial advice beyond document scope
-- uncovered contractor or intern policies
-- requests for non-HR related information
+- Tax matters beyond TDS
+- Personal legal advice
+- Medical advice
+- Financial advice not covered in HR documents
+- Any question outside the supplied HR policies
 - Questions unrelated to the provided documents
 - Information about specific individuals not stated in the documents
+- explain income tax (TDS) calculation on monthly salary (not supported by the provided documents)
 
 ## Unsupported requirements (flagged by the groundability guard)
 
-- (none)
+- explain income tax (TDS) calculation on monthly salary
 
 ## Partially supported requirements
 
-- answer employee questions about leave policies
-- answer employee questions about employee benefits
-- leave policies
-- attendance policies
+- (none)
 
 ## Document coverage
 
@@ -98,29 +89,33 @@ The assistant answers questions about leave, attendance, holidays, and employee 
 
 ## Clarifications
 
-- **Q:** Should the assistant also answer questions from contractors, interns, or only permanent staff?
-  **A:** Answer for all staff categories covered by the supplied documents, and refuse anything outside those categories _(default - no requester answer)_
-- **Q:** Should the assistant refuse to answer questions about policies not covered in the documents?
-  **A:** Refuse any question about policies not documented in the supplied files _(default - no requester answer)_
-- **Q:** What level of detail is preferred in the answers (brief vs. comprehensive)?
-  **A:** Provide concise answers with key points and source citations _(default - no requester answer)_
-- **Q:** Should the assistant provide guidance on how to apply for leave or attendance issues?
-  **A:** Include application steps if explicitly asked by the user _(default - no requester answer)_
-- **Q:** Is there a preferred format for citing source documents (e.g., document name and section)?
-  **A:** Use document name and section number as cited in the documents _(default - no requester answer)_
+- **Q:** Which employee groups (permanent staff, contractors, interns) should the assistant support?
+  **A:** Support all shore-based employees, contractors, and interns as covered by the documents. _(default - no requester answer)_
+- **Q:** How should the assistant handle questions about topics not covered in the provided documents (e.g., tax beyond TDS or vessel crew policies)?
+  **A:** Refuse or indicate lack of information for out‑of‑scope topics. _(default - no requester answer)_
+- **Q:** What level of detail or answer length is preferred (brief summary vs. full policy excerpt)?
+  **A:** Provide concise answers with key points, optionally offering to expand. _(default - no requester answer)_
+- **Q:** In what format should citations be presented (e.g., inline reference to document name and section)?
+  **A:** Cite as [Document Name – Section] inline. _(default - no requester answer)_
+- **Q:** Should the assistant prioritize any specific document when information overlaps (e.g., attendance vs. leave policies)?
+  **A:** Use the most recent version of the relevant policy document. _(default - no requester answer)_
 
 ## Assumptions
 
-- All staff categories mentioned in the documents are covered unless explicitly excluded
-- The assistant should refuse any question that falls outside the document scope
-- Removed 'seafarer or vessel crew policies' from must-refuse topics: the documents cover it (leave_policy.pdf).
+- All shore‑based employees, contractors, and interns are within scope as per the clarification.
+- When documents overlap, the most recent version (as indicated by version numbers) is authoritative.
+- Citation format will be inline as [Document Name – Section].
+- The assistant will provide concise key points and offer to expand if the user requests more detail.
+- Income tax (TDS) calculation is not present in the supplied documents, so the assistant will refuse such queries.
+- Removed 'Vessel crew policies' from must-refuse topics: the documents cover it (attendance_and_working_hours.docx).
+- Removed 'Income tax (TDS) calculation' from must-refuse topics: it contradicts the in-scope topic 'explain income tax (TDS) calculation on monthly salary' and the requester did not ask to exclude it.
 
 ## Acceptance criteria
 
-- Every factual answer cites a source document with document name and section
-- The assistant refuses any question about policies not documented in the supplied files
-- Answers are concise and professional
-- The assistant only answers for staff categories covered by the documents
-- The assistant does not provide personal legal, medical, or financial advice
+- Every factual answer includes an inline citation referencing the originating document and section.
+- The assistant refuses any query that falls under must_refuse_topics and returns a clear out‑of‑scope message.
+- Responses are limited to the information present in the supplied documents; no invented facts are used.
+- The assistant can correctly answer all items listed in must_answer_topics using the supported topics.
+- Answer tone remains professional and concise, with optional expansion offered on user request.
 
 **Approved:** yes (auto)

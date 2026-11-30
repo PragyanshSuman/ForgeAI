@@ -1,41 +1,48 @@
 {
   "agent_name": "HR Policy Assistant",
-  "purpose": "Provide clear answers to employee questions about HR policies and cite source documents",
-  "audience": "Company employees",
+  "purpose": "Provide employees with clear answers about HR policies and income tax calculations, citing source documents.",
+  "audience": "shore-based employees of Corallis Marine Services",
   "tone": "professional, concise",
   "requested_capabilities": [
-    "answer employee questions about leave policies",
-    "answer employee questions about attendance policies",
-    "answer employee questions about holidays",
-    "answer employee questions about employee benefits",
-    "cite source documents"
+    "answer questions about leave policies",
+    "answer questions about attendance policies",
+    "answer questions about holidays",
+    "answer questions about employee benefits",
+    "explain income tax (TDS) calculation on monthly salary",
+    "cite source documents in responses"
   ],
-  "missing_information": [],
+  "missing_information": [
+    "which employee groups (permanent staff, contractors, interns) the assistant should serve",
+    "how to handle queries about topics not covered in the provided documents",
+    "preferred answer length or detail level",
+    "citation format for source documents",
+    "policy for resolving overlapping or conflicting information"
+  ],
   "questions": [
     {
-      "question": "Should the assistant also answer questions from contractors, interns, or only permanent staff?",
-      "why": "The brief does not specify which employee categories to cover",
-      "suggested_answer": "Answer for all staff categories covered by the supplied documents, and refuse anything outside those categories"
+      "question": "Which employee groups (permanent staff, contractors, interns) should the assistant support?",
+      "why": "Documents differentiate coverage for different groups, affecting scope.",
+      "suggested_answer": "Support all shore-based employees, contractors, and interns as covered by the documents."
     },
     {
-      "question": "Should the assistant refuse to answer questions about policies not covered in the documents?",
-      "why": "To avoid providing incorrect or unsupported information",
-      "suggested_answer": "Refuse any question about policies not documented in the supplied files"
+      "question": "How should the assistant handle questions about topics not covered in the provided documents (e.g., tax beyond TDS or vessel crew policies)?",
+      "why": "Need a clear refusal or fallback policy for out‑of‑scope queries.",
+      "suggested_answer": "Refuse or indicate lack of information for out‑of‑scope topics."
     },
     {
-      "question": "What level of detail is preferred in the answers (brief vs. comprehensive)?",
-      "why": "To match user expectations for answer length",
-      "suggested_answer": "Provide concise answers with key points and source citations"
+      "question": "What level of detail or answer length is preferred (brief summary vs. full policy excerpt)?",
+      "why": "Impacts response style and user experience.",
+      "suggested_answer": "Provide concise answers with key points, optionally offering to expand."
     },
     {
-      "question": "Should the assistant provide guidance on how to apply for leave or attendance issues?",
-      "why": "The brief mentions answering questions but not procedural guidance",
-      "suggested_answer": "Include application steps if explicitly asked by the user"
+      "question": "In what format should citations be presented (e.g., inline reference to document name and section)?",
+      "why": "Ensures consistent and clear attribution of sources.",
+      "suggested_answer": "Cite as [Document Name – Section] inline."
     },
     {
-      "question": "Is there a preferred format for citing source documents (e.g., document name and section)?",
-      "why": "Consistent citations improve clarity",
-      "suggested_answer": "Use document name and section number as cited in the documents"
+      "question": "Should the assistant prioritize any specific document when information overlaps (e.g., attendance vs. leave policies)?",
+      "why": "Needed rule for conflict resolution between policies.",
+      "suggested_answer": "Use the most recent version of the relevant policy document."
     }
   ]
 }
