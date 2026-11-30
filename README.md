@@ -13,6 +13,20 @@ It distrusts its own pipeline: every model output that matters is checked determ
 * **LLMs:** Ollama (default: `qwen2.5:3b` generator, `llama3.2:3b` judge), any OpenAI-compatible API, or Anthropic, selected by configuration
 * **Deploy:** Render (API + factory) and Vercel (UI), from the same codebase
 
+
+## Submission links
+
+| | |
+|---|---|
+| **Live app** | https://forgeai-henna.vercel.app |
+| **Demo video** (about 6 min) | https://github.com/PragyanshSuman/ForgeAI/releases/download/v1.0/ForgeAI_demo.mp4 |
+| **Backend API** (OpenAPI docs) | https://forgeai-backend-303a.onrender.com/docs |
+| **Repository** | https://github.com/PragyanshSuman/ForgeAI |
+
+The backend runs on Render's free tier, which sleeps when idle: the first request after a pause can take about a
+minute while it wakes up. The committed demo runs are loaded on every start, so the dashboard, reports and agent
+playground always have content.
+
 ---
 
 ## How the 9 core requirements are met
