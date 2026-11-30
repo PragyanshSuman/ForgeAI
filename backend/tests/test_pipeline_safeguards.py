@@ -282,6 +282,18 @@ def test_live_run_regression_tax_topic_and_calculator():
     assert only_for_unsupported("calculator", req) == unsupported
 
 
+def test_tool_keywords_match_whole_words_and_style_requirements_are_behavioural():
+    """Live-run regressions: 'sum' matched 'Summarize ...' (calculator attached to an HR agent), and
+    'cite source documents in responses' was checked against the documents and marked unsupported."""
+    from app.agents.evidence import is_behavioural
+    from app.agents.tool_selector import keyword_hits
+
+    assert keyword_hits("calculator", "summarize sick, casual, and parental leave provisions") == []
+    assert keyword_hits("calculator", "explain how tds is calculated") == ["calculate"]
+    assert is_behavioural("cite source documents in responses")
+    assert not is_behavioural("explain income tax (TDS) calculation on monthly salary")
+
+
 def test_report_never_calls_hosted_models_local():
     s = describe_models({"generator": "openai:openai/gpt-oss-20b", "judge": "ollama:llama3.2:3b"})
     assert "gpt-oss-20b, hosted API" in s and "llama3.2:3b, local (Ollama)" in s

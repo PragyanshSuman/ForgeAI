@@ -15,6 +15,7 @@ from app.utils.text import _stem, content_tokens
 FILLER = set("""provide provides providing clear clearly answer answers answering answered question questions query queries
 help helps helping assist assists assistant user users employee's give gives explain explains explaining able ability
 information info details detail regarding related relevant identify identifies identifying understand understanding
+response responses reply replies answer answers output outputs
 check checks checking search searches searching find finds look lookup support supports respond responds staff
 specific general various company many much get gets got does tell know need want like stated mentioned specified provided covered
 available unclear missing exact exactly policy policies rule rules procedure current worked currently

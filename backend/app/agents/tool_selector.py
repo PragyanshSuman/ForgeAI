@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 
 from app.agents.context import FactoryContext
 from app.schemas.agent import ToolBinding, ToolSelectionLLM
@@ -19,7 +20,9 @@ def requirement_text(req: Requirements) -> str:
 
 
 def keyword_hits(tool_name: str, text: str) -> list[str]:
-    return [k for k in REGISTRY[tool_name].relevance_keywords if k in text]
+    """Whole-word matches (plus simple inflections): 'sum' must not match 'summarize', 'cost' not 'costume'."""
+    return [k for k in REGISTRY[tool_name].relevance_keywords
+            if re.search(r"(?<![a-z])" + re.escape(k) + r"(?:s|es|d|ed|ing)?(?![a-z])", text)]
 
 
 def only_for_unsupported(tool_name: str, req: Requirements) -> str | None:
