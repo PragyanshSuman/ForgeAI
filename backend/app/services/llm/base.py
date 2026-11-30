@@ -132,6 +132,7 @@ class LLMProvider(ABC):
                 code = e.response.status_code
                 if code == 429:
                     last, rate_limited = e, rate_limited + 1
+                    log.warning("429 from %s: %s", self.name, e.response.text[:300])
                     retry_after = _retry_after_seconds(e)
                 elif code in (408, 409, 425) or code >= 500:
                     last = e

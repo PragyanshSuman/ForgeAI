@@ -77,8 +77,14 @@ class OpenAICompatProvider(LLMProvider):
         return {"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}
 
     def _complete(self, messages, *, json_schema, temperature, max_tokens) -> LLMResponse:
+        out_tokens = max(max_tokens, self.min_output_tokens)
+        if self.limiter.tpm:
+            # Providers reject (429) any single request whose prompt + max_tokens exceeds the per-minute token limit,
+            # however long the client waits. Keep the reservation under the ceiling (never below what was asked for).
+            prompt_est = sum(len(m.get("content", "")) for m in messages) // 3 + 300
+            out_tokens = max(max_tokens, min(out_tokens, self.limiter.tpm - prompt_est))
         payload: dict[str, Any] = {"model": self.model, "messages": messages,
-                                   "temperature": temperature, "max_tokens": max(max_tokens, self.min_output_tokens)}
+                                   "temperature": temperature, "max_tokens": out_tokens}
         if self.reasoning_effort:
             payload["reasoning_effort"] = self.reasoning_effort
         if json_schema is not None:
