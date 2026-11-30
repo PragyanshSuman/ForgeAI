@@ -34,7 +34,7 @@ services:
       - key: OPENAI_API_KEY
         sync: false
       - key: LLM_MODEL
-        value: openai/gpt-oss-20b
+        value: openai/gpt-oss-120b
       - key: JUDGE_PROVIDER
         value: openai
       - key: JUDGE_MODEL
