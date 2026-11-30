@@ -7,17 +7,14 @@ services:
     runtime: docker
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
-    # "starter" (or higher) is needed for the persistent disk below and for the ~1.5 GB RAM that
-    # sentence-transformers uses. On the free plan, remove the disk block, set EMBEDDING_PROVIDER=tfidf
-    # and use STORAGE_BACKEND=s3 so artifacts survive restarts.
-    plan: starter
+    # Free plan (512 MB RAM, no disk): TF-IDF embeddings instead of torch, and local storage that resets on restart.
+    # The committed demo runs are re-imported on every start, so the dashboard and playground always have content.
+    # For durable run history: plan: starter + a disk at /var/data (STORAGE_DIR=/var/data/artifacts,
+    # DATABASE_URL=sqlite:////var/data/forgeai.db), or STORAGE_BACKEND=s3. See docs/DEPLOYMENT.md.
+    plan: free
     region: oregon
     healthCheckPath: /api/health
     autoDeploy: true
-    disk:
-      name: forgeai-data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: APP_ENV
         value: production
@@ -43,13 +40,9 @@ services:
       - key: JUDGE_MODEL
         value: qwen/qwen3.8-27b   # different family from the generator; verify names in your provider console
       - key: EMBEDDING_PROVIDER
-        value: sentence_transformers
+        value: tfidf
       - key: STORAGE_BACKEND
         value: local
-      - key: STORAGE_DIR
-        value: /var/data/artifacts
-      - key: DATABASE_URL
-        value: sqlite:////var/data/forgeai.db
       - key: MAX_WORKERS
         value: "1"
       - key: LLM_REASONING_EFFORT
@@ -60,3 +53,10 @@ services:
         value: "4096"
       - key: LLM_MAX_RETRIES
         value: "6"
+      # Groq free tier: 8,000 tokens/min per model - throttle just below it so runs wait instead of hitting 429s
+      - key: LLM_TOKENS_PER_MINUTE
+        value: "7600"
+      - key: JUDGE_TOKENS_PER_MINUTE
+        value: "7600"
+      - key: IMPORT_DEMOS_ON_STARTUP
+        value: "true"
