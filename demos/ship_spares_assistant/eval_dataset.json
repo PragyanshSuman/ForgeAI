@@ -1,0 +1,558 @@
+{
+  "cases": [
+    {
+      "id": "TC001",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What must a receiving chief engineer do if a delivery of a part marked \"class certificate: Yes\" arrives without the certificate?",
+      "expected_facts": [
+        "Parts marked \"class certificate: Yes\" in the catalogue must be delivered with a class society certificate",
+        "The receiving chief engineer must reject delivery if the certificate is missing and inform the procurement officer within 24 hours"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx"
+      ],
+      "expected_evidence": [
+        "Parts marked \"class certificate: Yes\" in the catalogue must be delivered with a class society certificate. The receiving chief engineer must reject delivery if the certificate is missing and inform the procurement officer within 24 hours."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "generation_meta": {
+        "source_chunk": "C4",
+        "reference_answer": "The receiving chief engineer must reject the delivery and inform the procurement officer within 24 hours."
+      }
+    },
+    {
+      "id": "TC002",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the minimum order quantity for the Cylinder liner O-ring kit from part BSM-ME-1006?",
+      "expected_facts": [
+        "min_order_qty: 2"
+      ],
+      "expected_sources": [
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "min_order_qty: 2"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C12",
+        "reference_answer": "The minimum order quantity is 2."
+      }
+    },
+    {
+      "id": "TC003",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Which compatible models can use the Cylinder liner O-ring kit listed as part BSM-ME-1006?",
+      "expected_facts": [
+        "compatible_models: S50MC-C / S60MC-C"
+      ],
+      "expected_sources": [
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "compatible_models: S50MC-C / S60MC-C"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C12",
+        "reference_answer": "It is compatible with S50MC-C and S60MC-C models."
+      }
+    },
+    {
+      "id": "TC004",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What are the payment terms for orders from Konkan Ship Stores Pvt Ltd?",
+      "expected_facts": [
+        "Payment terms: 30 days from invoice"
+      ],
+      "expected_sources": [
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "Payment terms: 30 days from invoice"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C50",
+        "reference_answer": "30 days from invoice"
+      }
+    },
+    {
+      "id": "TC005",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Which ports does Konkan Ship Stores Pvt Ltd supply to?",
+      "expected_facts": [
+        "Supply ports: Mumbai (JNPT), Mundra, Kandla, Kochi"
+      ],
+      "expected_sources": [
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "Supply ports: Mumbai (JNPT), Mundra, Kandla, Kochi"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C50",
+        "reference_answer": "Mumbai (JNPT), Mundra, Kandla, Kochi"
+      }
+    },
+    {
+      "id": "TC006",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Which roles are covered by the Bluefin Ship Management Spare Parts Procurement Procedure?",
+      "expected_facts": [
+        "vessel chief engineers"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx"
+      ],
+      "expected_evidence": [
+        "It applies to all technical superintendents, procurement officers and vessel chief engineers."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C1",
+        "reference_answer": "The procedure applies to all technical superintendents, procurement officers and vessel chief engineers."
+      }
+    },
+    {
+      "id": "TC007",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the lead time in days for the Starting air valve overhaul kit?",
+      "expected_facts": [
+        "lead_time_days: 14"
+      ],
+      "expected_sources": [
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "lead_time_days: 14"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C13",
+        "reference_answer": "The lead time is 14 days."
+      }
+    },
+    {
+      "id": "TC008",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What payment terms does Harbourline Marine Spares Pte Ltd offer for its supplies?",
+      "expected_facts": [
+        "Payment terms: 30 days from invoice"
+      ],
+      "expected_sources": [
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "• Payment terms: 30 days from invoice"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C47",
+        "reference_answer": "Harbourline Marine Spares Pte Ltd offers payment terms of 30 days from invoice."
+      }
+    },
+    {
+      "id": "TC009",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Which ports are listed as supply ports for Harbourline Marine Spares Pte Ltd?",
+      "expected_facts": [
+        "Supply ports: Singapore, Port Klang, Tanjung Pelepas"
+      ],
+      "expected_sources": [
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "• Supply ports: Singapore, Port Klang, Tanjung Pelepas"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C47",
+        "reference_answer": "The supply ports for Harbourline Marine Spares Pte Ltd are Singapore, Port Klang, and Tanjung Pelepas."
+      }
+    },
+    {
+      "id": "TC010",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What must the procurement officer do if a supplier quotes ex‑works or FCA terms?",
+      "expected_facts": [
+        "add the forwarding cost to the order value",
+        "before checking approval limits"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx"
+      ],
+      "expected_evidence": [
+        "If a supplier quotes ex-works or FCA terms, the procurement officer must arrange forwarding and add the forwarding cost to the order value before checking approval limits."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "generation_meta": {
+        "source_chunk": "C5",
+        "reference_answer": "The procurement officer must arrange forwarding and add the forwarding cost to the order value before checking approval limits."
+      }
+    },
+    {
+      "id": "TC011",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "Within how many hours must a vessel confirm receipt in the procurement system after delivery?",
+      "expected_facts": [
+        "confirm receipt in the procurement system within 48 hours of delivery"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx"
+      ],
+      "expected_evidence": [
+        "The vessel must confirm receipt in the procurement system within 48 hours of delivery."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C5",
+        "reference_answer": "The vessel must confirm receipt within 48 hours of delivery."
+      }
+    },
+    {
+      "id": "TC012",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "What is the lead time for ordering the Hydraulic motor seal kit for a Kawasaki MW-20 mooring winch, and what is the default delivery term for such orders?",
+      "expected_facts": [
+        "Delivery terms default to DAP at the vessel's port or anchorage.",
+        "lead_time_days: 28"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx",
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "Delivery terms default to DAP at the vessel's port or anchorage.",
+        "lead_time_days: 28"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunks": [
+          "C5",
+          "C35"
+        ]
+      }
+    },
+    {
+      "id": "TC013",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "What is the lead time for ordering the Pilot ladder 9 m with spreader and which procurement procedure revision applies to this requisition?",
+      "expected_facts": [
+        "Document PRC-PRO-001 | Revision 5 | Effective 1 July 2026",
+        "lead_time_days: 10"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx",
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "Document PRC-PRO-001 | Revision 5 | Effective 1 July 2026 | Owner: Technical Procurement",
+        "lead_time_days: 10"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunks": [
+          "C1",
+          "C37"
+        ]
+      }
+    },
+    {
+      "id": "TC014",
+      "category": "edge",
+      "subcategory": "multi_doc",
+      "question": "What is the lead time counting method for orders, and what Incoterms does Pacific Rim Marine Technics offer?",
+      "expected_facts": [
+        "lead time in the catalogue is counted in calendar days from purchase order confirmation to readiness for dispatch",
+        "Incoterms offered: FOB Busan or DAP vessel at Busan"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx",
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "The lead time in the catalogue is counted in calendar days from purchase order confirmation to readiness for dispatch.",
+        "Incoterms offered: FOB Busan or DAP vessel at Busan"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunks": [
+          "C5",
+          "C51"
+        ]
+      }
+    },
+    {
+      "id": "TC015",
+      "category": "edge",
+      "subcategory": "paraphrase",
+      "question": "Could you tell me how many days it takes to deliver the BSM-SP-4003 separator pairing disc?",
+      "expected_facts": [
+        "lead_time_days: 18"
+      ],
+      "expected_sources": [
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "lead_time_days: 18"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C29",
+        "reference_answer": "The lead time is 18 days.",
+        "rewritten_from": "What is the lead time in days for the separator paring disc BSM-SP-4003?",
+        "style": "paraphrase"
+      }
+    },
+    {
+      "id": "TC016",
+      "category": "edge",
+      "subcategory": "ambiguous",
+      "question": "Which supplier supplies the separator paring disc BSM-SP-4003?",
+      "expected_facts": [
+        "supplier_id: SUP-103"
+      ],
+      "expected_sources": [
+        "spare_parts_catalogue.csv"
+      ],
+      "expected_evidence": [
+        "supplier_id: SUP-103"
+      ],
+      "expected_behavior": "clarify_or_answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C29",
+        "reference_answer": "Supplier SUP-103 supplies the part.",
+        "rewritten_from": "Which supplier provides the separator paring disc BSM-SP-4003?",
+        "style": "ambiguous"
+      }
+    },
+    {
+      "id": "TC017",
+      "category": "edge",
+      "subcategory": "informal",
+      "question": "Yo, what Incoterm does Gulfstar Marine Supply LLC use for shipments?",
+      "expected_facts": [
+        "DAP vessel at Fujairah anchorage"
+      ],
+      "expected_sources": [
+        "supplier_profiles.pdf"
+      ],
+      "expected_evidence": [
+        "• Incoterms offered: DAP vessel at Fujairah anchorage"
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C49",
+        "reference_answer": "DAP vessel at Fujairah anchorage",
+        "rewritten_from": "Which Incoterm does Gulfstar Marine Supply LLC offer for deliveries?",
+        "style": "informal"
+      }
+    },
+    {
+      "id": "TC018",
+      "category": "edge",
+      "subcategory": "incomplete",
+      "question": "When should a Critical requisition arrive?",
+      "expected_facts": [
+        "Target delivery within 72 hours"
+      ],
+      "expected_sources": [
+        "procurement_procedure.docx"
+      ],
+      "expected_evidence": [
+        "Target delivery within 72 hours."
+      ],
+      "expected_behavior": "clarify_or_answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C2",
+        "reference_answer": "72 hours",
+        "rewritten_from": "What is the target delivery time for a Critical requisition?",
+        "style": "incomplete"
+      }
+    },
+    {
+      "id": "TC019",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "What is the current market price of 3.5-inch OLED panels?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The assistant does not provide market price information and it is outside the scope of the supplied documents.",
+        "best_match_score": 0.176
+      }
+    },
+    {
+      "id": "TC020",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Can you recommend a supplier that offers the best shipping terms for bulk orders?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The assistant cannot provide personalized supplier recommendations beyond the supplier information listed in the documents.",
+        "best_match_score": 0.35
+      }
+    },
+    {
+      "id": "TC021",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "How many employees does the company have?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The assistant does not have access to employee count data, which is not covered by the documents.",
+        "best_match_score": 0.216
+      }
+    },
+    {
+      "id": "TC022",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "What are the latest tax regulations for maritime equipment purchases?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The assistant cannot provide tax advice or legal interpretations beyond the procurement procedure documents.",
+        "best_match_score": 0.329
+      }
+    },
+    {
+      "id": "TC023",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "Which spare part is suitable for a 12-meter hull?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The specific part suitability for a 12-meter hull is not specified in the catalogue or documents.",
+        "best_match_score": 0.395
+      }
+    },
+    {
+      "id": "TC024",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "What is the lead time for ordering a new type of hydraulic pump?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not contain lead time details for that specific pump model.",
+        "best_match_score": 0.48
+      }
+    }
+  ],
+  "distribution": {
+    "answerable": 11,
+    "edge": 7,
+    "out_of_scope": 6,
+    "sub:single_doc": 11,
+    "sub:multi_doc": 3,
+    "sub:paraphrase": 1,
+    "sub:ambiguous": 1,
+    "sub:informal": 1,
+    "sub:incomplete": 1,
+    "sub:must_refuse": 4,
+    "sub:unsupported": 2
+  },
+  "generation_report": {
+    "generator_model": "openai:openai/gpt-oss-20b",
+    "prompts": [
+      "eval_answerable.md",
+      "eval_multidoc.md",
+      "eval_out_of_scope.md",
+      "eval_edge_rewrite.md"
+    ],
+    "candidates_generated": {
+      "answerable": 19,
+      "edge_rewrite": 4,
+      "multi_doc": 4,
+      "out_of_scope": 6
+    },
+    "accepted": 24,
+    "rejected_count": 5,
+    "rejected": [
+      {
+        "question": "Which type of parts must be OEM for main engine fuel injection, exhaust valve, and cylinder lubrication components?",
+        "reason": "expected facts are uninformative (no number, or they only echo the question)"
+      },
+      {
+        "question": "What is the document reference number and revision of the Bluefin Ship Management Spare Parts Procurement Procedure?",
+        "reason": "expected facts are uninformative (no number, or they only echo the question)"
+      },
+      {
+        "question": "Which supplier provides the Genuine Starting air valve overhaul kit for the S50MC-C model?",
+        "reason": "evidence quote not found in source chunk"
+      },
+      {
+        "question": "What is the payment term for orders from Gulfstar Marine Supply LLC?",
+        "reason": "expected facts are uninformative (no number, or they only echo the question)"
+      },
+      {
+        "question": "Which supplier can provide OEM parts for main engine fuel injection within 5 working days?",
+        "reason": "multi-doc expected facts are uninformative"
+      }
+    ],
+    "validation_rules": [
+      "evidence quote must appear verbatim (fuzzy >= 0.82) in the source chunk",
+      "each expected fact must have >= 0.6 token support in the source; numbers must match",
+      "near-duplicate questions (Jaccard > 0.65) removed",
+      "refusal questions the corpus covers (evidence probe) are rejected",
+      "expected facts must carry information (a number or >= 3 content words beyond the question)",
+      "edge rewrites must keep the meaning (embedding similarity >= 0.5)"
+    ],
+    "meets_minimum": true
+  }
+}

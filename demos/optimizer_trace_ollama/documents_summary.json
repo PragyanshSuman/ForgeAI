@@ -1,0 +1,19 @@
+[
+  {
+    "doc_id": "De3f38f55",
+    "filename": "canteen_policy.txt",
+    "doc_type": "txt",
+    "chars": 543,
+    "pages": null,
+    "rows": null,
+    "columns": null,
+    "preview": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal subsidy\nEach employee receives a subsidy of INR 60 per lunch. Visitors pay the full price of INR 150 per lunch.\n\n3. Special diets\nVegetarian and vegan meals are available every day. Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.\n\n4. Feedback\nFeedback on food quality is reviewed every month by the canteen committee, which has 5 members.",
+    "headings": [
+      "1. Opening hours",
+      "2. Meal subsidy",
+      "3. Special diets",
+      "4. Feedback"
+    ],
+    "injection_flags": []
+  }
+]

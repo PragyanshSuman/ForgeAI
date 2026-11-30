@@ -1,0 +1,1 @@
+Create an assistant that answers staff questions about the office canteen: opening hours, meal subsidies and special diets.

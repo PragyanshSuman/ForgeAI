@@ -1,0 +1,447 @@
+{
+  "id": "run-bc3aac64a130",
+  "brief": "Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits. It should provide clear answers and cite the source documents.",
+  "status": "completed",
+  "current_stage": "reporting",
+  "source": "user",
+  "agent_name": "HR Policy Assistant",
+  "options": {
+    "auto_answer": true,
+    "require_approval": false,
+    "auto_approve": true,
+    "cli": true
+  },
+  "stages": [
+    {
+      "key": "ingestion",
+      "label": "Document ingestion",
+      "status": "completed",
+      "message": "3 documents parsed, 11,212 characters",
+      "started_at": "2026-11-29T16:12:14+00:00",
+      "finished_at": "2026-11-29T16:12:15+00:00",
+      "progress": null
+    },
+    {
+      "key": "requirements",
+      "label": "Requirements analysis",
+      "status": "completed",
+      "message": "5 must-answer, 8 must-refuse topics",
+      "started_at": "2026-11-29T16:12:15+00:00",
+      "finished_at": "2026-11-29T16:12:45+00:00",
+      "progress": null
+    },
+    {
+      "key": "groundability",
+      "label": "Groundability checking",
+      "status": "completed",
+      "message": "5 supported, 4 partially supported, 0 unsupported of 9 requirements checked.",
+      "started_at": "2026-11-29T16:12:45+00:00",
+      "finished_at": "2026-11-29T16:13:11+00:00",
+      "progress": null
+    },
+    {
+      "key": "generation",
+      "label": "Agent generation",
+      "status": "completed",
+      "message": "tools: none; top_k=5, chunk=700",
+      "started_at": "2026-11-29T16:13:11+00:00",
+      "finished_at": "2026-11-29T16:13:29+00:00",
+      "progress": null
+    },
+    {
+      "key": "eval_generation",
+      "label": "Evaluation generation",
+      "status": "completed",
+      "message": "24 validated cases (14 rejected): answerable=11, edge=7, out_of_scope=6",
+      "started_at": "2026-11-29T16:13:29+00:00",
+      "finished_at": "2026-11-29T16:15:42+00:00",
+      "progress": null
+    },
+    {
+      "key": "judging",
+      "label": "Automated judging",
+      "status": "completed",
+      "message": "baseline score 91.7% (22/24)",
+      "started_at": "2026-11-29T16:15:42+00:00",
+      "finished_at": "2026-11-29T16:20:51+00:00",
+      "progress": {
+        "done": 24,
+        "total": 24,
+        "label": "baseline"
+      }
+    },
+    {
+      "key": "optimization",
+      "label": "Critic & optimization",
+      "status": "completed",
+      "message": "0 iteration(s); 91.7% -> 91.7%; quality threshold 85% met before iteration 1",
+      "started_at": "2026-11-29T16:20:51+00:00",
+      "finished_at": "2026-11-29T16:20:51+00:00",
+      "progress": null
+    },
+    {
+      "key": "reporting",
+      "label": "Final reporting",
+      "status": "completed",
+      "message": "final score 91.7%",
+      "started_at": "2026-11-29T16:20:51+00:00",
+      "finished_at": "2026-11-29T16:20:51+00:00",
+      "progress": null
+    }
+  ],
+  "events": [
+    {
+      "t": "2026-11-29T16:12:13+00:00",
+      "stage": "system",
+      "msg": "run created"
+    },
+    {
+      "t": "2026-11-29T16:12:14+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T16:12:14+00:00",
+      "stage": "ingestion",
+      "msg": "parsing documents"
+    },
+    {
+      "t": "2026-11-29T16:12:15+00:00",
+      "stage": "ingestion",
+      "msg": "completed: 3 documents parsed, 11,212 characters"
+    },
+    {
+      "t": "2026-11-29T16:12:15+00:00",
+      "stage": "requirements",
+      "msg": "intake interviewer analysing brief and documents"
+    },
+    {
+      "t": "2026-11-29T16:12:43+00:00",
+      "stage": "requirements",
+      "msg": "unattended mode: 5 question(s) answered with interviewer defaults"
+    },
+    {
+      "t": "2026-11-29T16:12:43+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T16:12:43+00:00",
+      "stage": "requirements",
+      "msg": "writing requirements document"
+    },
+    {
+      "t": "2026-11-29T16:12:45+00:00",
+      "stage": "requirements",
+      "msg": "must-refuse topic 'seafarer or vessel crew policies' is covered by leave_policy.pdf; removed"
+    },
+    {
+      "t": "2026-11-29T16:12:45+00:00",
+      "stage": "requirements",
+      "msg": "completed: 5 must-answer, 8 must-refuse topics"
+    },
+    {
+      "t": "2026-11-29T16:12:45+00:00",
+      "stage": "groundability",
+      "msg": "checking every requirement against document evidence"
+    },
+    {
+      "t": "2026-11-29T16:12:46+00:00",
+      "stage": "groundability",
+      "msg": "'answer employee questions about leave policies': partial"
+    },
+    {
+      "t": "2026-11-29T16:12:47+00:00",
+      "stage": "groundability",
+      "msg": "'answer employee questions about attendance policies': supported"
+    },
+    {
+      "t": "2026-11-29T16:12:49+00:00",
+      "stage": "groundability",
+      "msg": "'answer employee questions about holidays': supported"
+    },
+    {
+      "t": "2026-11-29T16:12:51+00:00",
+      "stage": "groundability",
+      "msg": "'answer employee questions about employee benefits': partial"
+    },
+    {
+      "t": "2026-11-29T16:12:53+00:00",
+      "stage": "groundability",
+      "msg": "'leave policies': partial"
+    },
+    {
+      "t": "2026-11-29T16:12:59+00:00",
+      "stage": "groundability",
+      "msg": "'attendance policies': partial"
+    },
+    {
+      "t": "2026-11-29T16:13:11+00:00",
+      "stage": "groundability",
+      "msg": "'holidays': supported"
+    },
+    {
+      "t": "2026-11-29T16:13:11+00:00",
+      "stage": "groundability",
+      "msg": "completed: 5 supported, 4 partially supported, 0 unsupported of 9 requirements checked."
+    },
+    {
+      "t": "2026-11-29T16:13:11+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T16:13:11+00:00",
+      "stage": "generation",
+      "msg": "generating agent definition"
+    },
+    {
+      "t": "2026-11-29T16:13:29+00:00",
+      "stage": "generation",
+      "msg": "completed: tools: none; top_k=5, chunk=700"
+    },
+    {
+      "t": "2026-11-29T16:13:29+00:00",
+      "stage": "eval_generation",
+      "msg": "generating test cases from the documents"
+    },
+    {
+      "t": "2026-11-29T16:15:00+00:00",
+      "stage": "eval_generation",
+      "msg": "15 validated answerable cases"
+    },
+    {
+      "t": "2026-11-29T16:15:42+00:00",
+      "stage": "eval_generation",
+      "msg": "completed: 24 validated cases (14 rejected): answerable=11, edge=7, out_of_scope=6"
+    },
+    {
+      "t": "2026-11-29T16:15:42+00:00",
+      "stage": "judging",
+      "msg": "running agent on every test case and judging answers"
+    },
+    {
+      "t": "2026-11-29T16:16:03+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC001 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:14+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC002 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:25+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC003 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:45+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC004 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:54+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC005 PASS"
+    },
+    {
+      "t": "2026-11-29T16:17:13+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC006 PASS"
+    },
+    {
+      "t": "2026-11-29T16:17:23+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC007 PASS"
+    },
+    {
+      "t": "2026-11-29T16:17:42+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC008 PASS"
+    },
+    {
+      "t": "2026-11-29T16:17:47+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC009 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:06+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC010 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:15+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC011 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:27+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC012 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:38+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC013 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:58+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC014 FAIL (prompt_defect)"
+    },
+    {
+      "t": "2026-11-29T16:19:03+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC015 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:21+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC016 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:30+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC017 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:49+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC018 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:59+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC019 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:18+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC020 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:20:28+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC021 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:28+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC022 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:47+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC023 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC024 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "judging",
+      "msg": "completed: baseline score 91.7% (22/24)"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "optimization",
+      "msg": "classifying failures and applying targeted fixes"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "optimization",
+      "msg": "completed: 0 iteration(s); 91.7% -> 91.7%; quality threshold 85% met before iteration 1"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "reporting",
+      "msg": "writing final report"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "reporting",
+      "msg": "completed: final score 91.7%"
+    },
+    {
+      "t": "2026-11-29T16:20:51+00:00",
+      "stage": "system",
+      "msg": "status -> completed"
+    }
+  ],
+  "metrics": {
+    "budget": {
+      "llm_calls": 60,
+      "prompt_tokens": 71116,
+      "completion_tokens": 9651,
+      "total_tokens": 80767,
+      "elapsed_seconds": 517.9,
+      "limits": {
+        "max_calls": 900,
+        "max_tokens": 3000000,
+        "max_seconds": 21600
+      },
+      "per_stage": {
+        "intake": {
+          "calls": 1,
+          "tokens": 2147,
+          "seconds": 2.67
+        },
+        "requirements": {
+          "calls": 1,
+          "tokens": 2210,
+          "seconds": 2.11
+        },
+        "groundability": {
+          "calls": 7,
+          "tokens": 8469,
+          "seconds": 25.18
+        },
+        "agent_generation": {
+          "calls": 1,
+          "tokens": 1558,
+          "seconds": 6.28
+        },
+        "tool_selection": {
+          "calls": 1,
+          "tokens": 888,
+          "seconds": 11.58
+        },
+        "eval_generation": {
+          "calls": 23,
+          "tokens": 18348,
+          "seconds": 131.73
+        },
+        "agent_answer": {
+          "calls": 23,
+          "tokens": 42429,
+          "seconds": 301.85
+        },
+        "judge": {
+          "calls": 3,
+          "tokens": 4718,
+          "seconds": 4.44
+        }
+      }
+    },
+    "initial_score": 0.917,
+    "final_score": 0.917,
+    "passed": 22,
+    "total": 24,
+    "iterations": 0,
+    "groundedness": 0.958,
+    "correctness": 0.917,
+    "refusal_accuracy": 0.958,
+    "citation_accuracy": 1.0,
+    "models": {
+      "generator": "openai:openai/gpt-oss-20b",
+      "judge": "openai:qwen/qwen3.8-27b",
+      "embedding": "sentence_transformers:sentence-transformers/all-MiniLM-L6-v2"
+    }
+  },
+  "error": null,
+  "created_at": "2026-11-29T16:12:13.930502",
+  "updated_at": "2026-11-29T16:20:51.920334"
+}

@@ -1,0 +1,1 @@
+Create an AI assistant that helps procurement staff search a ship spare-parts catalogue, understand product specifications, check supplier information, and identify relevant procurement details.

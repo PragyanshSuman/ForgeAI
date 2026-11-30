@@ -1,0 +1,1 @@
+Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits, and that explains how income tax (TDS) is calculated on their monthly salary. It should provide clear answers and cite the source documents.

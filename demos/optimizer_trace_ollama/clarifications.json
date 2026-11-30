@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Should the assistant also answer questions from contractors, or only permanent staff?",
+    "answer": "All staff covered by the documents, including contractors where the policy mentions them.",
+    "why": "To clarify the scope of the assistant's audience",
+    "answered_by": "requester"
+  },
+  {
+    "question": "Should the assistant also handle special requests for gluten-free meals?",
+    "answer": "Yes, include this capability",
+    "why": "To determine if the assistant should include this capability",
+    "answered_by": "default"
+  },
+  {
+    "question": "Should the assistant handle feedback on food quality?",
+    "answer": "Yes, include this capability",
+    "why": "To determine if the assistant should include this capability",
+    "answered_by": "default"
+  },
+  {
+    "question": "Should the assistant handle vegetarian and vegan meals?",
+    "answer": "Yes, include this capability",
+    "why": "To determine if the assistant should include this capability",
+    "answered_by": "default"
+  }
+]

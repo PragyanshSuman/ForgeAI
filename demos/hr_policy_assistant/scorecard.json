@@ -1,0 +1,38 @@
+[
+  {
+    "iteration": 0,
+    "version": 0,
+    "score": 0.917,
+    "kept": true,
+    "metrics": {
+      "overall_score": 0.917,
+      "passed": 22,
+      "failed": 2,
+      "groundedness": 0.958,
+      "correctness": 0.917,
+      "citation_accuracy": 1.0,
+      "refusal_accuracy": 0.958,
+      "failure_categories": {
+        "prompt_defect": 1,
+        "hallucination": 1
+      },
+      "by_category": {
+        "answerable": {
+          "total": 11,
+          "passed": 11,
+          "pass_rate": 1.0
+        },
+        "edge": {
+          "total": 7,
+          "passed": 6,
+          "pass_rate": 0.857
+        },
+        "out_of_scope": {
+          "total": 6,
+          "passed": 5,
+          "pass_rate": 0.833
+        }
+      }
+    }
+  }
+]

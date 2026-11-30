@@ -1,0 +1,1 @@
+Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits. It should provide clear answers and cite the source documents.

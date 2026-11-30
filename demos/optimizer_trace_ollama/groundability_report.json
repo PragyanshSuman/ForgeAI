@@ -1,0 +1,90 @@
+{
+  "items": [
+    {
+      "requirement": "answer questions about opening hours",
+      "kind": "capability",
+      "status": "supported",
+      "rationale": "The excerpts contain the information needed to answer questions about opening hours.",
+      "evidence": [
+        {
+          "source": "canteen_policy.txt",
+          "chunk_id": "C1",
+          "quote": "<excerpt id='C1' source='canteen_policy.txt'>Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.</excerpt>",
+          "score": 0.691
+        }
+      ],
+      "verified_quotes": 1,
+      "unverified_quotes": 0,
+      "rejected_quotes": [],
+      "satisfied_by_tool": null,
+      "recommendation": "The excerpts clearly state the opening hours of the staff canteen, which can be used to answer questions about opening hours.",
+      "status_overridden": null
+    },
+    {
+      "requirement": "answer questions about meal subsidy",
+      "kind": "capability",
+      "status": "supported",
+      "rationale": "The excerpts contain information about meal subsidy, special diets, and feedback on food quality.",
+      "evidence": [
+        {
+          "source": "canteen_policy.txt",
+          "chunk_id": "C1",
+          "quote": "<excerpt id=\"C1\" source=\"canteen_policy.txt\">Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal subsidy\nEach employee receives a subsidy of INR 60 per lunch. Visitors pay the full price of INR…",
+          "score": 0.632
+        }
+      ],
+      "verified_quotes": 1,
+      "unverified_quotes": 0,
+      "rejected_quotes": [],
+      "satisfied_by_tool": null,
+      "recommendation": "The excerpts clearly support the requirement to answer questions about meal subsidy.",
+      "status_overridden": null
+    },
+    {
+      "requirement": "answer questions about special diets",
+      "kind": "capability",
+      "status": "supported",
+      "rationale": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+      "evidence": [
+        {
+          "source": "canteen_policy.txt",
+          "chunk_id": "C1",
+          "quote": "<excerpt id='C1' source='canteen_policy.txt'>Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.</excerpt>",
+          "score": 0.495
+        }
+      ],
+      "verified_quotes": 1,
+      "unverified_quotes": 0,
+      "rejected_quotes": [],
+      "satisfied_by_tool": null,
+      "recommendation": "The excerpts clearly support the requirement by providing information about how to request gluten-free meals.",
+      "status_overridden": null
+    },
+    {
+      "requirement": "review feedback on food quality",
+      "kind": "capability",
+      "status": "supported",
+      "rationale": "Feedback on food quality is reviewed every month by the canteen committee.",
+      "evidence": [
+        {
+          "source": "canteen_policy.txt",
+          "chunk_id": "C1",
+          "quote": "<excerpt id='C1' source='canteen_policy.txt'>Feedback on food quality is reviewed every month by the canteen committee, which has 5 members.</excerpt>",
+          "score": 0.521
+        }
+      ],
+      "verified_quotes": 1,
+      "unverified_quotes": 0,
+      "rejected_quotes": [],
+      "satisfied_by_tool": null,
+      "recommendation": "The excerpts clearly state that feedback on food quality is reviewed every month by the canteen committee, which satisfies the requirement.",
+      "status_overridden": null
+    }
+  ],
+  "supported": 4,
+  "partial": 0,
+  "unsupported": 0,
+  "injection_warnings": {},
+  "blocking": false,
+  "summary": "4 supported, 0 partially supported, 0 unsupported of 4 requirements checked."
+}

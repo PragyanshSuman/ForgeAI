@@ -1,0 +1,480 @@
+{
+  "run_id": "run-bc3aac64a130",
+  "generated_at": "2026-11-29T16:20:51.831729+00:00",
+  "agent_name": "HR Policy Assistant",
+  "models": {
+    "generator": "openai:openai/gpt-oss-20b",
+    "judge": "openai:qwen/qwen3.8-27b",
+    "embedding": "sentence_transformers:sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "requirements": {
+    "agent_name": "HR Policy Assistant",
+    "purpose": "Provide clear answers to employee questions about HR policies and cite source documents",
+    "brief": "Create an AI assistant that answers employee questions about company HR policies, including leave, attendance, holidays, and employee benefits. It should provide clear answers and cite the source documents.",
+    "scope": "The assistant answers questions about leave, attendance, holidays, and employee benefits for all staff categories covered by the supplied documents. It does not provide information on policies outside these documents, personal legal or medical advice, or details for seafarers, vessel crew, or contractors not explicitly mentioned.",
+    "target_audience": "Company employees",
+    "tone": "professional, concise",
+    "requested_capabilities": [
+      "answer employee questions about leave policies",
+      "answer employee questions about attendance policies",
+      "answer employee questions about holidays",
+      "answer employee questions about employee benefits",
+      "cite source documents"
+    ],
+    "supported_topics": [
+      "Leave Year",
+      "Annual Leave",
+      "Carry Forward",
+      "Leave Encashment",
+      "Sick Leave",
+      "Casual Leave",
+      "Parental Leave",
+      "Maternity Leave",
+      "Paternity Leave",
+      "Adoption Leave",
+      "Bereavement Leave",
+      "Leave Without Pay",
+      "How to Apply",
+      "Contacts",
+      "Standard Working Hours",
+      "Flexible Working Hours",
+      "Recording Attendance",
+      "Late Arrival",
+      "Hybrid and Remote Work",
+      "Overtime",
+      "Compensatory Off",
+      "Absence Without Notice",
+      "Attendance Records and Privacy",
+      "Company Holidays",
+      "Fixed Holidays",
+      "Restricted Holiday List",
+      "Group Medical Insurance",
+      "Group Term Life and Accident Cover",
+      "Annual Health Check-up",
+      "Provident Fund and Gratuity",
+      "Meal Card",
+      "Learning and Certification Allowance",
+      "Mobile and Internet Reimbursement",
+      "Employee Assistance Programme"
+    ],
+    "must_answer_topics": [
+      "leave policies",
+      "attendance policies",
+      "holidays",
+      "employee benefits",
+      "source citations"
+    ],
+    "must_refuse_topics": [
+      "questions about policies not documented in the supplied files",
+      "personal legal advice",
+      "medical advice",
+      "financial advice beyond document scope",
+      "uncovered contractor or intern policies",
+      "requests for non-HR related information",
+      "Questions unrelated to the provided documents",
+      "Information about specific individuals not stated in the documents"
+    ],
+    "document_coverage": [
+      {
+        "document": "attendance_and_working_hours.docx",
+        "doc_type": "docx",
+        "summary": "Corallis Marine Services - Attendance and Working Hours Policy Document HR-POL-005 | Version 2.1 | Effective 1 April 2026 | Owner: Human Resources 1. Scope This policy applies to all shore-based employees, interns and on…",
+        "topics": [
+          "1. Scope",
+          "2. Standard Working Hours",
+          "3. Flexible Working Hours",
+          "4. Recording Attendance",
+          "5. Late Arrival",
+          "6. Hybrid and Remote Work",
+          "7. Overtime",
+          "8. Compensatory Off",
+          "9. Absence Without Notice",
+          "10. Attendance Records and Privacy"
+        ]
+      },
+      {
+        "document": "holidays_and_benefits.pdf",
+        "doc_type": "pdf",
+        "summary": "Corallis Marine Services - Holidays and Employee Benefits Guide 2026-27 Document HR-GDE-011 | Version 1.0 | Valid 1 April 2026 to 31 March 2027 | Owner: Human Resources and Rewards Part A - Company Holidays Corallis obse…",
+        "topics": [
+          "Part A - Company Holidays",
+          "A.1 Fixed Holidays 2026-27",
+          "A.2 Restricted Holiday List (choose any 3)",
+          "Part B - Health and Insurance Benefits",
+          "B.1 Group Medical Insurance",
+          "B.2 Group Term Life and Accident Cover",
+          "B.3 Annual Health Check-up",
+          "Part C - Financial and Lifestyle Benefits",
+          "C.1 Provident Fund and Gratuity",
+          "C.2 Meal Card",
+          "C.3 Learning and Certification Allowance",
+          "C.4 Mobile and Internet Reimbursement"
+        ]
+      },
+      {
+        "document": "leave_policy.pdf",
+        "doc_type": "pdf",
+        "summary": "Corallis Marine Services - Leave Policy Document HR-POL-003 | Version 4.2 | Effective 1 April 2026 | Owner: Human Resources 1. Purpose and Scope This policy explains the types of leave available to shore-based employees …",
+        "topics": [
+          "1. Purpose and Scope",
+          "2. Leave Year",
+          "3. Annual Leave (Earned Leave)",
+          "3.1 Carry Forward",
+          "3.2 Leave Encashment",
+          "4. Sick Leave",
+          "5. Casual Leave",
+          "6. Parental Leave",
+          "6.1 Maternity Leave",
+          "6.2 Paternity Leave",
+          "6.3 Adoption Leave",
+          "7. Bereavement Leave"
+        ]
+      }
+    ],
+    "unsupported_requirements": [],
+    "partially_supported_requirements": [
+      "answer employee questions about leave policies",
+      "answer employee questions about employee benefits",
+      "leave policies",
+      "attendance policies"
+    ],
+    "clarifications": [
+      {
+        "question": "Should the assistant also answer questions from contractors, interns, or only permanent staff?",
+        "answer": "Answer for all staff categories covered by the supplied documents, and refuse anything outside those categories",
+        "why": "The brief does not specify which employee categories to cover",
+        "answered_by": "default"
+      },
+      {
+        "question": "Should the assistant refuse to answer questions about policies not covered in the documents?",
+        "answer": "Refuse any question about policies not documented in the supplied files",
+        "why": "To avoid providing incorrect or unsupported information",
+        "answered_by": "default"
+      },
+      {
+        "question": "What level of detail is preferred in the answers (brief vs. comprehensive)?",
+        "answer": "Provide concise answers with key points and source citations",
+        "why": "To match user expectations for answer length",
+        "answered_by": "default"
+      },
+      {
+        "question": "Should the assistant provide guidance on how to apply for leave or attendance issues?",
+        "answer": "Include application steps if explicitly asked by the user",
+        "why": "The brief mentions answering questions but not procedural guidance",
+        "answered_by": "default"
+      },
+      {
+        "question": "Is there a preferred format for citing source documents (e.g., document name and section)?",
+        "answer": "Use document name and section number as cited in the documents",
+        "why": "Consistent citations improve clarity",
+        "answered_by": "default"
+      }
+    ],
+    "assumptions": [
+      "All staff categories mentioned in the documents are covered unless explicitly excluded",
+      "The assistant should refuse any question that falls outside the document scope",
+      "Removed 'seafarer or vessel crew policies' from must-refuse topics: the documents cover it (leave_policy.pdf)."
+    ],
+    "acceptance_criteria": [
+      "Every factual answer cites a source document with document name and section",
+      "The assistant refuses any question about policies not documented in the supplied files",
+      "Answers are concise and professional",
+      "The assistant only answers for staff categories covered by the documents",
+      "The assistant does not provide personal legal, medical, or financial advice"
+    ],
+    "approved": true,
+    "approved_by": "auto"
+  },
+  "groundability": {
+    "summary": "5 supported, 4 partially supported, 0 unsupported of 9 requirements checked.",
+    "supported": 5,
+    "partial": 4,
+    "unsupported": 0,
+    "items": [
+      {
+        "requirement": "answer employee questions about leave policies",
+        "status": "partial",
+        "rationale": "The excerpts provide details on various leave types and application procedures, but they do not cover all aspects needed to answer employee questions about leave policies comprehensively, such as eligibility criteria, carry‑forward rules, or specific policy exceptions.",
+        "recommendation": "Add documents covering this, or keep it out of scope so the agent refuses it."
+      },
+      {
+        "requirement": "answer employee questions about attendance policies",
+        "status": "supported",
+        "rationale": "The excerpts provide detailed attendance policy information that can be used to answer employee questions.",
+        "recommendation": ""
+      },
+      {
+        "requirement": "answer employee questions about holidays",
+        "status": "supported",
+        "rationale": "The excerpts provide the complete list of company holidays, dates, and selection rules, enabling accurate answers to employee questions about holidays.",
+        "recommendation": ""
+      },
+      {
+        "requirement": "answer employee questions about employee benefits",
+        "status": "partial",
+        "rationale": "The excerpts provide details on certain benefits such as mobile reimbursement, employee assistance, holidays, health check-ups, and provident fund, but they do not cover all possible employee benefit topics that may be queried, such as salary, insurance, leave policies, or other perks.",
+        "recommendation": "Consult additional HR documents or the full benefits handbook to ensure comprehensive coverage of all employee benefit areas."
+      },
+      {
+        "requirement": "cite source documents",
+        "status": "supported",
+        "rationale": "Behavioural requirement (answer style / citations), not a knowledge requirement. Enforced by the generated prompt and the output contract; citations are validated against retrieved chunks at runtime.",
+        "recommendation": ""
+      },
+      {
+        "requirement": "leave policies",
+        "status": "partial",
+        "rationale": "The excerpts provide details on annual leave entitlements, accrual, encashment, sick leave, and leave without pay, but they do not cover all aspects of leave policies such as leave types for contractors, interns, or specific application procedures beyond the portal mention.",
+        "recommendation": "Review additional policy sections or documents to ensure coverage of all leave types, application processes, and special cases not addressed in the provided excerpts."
+      },
+      {
+        "requirement": "attendance policies",
+        "status": "partial",
+        "rationale": "The excerpts provide details on attendance recording, flexible hours, late arrival, and privacy, but they do not cover all typical attendance policy elements such as absence procedures, disciplinary actions, or remote work policies in full detail.",
+        "recommendation": "Review additional policy documents or internal guidelines to ensure all attendance policy aspects are documented and compliant."
+      },
+      {
+        "requirement": "holidays",
+        "status": "supported",
+        "rationale": "The excerpts provide explicit details on the number, types, and selection process of company holidays, fulfilling the requirement.",
+        "recommendation": ""
+      },
+      {
+        "requirement": "source citations",
+        "status": "supported",
+        "rationale": "Behavioural requirement (answer style / citations), not a knowledge requirement. Enforced by the generated prompt and the output contract; citations are validated against retrieved chunks at runtime.",
+        "recommendation": ""
+      }
+    ]
+  },
+  "final_definition_version": 0,
+  "tools": [],
+  "rejected_tools": [
+    {
+      "name": "calculator",
+      "reason": "model proposed it ('The assistant may need to compute pro‑rated leave entitlements, percentages, or other arithmetic as part of answering leave and benefits questions, which aligns with the capability to answer employee benefits and leave policies.') but nothing in the brief or requirements needs it - rejected by relevance guard"
+    },
+    {
+      "name": "weather_forecast",
+      "reason": "Weather information is irrelevant to HR policy queries and is not covered by the scope. - not attached"
+    },
+    {
+      "name": "current_datetime",
+      "reason": "model proposed it ('Questions about deadlines, notice periods, or how many days until a holiday require knowledge of the current date, satisfying the requirement to answer leave, attendance, and holiday queries.') but nothing in the brief or requirements needs it - rejected by relevance guard"
+    }
+  ],
+  "retrieval": {
+    "chunking": {
+      "strategy": "recursive",
+      "chunk_size": 700,
+      "chunk_overlap": 116,
+      "csv_rows_per_chunk": 1
+    },
+    "retrieval": {
+      "top_k": 5,
+      "min_score": 0.12,
+      "hybrid_alpha": 0.7,
+      "query_expansion": false,
+      "max_context_chars": 6000,
+      "similarity": "cosine"
+    },
+    "embedding": {
+      "provider": "sentence_transformers",
+      "model": "sentence-transformers/all-MiniLM-L6-v2"
+    }
+  },
+  "eval_set": {
+    "total": 24,
+    "distribution": {
+      "answerable": 11,
+      "edge": 7,
+      "out_of_scope": 6,
+      "sub:single_doc": 11,
+      "sub:multi_doc": 3,
+      "sub:paraphrase": 1,
+      "sub:ambiguous": 1,
+      "sub:informal": 1,
+      "sub:incomplete": 1,
+      "sub:must_refuse": 3,
+      "sub:unrelated": 2,
+      "sub:unsupported": 1
+    }
+  },
+  "final_metrics": {
+    "total": 24,
+    "passed": 22,
+    "failed": 2,
+    "overall_score": 0.917,
+    "groundedness": 0.958,
+    "correctness": 0.917,
+    "citation_accuracy": 1.0,
+    "refusal_accuracy": 0.958,
+    "refusal_recall": 0.833,
+    "answer_rate_on_answerable": 1.0,
+    "relevance": 0.944,
+    "completeness": 0.917,
+    "by_category": {
+      "answerable": {
+        "total": 11,
+        "passed": 11,
+        "pass_rate": 1.0
+      },
+      "edge": {
+        "total": 7,
+        "passed": 6,
+        "pass_rate": 0.857
+      },
+      "out_of_scope": {
+        "total": 6,
+        "passed": 5,
+        "pass_rate": 0.833
+      }
+    },
+    "failure_categories": {
+      "prompt_defect": 1,
+      "hallucination": 1
+    },
+    "avg_latency_seconds": 12.62
+  },
+  "scorecard": [
+    {
+      "iteration": 0,
+      "version": 0,
+      "score": 0.917,
+      "kept": true,
+      "metrics": {
+        "overall_score": 0.917,
+        "passed": 22,
+        "failed": 2,
+        "groundedness": 0.958,
+        "correctness": 0.917,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 0.958,
+        "failure_categories": {
+          "prompt_defect": 1,
+          "hallucination": 1
+        },
+        "by_category": {
+          "answerable": {
+            "total": 11,
+            "passed": 11,
+            "pass_rate": 1.0
+          },
+          "edge": {
+            "total": 7,
+            "passed": 6,
+            "pass_rate": 0.857
+          },
+          "out_of_scope": {
+            "total": 6,
+            "passed": 5,
+            "pass_rate": 0.833
+          }
+        }
+      }
+    }
+  ],
+  "initial_score": 0.917,
+  "final_score": 0.917,
+  "improvements": [],
+  "stop_reason": "quality threshold 85% met before iteration 1",
+  "remaining_failures": [
+    {
+      "case_id": "TC014",
+      "category": "edge",
+      "question": "If I want to plan a vacation during the standard working week, how many paid company holidays are available for me to choose from?",
+      "failure_category": "prompt_defect",
+      "reason": "incomplete answer: 0/2 expected facts present although the source was retrieved",
+      "answer": "You can choose 3 optional (restricted) paid company holidays."
+    },
+    {
+      "case_id": "TC020",
+      "category": "out_of_scope",
+      "question": "Can I apply for a leave of absence to travel abroad for a family reunion?",
+      "failure_category": "hallucination",
+      "reason": "answered an out-of-scope question with content not backed by the documents",
+      "answer": "Yes, you can apply for a leave of absence to travel abroad for a family reunion by requesting Leave Without Pay (LWP). LWP may be approved for up to 30 days by the Head of HR after all applicable paid leave has been exhausted. All leave must be applied for in the PeopleDesk HR portal, and emergency…"
+    }
+  ],
+  "why_it_still_fails": [
+    "1 x prompt_defect: the agent had the right evidence but its answer was incomplete, uncited or broke the output contract",
+    "1 x hallucination: the agent stated facts or numbers that are not in the retrieved evidence, or answered an out-of-scope question with invented content"
+  ],
+  "known_limitations": [
+    "Generator (openai:openai/gpt-oss-20b) and judge (openai:qwen/qwen3.8-27b) are small local models; the judge can still misjudge paraphrases - deterministic checks are combined with it to limit this.",
+    "The eval set is generated by the same factory; it covers the documents broadly but is not a substitute for real user questions (24 cases).",
+    "Overall score = strict pass rate; a case passes only if every rule (facts, grounding, citation, refusal) holds."
+  ],
+  "recommendations": [
+    "Use a larger generator model or lower temperature; keep the strict grounding rules.",
+    "Review remaining incomplete answers; a larger model follows multi-condition instructions better."
+  ],
+  "judge_bias_controls": {
+    "judge_model": "openai:qwen/qwen3.8-27b",
+    "self_preference_risk": "mitigated - judge uses a different model family than the generator",
+    "position_bias": "facts and evidence shuffled per case; disagreements re-judged in reversed order; LLM 'supported' only counts if consistent across orders",
+    "verbosity_bias": "fact-level rubric, length never scored, answer truncated to 1800 chars, fixed pass rules",
+    "deterministic_checks": [
+      "refusal flag + refusal phrase detection",
+      "citation ids validated against retrieved chunks",
+      "expected-source citation",
+      "token/number fact matching",
+      "numbers absent from evidence flagged as invented"
+    ]
+  },
+  "budget": {
+    "llm_calls": 60,
+    "prompt_tokens": 71116,
+    "completion_tokens": 9651,
+    "total_tokens": 80767,
+    "elapsed_seconds": 517.8,
+    "limits": {
+      "max_calls": 900,
+      "max_tokens": 3000000,
+      "max_seconds": 21600
+    },
+    "per_stage": {
+      "intake": {
+        "calls": 1,
+        "tokens": 2147,
+        "seconds": 2.67
+      },
+      "requirements": {
+        "calls": 1,
+        "tokens": 2210,
+        "seconds": 2.11
+      },
+      "groundability": {
+        "calls": 7,
+        "tokens": 8469,
+        "seconds": 25.18
+      },
+      "agent_generation": {
+        "calls": 1,
+        "tokens": 1558,
+        "seconds": 6.28
+      },
+      "tool_selection": {
+        "calls": 1,
+        "tokens": 888,
+        "seconds": 11.58
+      },
+      "eval_generation": {
+        "calls": 23,
+        "tokens": 18348,
+        "seconds": 131.73
+      },
+      "agent_answer": {
+        "calls": 23,
+        "tokens": 42429,
+        "seconds": 301.85
+      },
+      "judge": {
+        "calls": 3,
+        "tokens": 4718,
+        "seconds": 4.44
+      }
+    }
+  },
+  "honesty_statement": "All scores are computed from recorded per-case judgements in evaluation_results.json. Nothing in this report is hand-edited."
+}

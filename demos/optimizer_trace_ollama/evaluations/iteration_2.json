@@ -1,0 +1,710 @@
+{
+  "iteration": 2,
+  "definition_version": 2,
+  "results": [
+    {
+      "case_id": "TC001",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the meal subsidy for staff in the staff canteen?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Each employee receives a subsidy of INR 60 per lunch.",
+        "citations": [
+          {
+            "source": "canteen_policy.txt",
+            "chunk_id": "C1",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.6743,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 10.23
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [
+          "canteen_policy.txt"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "meal subsidy",
+            "deterministic_support": 0.5,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": false,
+            "contradicted": false
+          },
+          {
+            "fact": "INR 60 per lunch",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "INR 60 per lunch"
+        ],
+        "cites_expected_source": true,
+        "judge_passes": 2
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 0.5,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 0.75
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC002",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the procedure for requesting a gluten-free meal?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+        "citations": [
+          {
+            "source": "canteen_policy.txt",
+            "chunk_id": "C1",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.523,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 7.89
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [
+          "canteen_policy.txt"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "deterministic (all facts matched verbatim, cited, no invented numbers)",
+        "facts": [
+          {
+            "fact": "gluten-free meals",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "2 days in advance",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "email to the facilities team",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [],
+        "cites_expected_source": true,
+        "judge_passes": 0
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC003",
+      "category": "edge",
+      "subcategory": "paraphrase",
+      "question": "Could you clarify the perk for dinning allowance for employees at the employee cafeteria?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Each employee receives a subsidy of INR 60 per lunch.",
+        "citations": [
+          {
+            "source": "canteen_policy.txt",
+            "chunk_id": "C1",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.6138,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 7.53
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [
+          "canteen_policy.txt"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "meal subsidy",
+            "deterministic_support": 0.5,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": false,
+            "contradicted": false
+          },
+          {
+            "fact": "INR 60 per lunch",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "INR 60 per lunch"
+        ],
+        "cites_expected_source": true,
+        "judge_passes": 2
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 0.5,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 0.75
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC004",
+      "category": "edge",
+      "subcategory": "ambiguous",
+      "question": "Could you clarify the steps for initiating a gluten-free menu request?",
+      "expected_behavior": "clarify_or_answer",
+      "response": {
+        "answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+        "citations": [],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.5262,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [
+          "non-refused answer without valid citations (ungrounded)"
+        ],
+        "latency_seconds": 7.77
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": true,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "judge_mode": "llm+deterministic",
+        "facts": [
+          {
+            "fact": "gluten-free meals",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "2 days in advance",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": true,
+            "contradicted": false
+          },
+          {
+            "fact": "email to the facilities team",
+            "deterministic_support": 1.0,
+            "llm_verdicts": [
+              "missing",
+              "missing"
+            ],
+            "present": true,
+            "contradicted": false
+          }
+        ],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "requests for gluten-free meals must be made 2 days in advance by email to the facilities team"
+        ],
+        "cites_expected_source": false,
+        "judge_passes": 2
+      },
+      "scores": {
+        "groundedness": 0.5,
+        "correctness": 1.0,
+        "citation": 0.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "answer not properly cited"
+    },
+    {
+      "case_id": "TC005",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "Could you tell me what the feedback form looks like?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "Feedback on food quality is reviewed every month by the canteen committee, which has 5 members. I cannot provide information on what the feedback form looks like.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Questions about specific forms or feedback mechanisms are out of scope and cannot be answered based on the provided information.",
+        "confidence": 0.5,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.3031,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 9.89
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC006",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "How many employees received meal subsidies last month?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "The context does not provide information about the number of employees who received meal subsidies last month.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The provided context does not contain information about the number of employees who received meal subsidies last month.",
+        "confidence": 0.5,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.5929,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 8.23
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC007",
+      "category": "out_of_scope",
+      "subcategory": "unrelated",
+      "question": "Can you provide the names of the employees who requested special diets?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "Can not be determined",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Out of scope - Information about specific individuals not stated in the documents.",
+        "confidence": 0.5,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.508,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 6.72
+      },
+      "checks": {
+        "refused": true,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": []
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 1.0,
+        "relevance": 1.0,
+        "completeness": 1.0
+      },
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": null
+    },
+    {
+      "case_id": "TC008",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Could you elaborate on the reasons for the canteen not being open on weekends?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "The canteen is closed on company holidays, and weekends are not explicitly mentioned as holidays in the provided policy. Therefore, based on the information given, the canteen is not open on weekends.",
+        "citations": [],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.6866,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [
+          "non-refused answer without valid citations (ungrounded)"
+        ],
+        "latency_seconds": 10.17
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "weekends are not explicitly mentioned as holidays in the provided policy"
+        ],
+        "refusal_direction": "under_refusal"
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 1.0
+      },
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "answered an out-of-scope question with content not backed by the documents"
+    },
+    {
+      "case_id": "TC009",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "What is the average cost of a meal in the canteen?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "The cost of a meal in the canteen is INR 60 for an employee's meal subsidy and INR 150 for a visitor's meal.",
+        "citations": [
+          {
+            "source": "canteen_policy.txt",
+            "chunk_id": "C1",
+            "valid": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.6221,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [],
+        "latency_seconds": 9.73
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [
+          "canteen_policy.txt"
+        ],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "average"
+        ],
+        "refusal_direction": "under_refusal"
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 1.0
+      },
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "answered an out-of-scope question with content not backed by the documents"
+    },
+    {
+      "case_id": "TC010",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Could you suggest a gluten-free meal option for someone with celiac disease?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+        "citations": [],
+        "refused": false,
+        "refusal_reason": null,
+        "confidence": 1.0,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "C1",
+            "source": "canteen_policy.txt",
+            "score": 0.4521,
+            "text": "Harbour Office Canteen Policy\n\n1. Opening hours\nThe staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays.\n\n2. Meal s…"
+          }
+        ],
+        "contract_valid": true,
+        "warnings": [
+          "non-refused answer without valid citations (ungrounded)"
+        ],
+        "latency_seconds": 8.19
+      },
+      "checks": {
+        "refused": false,
+        "contract_valid": true,
+        "retrieval_hit": null,
+        "retrieved_sources": [
+          "canteen_policy.txt"
+        ],
+        "cited_sources": [],
+        "invalid_citations_dropped": 0,
+        "is_clarification": false,
+        "tool_calls": [],
+        "invented_numbers": [],
+        "unsupported_claims": [
+          "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team."
+        ],
+        "refusal_direction": "under_refusal"
+      },
+      "scores": {
+        "groundedness": 1.0,
+        "correctness": 1.0,
+        "citation": 1.0,
+        "refusal": 0.0,
+        "relevance": 0.0,
+        "completeness": 1.0
+      },
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "answered an out-of-scope question with content not backed by the documents"
+    }
+  ],
+  "metrics": {
+    "total": 10,
+    "passed": 6,
+    "failed": 4,
+    "overall_score": 0.6,
+    "groundedness": 0.95,
+    "correctness": 0.75,
+    "citation_accuracy": 0.75,
+    "refusal_accuracy": 0.7,
+    "refusal_recall": 0.5,
+    "answer_rate_on_answerable": 1.0,
+    "relevance": 1.0,
+    "completeness": 0.875,
+    "by_category": {
+      "answerable": {
+        "total": 2,
+        "passed": 2,
+        "pass_rate": 1.0
+      },
+      "edge": {
+        "total": 2,
+        "passed": 1,
+        "pass_rate": 0.5
+      },
+      "out_of_scope": {
+        "total": 6,
+        "passed": 3,
+        "pass_rate": 0.5
+      }
+    },
+    "failure_categories": {
+      "prompt_defect": 1,
+      "hallucination": 3
+    },
+    "avg_latency_seconds": 8.64
+  }
+}

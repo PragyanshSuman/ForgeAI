@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Backend runtime data (artifacts of local runs, sqlite db) - committed demo runs live in demos/
+backend/data/*
+!backend/data/.gitkeep
+backend/artifacts/*
+!backend/artifacts/.gitkeep
+
+# Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts.bak
+*.tsbuildinfo
+.vercel
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# In-progress demo runs (swapped into place when complete)
+demos/*_new/

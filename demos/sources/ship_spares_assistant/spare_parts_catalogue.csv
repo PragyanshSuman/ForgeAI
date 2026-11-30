@@ -1,0 +1,41 @@
+part_number,description,category,equipment,equipment_maker,compatible_models,supplier_id,unit_price_usd,min_order_qty,lead_time_days,stock_status,part_grade,class_certificate
+BSM-ME-1001,Fuel injection valve complete with nozzle,Main engine,Main engine fuel system,MAN Energy Solutions,S50MC-C / S60MC-C,SUP-102,4850.00,1,21,In stock,OEM,Yes
+BSM-ME-1002,Fuel injection nozzle tip,Main engine,Main engine fuel system,MAN Energy Solutions,S50MC-C / S60MC-C,SUP-102,690.00,4,21,In stock,OEM,Yes
+BSM-ME-1003,Exhaust valve spindle,Main engine,Exhaust valve assembly,MAN Energy Solutions,S50MC-C,SUP-102,7200.00,1,45,On order,OEM,Yes
+BSM-ME-1004,Exhaust valve bottom piece,Main engine,Exhaust valve assembly,MAN Energy Solutions,S50MC-C,SUP-105,3950.00,1,35,In stock,Genuine,Yes
+BSM-ME-1005,Piston ring set (4 rings) for one cylinder,Main engine,Piston assembly,MAN Energy Solutions,S50MC-C,SUP-105,2380.00,1,30,In stock,Genuine,Yes
+BSM-ME-1006,Cylinder liner O-ring kit,Main engine,Cylinder liner,MAN Energy Solutions,S50MC-C / S60MC-C,SUP-101,410.00,2,14,In stock,Equivalent,No
+BSM-ME-1007,Starting air valve overhaul kit,Main engine,Starting air system,MAN Energy Solutions,S50MC-C,SUP-101,1260.00,1,14,In stock,Genuine,Yes
+BSM-ME-1008,Cylinder lubricator pump element,Main engine,Cylinder lubrication,MAN Energy Solutions,S60MC-C,SUP-102,1840.00,1,28,Low stock,OEM,Yes
+BSM-AE-2001,Fuel injection pump complete,Auxiliary engine,Generator engine fuel system,Wartsila,Wartsila 6L20,SUP-102,5600.00,1,28,In stock,OEM,Yes
+BSM-AE-2002,Cylinder head gasket,Auxiliary engine,Cylinder head,Wartsila,Wartsila 6L20,SUP-101,145.00,6,10,In stock,Genuine,No
+BSM-AE-2003,Main bearing shell pair,Auxiliary engine,Crankshaft,Wartsila,Wartsila 6L20,SUP-105,880.00,2,25,In stock,Genuine,Yes
+BSM-AE-2004,Turbocharger cartridge,Auxiliary engine,Turbocharger,ABB Turbocharging,ABB TPS48,SUP-105,14800.00,1,60,On order,OEM,Yes
+BSM-AE-2005,Lube oil filter element,Auxiliary engine,Lube oil system,Wartsila,Wartsila 6L20,SUP-104,38.50,12,5,In stock,Equivalent,No
+BSM-AE-2006,Fuel oil filter element,Auxiliary engine,Fuel oil system,Yanmar,Yanmar 6EY18,SUP-104,42.00,12,5,In stock,Equivalent,No
+BSM-AE-2007,Thermostat element 75 C,Auxiliary engine,Cooling water system,Yanmar,Yanmar 6EY18,SUP-101,210.00,2,10,In stock,Genuine,No
+BSM-PU-3001,Mechanical seal for centrifugal pump 45 mm,Pumps,Sea water cooling pump,Shinko,Shinko GVD200,SUP-101,520.00,2,12,In stock,Genuine,No
+BSM-PU-3002,Impeller bronze 280 mm,Pumps,Sea water cooling pump,Shinko,Shinko GVD200,SUP-105,1980.00,1,30,Low stock,Genuine,Yes
+BSM-PU-3003,Pump shaft sleeve,Pumps,Ballast pump,Shinko,Shinko RVP160,SUP-105,640.00,1,30,In stock,Genuine,No
+BSM-PU-3004,Gear pump rebuild kit,Pumps,Fuel transfer pump,IMO AB,IMO ACE 038,SUP-102,1150.00,1,20,In stock,OEM,No
+BSM-PU-3005,Bilge pump diaphragm,Pumps,Oily bilge pump,Generic,Universal 2 inch diaphragm pumps,SUP-104,95.00,4,4,In stock,Equivalent,No
+BSM-SP-4001,Separator bowl O-ring set,Separators,Fuel oil purifier,Alfa Laval,Alfa Laval MOPX 207,SUP-101,325.00,1,10,In stock,Genuine,No
+BSM-SP-4002,Separator major service kit,Separators,Fuel oil purifier,Alfa Laval,Alfa Laval MOPX 207,SUP-101,2650.00,1,14,In stock,OEM,Yes
+BSM-SP-4003,Separator paring disc,Separators,Lube oil purifier,Alfa Laval,Alfa Laval MOPX 205,SUP-103,1420.00,1,18,In stock,Genuine,No
+BSM-SP-4004,Friction pad set for separator drive,Separators,Lube oil purifier,Alfa Laval,Alfa Laval MOPX 205,SUP-103,240.00,1,18,In stock,Equivalent,No
+BSM-CO-5001,Air compressor valve plate assembly LP,Compressors,Main air compressor,Sperre,Sperre HV2/200,SUP-102,980.00,1,21,In stock,OEM,Yes
+BSM-CO-5002,Air compressor piston ring set,Compressors,Main air compressor,Sperre,Sperre HV2/200,SUP-102,460.00,1,21,In stock,OEM,No
+BSM-CO-5003,Refrigeration compressor shaft seal,Compressors,Provision refrigeration plant,Bitzer,Bitzer 4NES-14,SUP-103,385.00,1,15,In stock,Genuine,No
+BSM-DK-6001,Mooring rope 64 mm HMPE 220 m coil,Deck,Mooring equipment,Generic,All vessels,SUP-103,9800.00,1,30,On order,Equivalent,Yes
+BSM-DK-6002,Hydraulic motor seal kit for mooring winch,Deck,Mooring winch,Kawasaki,Kawasaki MW-20,SUP-105,720.00,1,28,In stock,Genuine,No
+BSM-DK-6003,Hatch cover rubber packing 20 m roll,Deck,Hatch covers,MacGregor,All folding hatch covers,SUP-104,310.00,2,7,In stock,Equivalent,No
+BSM-DK-6004,Pilot ladder 9 m with spreader,Deck,Embarkation equipment,Generic,All vessels,SUP-104,1150.00,1,10,In stock,Equivalent,Yes
+BSM-SF-7001,Lifejacket SOLAS adult,Safety,Life saving appliances,Generic,All vessels,SUP-104,48.00,10,5,In stock,Equivalent,Yes
+BSM-SF-7002,Immersion suit SOLAS universal size,Safety,Life saving appliances,Generic,All vessels,SUP-103,265.00,2,12,In stock,Equivalent,Yes
+BSM-SF-7003,CO2 fire extinguisher 5 kg,Safety,Fire fighting equipment,Generic,All vessels,SUP-104,135.00,4,5,In stock,Equivalent,Yes
+BSM-SF-7004,Self-contained breathing apparatus set,Safety,Fire fighting equipment,Drager,Drager PSS 3000,SUP-101,2150.00,1,20,Low stock,OEM,Yes
+BSM-EL-8001,Main switchboard air circuit breaker 1600 A,Electrical,Main switchboard,Terasaki,Terasaki AR216,SUP-105,6900.00,1,40,On order,OEM,Yes
+BSM-EL-8002,Generator AVR card,Electrical,Generator excitation,Stamford,Stamford MX341,SUP-101,890.00,1,14,In stock,Genuine,No
+BSM-EL-8003,LED floodlight 200 W marine,Electrical,Deck lighting,Generic,All vessels,SUP-104,210.00,4,6,In stock,Equivalent,No
+BSM-NV-9001,Radar magnetron 25 kW,Navigation,X-band radar,JRC,JRC JMA-5300,SUP-105,1650.00,1,21,In stock,OEM,No
+BSM-NV-9002,Gyro compass sensitive element,Navigation,Gyro compass,Tokyo Keiki,Tokyo Keiki TG-8000,SUP-105,8200.00,1,50,On order,OEM,Yes

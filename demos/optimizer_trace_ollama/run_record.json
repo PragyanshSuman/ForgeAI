@@ -1,0 +1,530 @@
+{
+  "id": "run-85c1b335f4b6",
+  "brief": "Create an assistant that answers staff questions about the office canteen: opening hours, meal subsidies and special diets.",
+  "status": "completed",
+  "current_stage": "reporting",
+  "source": "user",
+  "agent_name": "CanteenBot",
+  "options": {
+    "auto_answer": false,
+    "require_approval": true,
+    "auto_approve": false
+  },
+  "stages": [
+    {
+      "key": "ingestion",
+      "label": "Document ingestion",
+      "status": "completed",
+      "message": "1 documents parsed, 543 characters",
+      "started_at": "2026-11-29T14:12:34+00:00",
+      "finished_at": "2026-11-29T14:12:34+00:00",
+      "progress": null
+    },
+    {
+      "key": "requirements",
+      "label": "Requirements analysis",
+      "status": "completed",
+      "message": "3 must-answer, 5 must-refuse topics",
+      "started_at": "2026-11-29T16:02:29+00:00",
+      "finished_at": "2026-11-29T16:04:00+00:00",
+      "progress": null
+    },
+    {
+      "key": "groundability",
+      "label": "Groundability checking",
+      "status": "completed",
+      "message": "4 supported, 0 partially supported, 0 unsupported of 4 requirements checked.",
+      "started_at": "2026-11-29T16:04:00+00:00",
+      "finished_at": "2026-11-29T16:09:26+00:00",
+      "progress": null
+    },
+    {
+      "key": "generation",
+      "label": "Agent generation",
+      "status": "completed",
+      "message": "tools: none; top_k=5, chunk=700",
+      "started_at": "2026-11-29T16:09:35+00:00",
+      "finished_at": "2026-11-29T16:11:58+00:00",
+      "progress": null
+    },
+    {
+      "key": "eval_generation",
+      "label": "Evaluation generation",
+      "status": "completed",
+      "message": "10 validated cases (0 rejected): answerable=2, edge=2, out_of_scope=6",
+      "started_at": "2026-11-29T16:11:58+00:00",
+      "finished_at": "2026-11-29T16:13:42+00:00",
+      "progress": null
+    },
+    {
+      "key": "judging",
+      "label": "Automated judging",
+      "status": "completed",
+      "message": "baseline score 70.0% (7/10)",
+      "started_at": "2026-11-29T16:13:42+00:00",
+      "finished_at": "2026-11-29T16:17:21+00:00",
+      "progress": {
+        "done": 10,
+        "total": 10,
+        "label": "baseline"
+      }
+    },
+    {
+      "key": "optimization",
+      "label": "Critic & optimization",
+      "status": "completed",
+      "message": "2 iteration(s); 70.0% -> 70.0%; early stop: two consecutive iterations without gain (budget control)",
+      "started_at": "2026-11-29T16:17:21+00:00",
+      "finished_at": "2026-11-29T16:23:43+00:00",
+      "progress": {
+        "done": 10,
+        "total": 10,
+        "label": "iteration 2"
+      }
+    },
+    {
+      "key": "reporting",
+      "label": "Final reporting",
+      "status": "completed",
+      "message": "final score 70.0%",
+      "started_at": "2026-11-29T16:23:43+00:00",
+      "finished_at": "2026-11-29T16:23:43+00:00",
+      "progress": null
+    }
+  ],
+  "events": [
+    {
+      "t": "2026-11-29T14:12:33+00:00",
+      "stage": "system",
+      "msg": "run created"
+    },
+    {
+      "t": "2026-11-29T14:12:33+00:00",
+      "stage": "ingestion",
+      "msg": "uploaded 1 file(s)"
+    },
+    {
+      "t": "2026-11-29T14:12:34+00:00",
+      "stage": "system",
+      "msg": "status -> queued"
+    },
+    {
+      "t": "2026-11-29T14:12:34+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T14:12:34+00:00",
+      "stage": "ingestion",
+      "msg": "parsing documents"
+    },
+    {
+      "t": "2026-11-29T14:12:34+00:00",
+      "stage": "ingestion",
+      "msg": "completed: 1 documents parsed, 543 characters"
+    },
+    {
+      "t": "2026-11-29T14:12:34+00:00",
+      "stage": "requirements",
+      "msg": "intake interviewer analysing brief and documents"
+    },
+    {
+      "t": "2026-11-29T14:14:20+00:00",
+      "stage": "requirements",
+      "msg": "waiting: 4 clarifying question(s) for the requester"
+    },
+    {
+      "t": "2026-11-29T14:14:20+00:00",
+      "stage": "system",
+      "msg": "status -> awaiting_clarification"
+    },
+    {
+      "t": "2026-11-29T16:02:29+00:00",
+      "stage": "system",
+      "msg": "status -> queued"
+    },
+    {
+      "t": "2026-11-29T16:02:29+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T16:02:29+00:00",
+      "stage": "requirements",
+      "msg": "writing requirements document"
+    },
+    {
+      "t": "2026-11-29T16:04:00+00:00",
+      "stage": "requirements",
+      "msg": "completed: 3 must-answer, 5 must-refuse topics"
+    },
+    {
+      "t": "2026-11-29T16:04:00+00:00",
+      "stage": "groundability",
+      "msg": "checking every requirement against document evidence"
+    },
+    {
+      "t": "2026-11-29T16:05:45+00:00",
+      "stage": "groundability",
+      "msg": "'answer questions about opening hours': supported"
+    },
+    {
+      "t": "2026-11-29T16:07:14+00:00",
+      "stage": "groundability",
+      "msg": "'answer questions about meal subsidy': supported"
+    },
+    {
+      "t": "2026-11-29T16:08:17+00:00",
+      "stage": "groundability",
+      "msg": "'answer questions about special diets': supported"
+    },
+    {
+      "t": "2026-11-29T16:09:26+00:00",
+      "stage": "groundability",
+      "msg": "'review feedback on food quality': supported"
+    },
+    {
+      "t": "2026-11-29T16:09:26+00:00",
+      "stage": "groundability",
+      "msg": "completed: 4 supported, 0 partially supported, 0 unsupported of 4 requirements checked."
+    },
+    {
+      "t": "2026-11-29T16:09:26+00:00",
+      "stage": "system",
+      "msg": "status -> awaiting_approval"
+    },
+    {
+      "t": "2026-11-29T16:09:26+00:00",
+      "stage": "groundability",
+      "msg": "waiting for requester to approve the requirements document"
+    },
+    {
+      "t": "2026-11-29T16:09:35+00:00",
+      "stage": "requirements",
+      "msg": "requirements approved by requester with edits"
+    },
+    {
+      "t": "2026-11-29T16:09:35+00:00",
+      "stage": "system",
+      "msg": "status -> queued"
+    },
+    {
+      "t": "2026-11-29T16:09:35+00:00",
+      "stage": "system",
+      "msg": "status -> running"
+    },
+    {
+      "t": "2026-11-29T16:09:35+00:00",
+      "stage": "generation",
+      "msg": "generating agent definition"
+    },
+    {
+      "t": "2026-11-29T16:11:58+00:00",
+      "stage": "generation",
+      "msg": "completed: tools: none; top_k=5, chunk=700"
+    },
+    {
+      "t": "2026-11-29T16:11:58+00:00",
+      "stage": "eval_generation",
+      "msg": "generating test cases from the documents"
+    },
+    {
+      "t": "2026-11-29T16:12:24+00:00",
+      "stage": "eval_generation",
+      "msg": "2 validated answerable cases"
+    },
+    {
+      "t": "2026-11-29T16:13:42+00:00",
+      "stage": "eval_generation",
+      "msg": "WARNING: only 10 valid cases after validation (minimum 20)"
+    },
+    {
+      "t": "2026-11-29T16:13:42+00:00",
+      "stage": "eval_generation",
+      "msg": "completed: 10 validated cases (0 rejected): answerable=2, edge=2, out_of_scope=6"
+    },
+    {
+      "t": "2026-11-29T16:13:42+00:00",
+      "stage": "judging",
+      "msg": "running agent on every test case and judging answers"
+    },
+    {
+      "t": "2026-11-29T16:14:41+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC001 PASS"
+    },
+    {
+      "t": "2026-11-29T16:14:50+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC002 PASS"
+    },
+    {
+      "t": "2026-11-29T16:15:26+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC003 PASS"
+    },
+    {
+      "t": "2026-11-29T16:15:35+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC004 PASS"
+    },
+    {
+      "t": "2026-11-29T16:15:47+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC005 PASS"
+    },
+    {
+      "t": "2026-11-29T16:15:56+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC006 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:07+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC007 PASS"
+    },
+    {
+      "t": "2026-11-29T16:16:34+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC008 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:16:59+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC009 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:17:21+00:00",
+      "stage": "judging",
+      "msg": "baseline: TC010 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:17:21+00:00",
+      "stage": "judging",
+      "msg": "completed: baseline score 70.0% (7/10)"
+    },
+    {
+      "t": "2026-11-29T16:17:21+00:00",
+      "stage": "optimization",
+      "msg": "classifying failures and applying targeted fixes"
+    },
+    {
+      "t": "2026-11-29T16:17:45+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: 1 change(s) to ['prompt_sections.grounding_rules']; re-running eval suite"
+    },
+    {
+      "t": "2026-11-29T16:18:33+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC001 PASS"
+    },
+    {
+      "t": "2026-11-29T16:18:41+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC002 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:14+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC003 PASS"
+    },
+    {
+      "t": "2026-11-29T16:19:48+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC004 FAIL (prompt_defect)"
+    },
+    {
+      "t": "2026-11-29T16:19:58+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC005 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:06+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC006 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:13+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC007 PASS"
+    },
+    {
+      "t": "2026-11-29T16:20:30+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC008 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:20:47+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC009 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:21:04+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: TC010 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:21:04+00:00",
+      "stage": "optimization",
+      "msg": "iteration 1: 0.700 -> 0.600 (regressed)"
+    },
+    {
+      "t": "2026-11-29T16:21:20+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: 1 change(s) to ['prompt_sections.grounding_rules']; re-running eval suite"
+    },
+    {
+      "t": "2026-11-29T16:21:43+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC001 PASS"
+    },
+    {
+      "t": "2026-11-29T16:21:51+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC002 PASS"
+    },
+    {
+      "t": "2026-11-29T16:22:10+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC003 PASS"
+    },
+    {
+      "t": "2026-11-29T16:22:30+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC004 FAIL (prompt_defect)"
+    },
+    {
+      "t": "2026-11-29T16:22:40+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC005 PASS"
+    },
+    {
+      "t": "2026-11-29T16:22:49+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC006 PASS"
+    },
+    {
+      "t": "2026-11-29T16:22:55+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC007 PASS"
+    },
+    {
+      "t": "2026-11-29T16:23:12+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC008 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:23:28+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC009 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: TC010 FAIL (hallucination)"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "optimization",
+      "msg": "iteration 2: 0.700 -> 0.600 (regressed)"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "optimization",
+      "msg": "completed: 2 iteration(s); 70.0% -> 70.0%; early stop: two consecutive iterations without gain (budget control)"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "reporting",
+      "msg": "writing final report"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "reporting",
+      "msg": "completed: final score 70.0%"
+    },
+    {
+      "t": "2026-11-29T16:23:43+00:00",
+      "stage": "system",
+      "msg": "status -> completed"
+    }
+  ],
+  "metrics": {
+    "budget": {
+      "llm_calls": 69,
+      "prompt_tokens": 40244,
+      "completion_tokens": 5599,
+      "total_tokens": 45843,
+      "elapsed_seconds": 7869.5,
+      "limits": {
+        "max_calls": 900,
+        "max_tokens": 3000000,
+        "max_seconds": 21600
+      },
+      "per_stage": {
+        "intake": {
+          "calls": 1,
+          "tokens": 1028,
+          "seconds": 77.98
+        },
+        "requirements": {
+          "calls": 1,
+          "tokens": 1041,
+          "seconds": 89.52
+        },
+        "groundability": {
+          "calls": 4,
+          "tokens": 2191,
+          "seconds": 325.95
+        },
+        "agent_generation": {
+          "calls": 1,
+          "tokens": 1037,
+          "seconds": 100.09
+        },
+        "tool_selection": {
+          "calls": 1,
+          "tokens": 703,
+          "seconds": 43.05
+        },
+        "eval_generation": {
+          "calls": 4,
+          "tokens": 1658,
+          "seconds": 103.59
+        },
+        "agent_answer": {
+          "calls": 30,
+          "tokens": 23964,
+          "seconds": 303.39
+        },
+        "judge": {
+          "calls": 25,
+          "tokens": 13061,
+          "seconds": 255.56
+        },
+        "optimizer": {
+          "calls": 2,
+          "tokens": 1160,
+          "seconds": 40.39
+        }
+      }
+    },
+    "initial_score": 0.7,
+    "final_score": 0.7,
+    "passed": 7,
+    "total": 10,
+    "iterations": 2,
+    "groundedness": 1.0,
+    "correctness": 0.75,
+    "refusal_accuracy": 0.7,
+    "citation_accuracy": 1.0,
+    "models": {
+      "generator": "ollama:qwen2.5:3b",
+      "judge": "ollama:llama3.2:3b",
+      "embedding": "sentence_transformers:sentence-transformers/all-MiniLM-L6-v2"
+    }
+  },
+  "error": null,
+  "created_at": "2026-11-29T14:12:33.416542",
+  "updated_at": "2026-11-29T16:23:43.876778"
+}

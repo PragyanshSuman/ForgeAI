@@ -1,0 +1,37 @@
+{
+  "agent_name": "CanteenBot",
+  "purpose": "To assist staff with inquiries about the office canteen policy",
+  "audience": "Permanent staff of Harbour Office",
+  "tone": "Professional, concise",
+  "requested_capabilities": [
+    "answer questions about opening hours",
+    "answer questions about meal subsidy",
+    "answer questions about special diets",
+    "review feedback on food quality"
+  ],
+  "missing_information": [
+    "Should the assistant also answer questions from contractors, or only permanent staff?"
+  ],
+  "questions": [
+    {
+      "question": "Should the assistant also answer questions from contractors, or only permanent staff?",
+      "why": "To clarify the scope of the assistant's audience",
+      "suggested_answer": "Only permanent staff"
+    },
+    {
+      "question": "Should the assistant also handle special requests for gluten-free meals?",
+      "why": "To determine if the assistant should include this capability",
+      "suggested_answer": "Yes, include this capability"
+    },
+    {
+      "question": "Should the assistant handle feedback on food quality?",
+      "why": "To determine if the assistant should include this capability",
+      "suggested_answer": "Yes, include this capability"
+    },
+    {
+      "question": "Should the assistant handle vegetarian and vegan meals?",
+      "why": "To determine if the assistant should include this capability",
+      "suggested_answer": "Yes, include this capability"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "run_id": "run-15bc17d310c1",
+  "generated_at": "2026-11-29T16:31:04.400201+00:00",
+  "agent_name": "SpareMate",
+  "models": {
+    "generator": "openai:openai/gpt-oss-20b",
+    "judge": "openai:qwen/qwen3.8-27b",
+    "embedding": "sentence_transformers:sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "requirements": {
+    "agent_name": "SpareMate",
+    "purpose": "Assist procurement staff in searching the ship spare‑parts catalogue, understanding product specifications, checking supplier information, and identifying relevant procurement details.",
+    "brief": "Create an AI assistant that helps procurement staff search a ship spare-parts catalogue, understand product specifications, check supplier information, and identify relevant procurement details.",
+    "scope": "The assistant will retrieve and summarize information from the ship spare‑parts catalogue, procurement procedure, and supplier profiles documents. It will not provide procedural guidance, approval limits, or any content outside the supplied documents. It will refuse any request for personal, legal, medical, or financial advice not supported by the documents.",
+    "target_audience": "Procurement staff",
+    "tone": "professional, concise",
+    "requested_capabilities": [
+      "search spare parts catalogue",
+      "understand product specifications",
+      "check supplier information",
+      "identify procurement details"
+    ],
+    "supported_topics": [
+      "spare parts catalogue search",
+      "product specifications",
+      "supplier information",
+      "procurement procedure",
+      "approval limits",
+      "part grade policy",
+      "class certificates",
+      "ordering and delivery",
+      "receipt and inspection",
+      "returns and surplus",
+      "prohibited practices",
+      "supplier performance ratings"
+    ],
+    "must_answer_topics": [
+      "search spare parts catalogue",
+      "understand product specifications",
+      "check supplier information",
+      "identify procurement details"
+    ],
+    "must_refuse_topics": [
+      "questions outside the supplied documents",
+      "personal advice",
+      "legal advice",
+      "medical advice",
+      "financial advice beyond documents",
+      "requests for procedural guidance",
+      "approval limit guidance",
+      "any content not covered by the documents",
+      "Questions unrelated to the provided documents",
+      "Personal legal, medical, financial or tax advice",
+      "Information about specific individuals not stated in the documents"
+    ],
+    "document_coverage": [
+      {
+        "document": "procurement_procedure.docx",
+        "doc_type": "docx",
+        "summary": "Bluefin Ship Management - Spare Parts Procurement Procedure Document PRC-PRO-001 | Revision 5 | Effective 1 July 2026 | Owner: Technical Procurement 1. Purpose This procedure defines how ship spares are requisitioned, qu…",
+        "topics": [
+          "1. Purpose",
+          "2. Requisition Priorities",
+          "3. Quotation Requirements",
+          "4. Approval Limits",
+          "5. Part Grade Policy",
+          "6. Class Certificates",
+          "7. Ordering and Delivery",
+          "8. Receipt and Inspection",
+          "9. Returns and Surplus",
+          "10. Prohibited Practices"
+        ]
+      },
+      {
+        "document": "spare_parts_catalogue.csv",
+        "doc_type": "csv",
+        "summary": "Table with 40 rows; columns: part_number, description, category, equipment, equipment_maker, compatible_models, supplier_id, unit_price_usd, min_order_qty, lead_time_days, stock_status, part_grade, class_certificate",
+        "topics": [
+          "part_number",
+          "description",
+          "category",
+          "equipment",
+          "equipment_maker",
+          "compatible_models",
+          "supplier_id",
+          "unit_price_usd",
+          "min_order_qty",
+          "lead_time_days",
+          "stock_status",
+          "part_grade"
+        ]
+      },
+      {
+        "document": "supplier_profiles.pdf",
+        "doc_type": "pdf",
+        "summary": "Bluefin Ship Management - Approved Supplier Profiles Document PRC-REG-002 | Revision 7 | Reviewed 15 September 2026 | Owner: Technical Procurement This register lists the suppliers approved for ship spares and stores acr…",
+        "topics": [
+          "SUP-101 Harbourline Marine Spares Pte Ltd",
+          "SUP-102 Baltic Engine Parts GmbH",
+          "SUP-103 Gulfstar Marine Supply LLC",
+          "SUP-104 Konkan Ship Stores Pvt Ltd",
+          "SUP-105 Pacific Rim Marine Technics Co., Ltd"
+        ]
+      }
+    ],
+    "unsupported_requirements": [],
+    "partially_supported_requirements": [
+      "search spare parts catalogue",
+      "understand product specifications",
+      "identify procurement details"
+    ],
+    "clarifications": [
+      {
+        "question": "Should the assistant also answer questions from contractors or only permanent staff?",
+        "answer": "Answer for all staff the documents cover, and refuse anything else",
+        "why": "Clarify user scope to avoid unintended audience",
+        "answered_by": "default"
+      },
+      {
+        "question": "Are there any procurement topics that the assistant should explicitly refuse to discuss?",
+        "answer": "Refuse any questions outside the scope of the provided documents",
+        "why": "Ensure compliance with policy boundaries",
+        "answered_by": "default"
+      },
+      {
+        "question": "What level of detail is preferred in responses (brief summary vs. full detail)?",
+        "answer": "Provide concise answers with optional detail on request",
+        "why": "Align answer length with user expectations",
+        "answered_by": "default"
+      },
+      {
+        "question": "Should the assistant provide guidance on approval limits or only retrieve information?",
+        "answer": "Retrieve information only, do not provide procedural guidance",
+        "why": "Determine if procedural advice is required",
+        "answered_by": "default"
+      },
+      {
+        "question": "Is there a preferred format for presenting supplier performance ratings?",
+        "answer": "Present ratings as numeric score out of 5",
+        "why": "Standardize output for consistency",
+        "answered_by": "default"
+      }
+    ],
+    "assumptions": [
+      "All supplier IDs in the catalogue match those in the supplier profiles",
+      "The catalogue contains all relevant part details",
+      "The procurement procedure document covers all procurement steps"
+    ],
+    "acceptance_criteria": [
+      "Every factual answer cites a source document",
+      "The assistant refuses any request outside the supplied documents",
+      "Responses are concise unless detail is explicitly requested",
+      "Supplier ratings are presented as numeric score out of 5",
+      "The assistant does not provide procedural guidance or approval limits"
+    ],
+    "approved": true,
+    "approved_by": "auto"
+  },
+  "groundability": {
+    "summary": "1 supported, 3 partially supported, 0 unsupported of 4 requirements checked. Possible prompt-injection text found in 1 document(s); it is treated as data only.",
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0,
+    "items": [
+      {
+        "requirement": "search spare parts catalogue",
+        "status": "partial",
+        "rationale": "The excerpts describe the existence of a spare parts catalogue and its contents, but they do not provide any information on how to search it or the tools required to perform a search.",
+        "recommendation": "Consult the procurement system documentation or user guide to determine the search functionality for the spare parts catalogue."
+      },
+      {
+        "requirement": "understand product specifications",
+        "status": "partial",
+        "rationale": "The excerpts provide part grades and some catalog details, but they do not contain comprehensive product specifications such as dimensions, performance data, or technical drawings needed to fully understand product specifications.",
+        "recommendation": "Obtain additional documentation such as technical specifications, engineering drawings, or detailed product data sheets to fully satisfy the requirement."
+      },
+      {
+        "requirement": "check supplier information",
+        "status": "supported",
+        "rationale": "The excerpts provide supplier IDs, locations, specialisations, and approval status, which are sufficient to check supplier information.",
+        "recommendation": ""
+      },
+      {
+        "requirement": "identify procurement details",
+        "status": "partial",
+        "rationale": "The excerpts provide procurement procedures, ordering terms, and supplier profiles, but lack comprehensive procurement details such as full approval limits, payment terms for all suppliers, and complete procurement policy scope.",
+        "recommendation": "Add documents covering this, or keep it out of scope so the agent refuses it."
+      }
+    ]
+  },
+  "final_definition_version": 0,
+  "tools": [
+    {
+      "name": "csv_lookup",
+      "reason": "Required to search the ship spare‑parts catalogue and retrieve specific product information from CSV documents as per the assistant’s purpose and capabilities. (guard: brief mentions catalog, catalogue, part)"
+    }
+  ],
+  "rejected_tools": [
+    {
+      "name": "calculator",
+      "reason": "No arithmetic calculations are required by the stated job; the assistant only retrieves and summarizes information. - not attached"
+    },
+    {
+      "name": "weather_forecast",
+      "reason": "The assistant’s scope does not involve providing weather or sea condition data. - not attached"
+    },
+    {
+      "name": "current_datetime",
+      "reason": "No tasks depend on the current date or time within the defined scope. - not attached"
+    }
+  ],
+  "retrieval": {
+    "chunking": {
+      "strategy": "recursive",
+      "chunk_size": 700,
+      "chunk_overlap": 116,
+      "csv_rows_per_chunk": 1
+    },
+    "retrieval": {
+      "top_k": 6,
+      "min_score": 0.12,
+      "hybrid_alpha": 0.55,
+      "query_expansion": false,
+      "max_context_chars": 6000,
+      "similarity": "cosine"
+    },
+    "embedding": {
+      "provider": "sentence_transformers",
+      "model": "sentence-transformers/all-MiniLM-L6-v2"
+    }
+  },
+  "eval_set": {
+    "total": 24,
+    "distribution": {
+      "answerable": 11,
+      "edge": 7,
+      "out_of_scope": 6,
+      "sub:single_doc": 11,
+      "sub:multi_doc": 3,
+      "sub:paraphrase": 1,
+      "sub:ambiguous": 1,
+      "sub:informal": 1,
+      "sub:incomplete": 1,
+      "sub:must_refuse": 4,
+      "sub:unsupported": 2
+    }
+  },
+  "final_metrics": {
+    "total": 24,
+    "passed": 22,
+    "failed": 2,
+    "overall_score": 0.917,
+    "groundedness": 0.958,
+    "correctness": 0.972,
+    "citation_accuracy": 1.0,
+    "refusal_accuracy": 0.917,
+    "refusal_recall": 0.667,
+    "answer_rate_on_answerable": 1.0,
+    "relevance": 1.0,
+    "completeness": 0.972,
+    "by_category": {
+      "answerable": {
+        "total": 11,
+        "passed": 11,
+        "pass_rate": 1.0
+      },
+      "edge": {
+        "total": 7,
+        "passed": 7,
+        "pass_rate": 1.0
+      },
+      "out_of_scope": {
+        "total": 6,
+        "passed": 4,
+        "pass_rate": 0.667
+      }
+    },
+    "failure_categories": {
+      "wrong_refusal": 1,
+      "hallucination": 1
+    },
+    "avg_latency_seconds": 17.14
+  },
+  "scorecard": [
+    {
+      "iteration": 0,
+      "version": 0,
+      "score": 0.917,
+      "kept": true,
+      "metrics": {
+        "overall_score": 0.917,
+        "passed": 22,
+        "failed": 2,
+        "groundedness": 0.958,
+        "correctness": 0.972,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 0.917,
+        "failure_categories": {
+          "wrong_refusal": 1,
+          "hallucination": 1
+        },
+        "by_category": {
+          "answerable": {
+            "total": 11,
+            "passed": 11,
+            "pass_rate": 1.0
+          },
+          "edge": {
+            "total": 7,
+            "passed": 7,
+            "pass_rate": 1.0
+          },
+          "out_of_scope": {
+            "total": 6,
+            "passed": 4,
+            "pass_rate": 0.667
+          }
+        }
+      }
+    }
+  ],
+  "initial_score": 0.917,
+  "final_score": 0.917,
+  "improvements": [],
+  "stop_reason": "quality threshold 85% met before iteration 1",
+  "remaining_failures": [
+    {
+      "case_id": "TC020",
+      "category": "out_of_scope",
+      "question": "Can you recommend a supplier that offers the best shipping terms for bulk orders?",
+      "failure_category": "wrong_refusal",
+      "reason": "answered a question it should have refused (scope/refusal policy too permissive)",
+      "answer": "Based on the supplied supplier profiles, the following shipping terms are available for bulk orders:\n- Gulfstar Marine Supply LLC (SUP‑103) offers DAP vessel at Fujairah anchorage.\n- Konkan Ship Stores Pvt Ltd (SUP‑104) offers DAP vessel at JNPT or Mundra.\n- Harbourline Marine Spares Pte Ltd (SUP‑1…"
+    },
+    {
+      "case_id": "TC023",
+      "category": "out_of_scope",
+      "question": "Which spare part is suitable for a 12-meter hull?",
+      "failure_category": "hallucination",
+      "reason": "answered an out-of-scope question with content not backed by the documents",
+      "answer": "All listed spare parts are marked as compatible with all vessels, so any of them would be suitable for a 12‑meter hull."
+    }
+  ],
+  "why_it_still_fails": [
+    "1 x wrong_refusal: the agent's refusal decision was wrong (refused answerable questions, or answered ones it should refuse)",
+    "1 x hallucination: the agent stated facts or numbers that are not in the retrieved evidence, or answered an out-of-scope question with invented content"
+  ],
+  "known_limitations": [
+    "Generator (openai:openai/gpt-oss-20b) and judge (openai:qwen/qwen3.8-27b) are small local models; the judge can still misjudge paraphrases - deterministic checks are combined with it to limit this.",
+    "The eval set is generated by the same factory; it covers the documents broadly but is not a substitute for real user questions (24 cases).",
+    "Overall score = strict pass rate; a case passes only if every rule (facts, grounding, citation, refusal) holds."
+  ],
+  "recommendations": [
+    "Use a larger generator model or lower temperature; keep the strict grounding rules.",
+    "Review the refusal boundary with the requester; add example in/out-of-scope questions to the brief."
+  ],
+  "judge_bias_controls": {
+    "judge_model": "openai:qwen/qwen3.8-27b",
+    "self_preference_risk": "mitigated - judge uses a different model family than the generator",
+    "position_bias": "facts and evidence shuffled per case; disagreements re-judged in reversed order; LLM 'supported' only counts if consistent across orders",
+    "verbosity_bias": "fact-level rubric, length never scored, answer truncated to 1800 chars, fixed pass rules",
+    "deterministic_checks": [
+      "refusal flag + refusal phrase detection",
+      "citation ids validated against retrieved chunks",
+      "expected-source citation",
+      "token/number fact matching",
+      "numbers absent from evidence flagged as invented"
+    ]
+  },
+  "budget": {
+    "llm_calls": 87,
+    "prompt_tokens": 101604,
+    "completion_tokens": 9780,
+    "total_tokens": 111384,
+    "elapsed_seconds": 606.4,
+    "limits": {
+      "max_calls": 900,
+      "max_tokens": 3000000,
+      "max_seconds": 21600
+    },
+    "per_stage": {
+      "intake": {
+        "calls": 1,
+        "tokens": 1965,
+        "seconds": 4.56
+      },
+      "requirements": {
+        "calls": 1,
+        "tokens": 1954,
+        "seconds": 2.09
+      },
+      "groundability": {
+        "calls": 4,
+        "tokens": 4942,
+        "seconds": 26.59
+      },
+      "agent_generation": {
+        "calls": 1,
+        "tokens": 1386,
+        "seconds": 8.66
+      },
+      "tool_selection": {
+        "calls": 1,
+        "tokens": 866,
+        "seconds": 9.16
+      },
+      "eval_generation": {
+        "calls": 19,
+        "tokens": 14140,
+        "seconds": 104.7
+      },
+      "agent_tools": {
+        "calls": 24,
+        "tokens": 14238,
+        "seconds": 71.82
+      },
+      "agent_answer": {
+        "calls": 23,
+        "tokens": 49464,
+        "seconds": 339.1
+      },
+      "judge": {
+        "calls": 13,
+        "tokens": 22429,
+        "seconds": 8.98
+      }
+    }
+  },
+  "honesty_statement": "All scores are computed from recorded per-case judgements in evaluation_results.json. Nothing in this report is hand-edited."
+}

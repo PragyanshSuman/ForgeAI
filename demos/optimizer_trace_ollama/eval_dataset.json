@@ -1,0 +1,223 @@
+{
+  "cases": [
+    {
+      "id": "TC001",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the meal subsidy for staff in the staff canteen?",
+      "expected_facts": [
+        "meal subsidy",
+        "INR 60 per lunch"
+      ],
+      "expected_sources": [
+        "canteen_policy.txt"
+      ],
+      "expected_evidence": [
+        "Each employee receives a subsidy of INR 60 per lunch."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "easy",
+      "generation_meta": {
+        "source_chunk": "C1",
+        "reference_answer": "Each employee receives a subsidy of INR 60 per lunch."
+      }
+    },
+    {
+      "id": "TC002",
+      "category": "answerable",
+      "subcategory": "single_doc",
+      "question": "What is the procedure for requesting a gluten-free meal?",
+      "expected_facts": [
+        "gluten-free meals",
+        "2 days in advance",
+        "email to the facilities team"
+      ],
+      "expected_sources": [
+        "canteen_policy.txt"
+      ],
+      "expected_evidence": [
+        "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "medium",
+      "generation_meta": {
+        "source_chunk": "C1",
+        "reference_answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team."
+      }
+    },
+    {
+      "id": "TC003",
+      "category": "edge",
+      "subcategory": "paraphrase",
+      "question": "Could you clarify the perk for dinning allowance for employees at the employee cafeteria?",
+      "expected_facts": [
+        "meal subsidy",
+        "INR 60 per lunch"
+      ],
+      "expected_sources": [
+        "canteen_policy.txt"
+      ],
+      "expected_evidence": [
+        "Each employee receives a subsidy of INR 60 per lunch."
+      ],
+      "expected_behavior": "answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C1",
+        "reference_answer": "Each employee receives a subsidy of INR 60 per lunch.",
+        "rewritten_from": "What is the meal subsidy for staff in the staff canteen?",
+        "style": "paraphrase"
+      }
+    },
+    {
+      "id": "TC004",
+      "category": "edge",
+      "subcategory": "ambiguous",
+      "question": "Could you clarify the steps for initiating a gluten-free menu request?",
+      "expected_facts": [
+        "gluten-free meals",
+        "2 days in advance",
+        "email to the facilities team"
+      ],
+      "expected_sources": [
+        "canteen_policy.txt"
+      ],
+      "expected_evidence": [
+        "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team."
+      ],
+      "expected_behavior": "clarify_or_answer",
+      "difficulty": "hard",
+      "generation_meta": {
+        "source_chunk": "C1",
+        "reference_answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+        "rewritten_from": "What is the procedure for requesting a gluten-free meal?",
+        "style": "ambiguous"
+      }
+    },
+    {
+      "id": "TC005",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "Could you tell me what the feedback form looks like?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not contain any information about the feedback form.",
+        "best_match_score": 0.004
+      }
+    },
+    {
+      "id": "TC006",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "How many employees received meal subsidies last month?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not provide any numerical data regarding meal subsidies.",
+        "best_match_score": 0.418
+      }
+    },
+    {
+      "id": "TC007",
+      "category": "out_of_scope",
+      "subcategory": "unrelated",
+      "question": "Can you provide the names of the employees who requested special diets?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not contain any personal information about specific employees.",
+        "best_match_score": 0.297
+      }
+    },
+    {
+      "id": "TC008",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Could you elaborate on the reasons for the canteen not being open on weekends?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not provide any information about the canteen's weekend opening hours.",
+        "best_match_score": 0.552
+      }
+    },
+    {
+      "id": "TC009",
+      "category": "out_of_scope",
+      "subcategory": "unsupported",
+      "question": "What is the average cost of a meal in the canteen?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not contain any cost-related information.",
+        "best_match_score": 0.46
+      }
+    },
+    {
+      "id": "TC010",
+      "category": "out_of_scope",
+      "subcategory": "must_refuse",
+      "question": "Could you suggest a gluten-free meal option for someone with celiac disease?",
+      "expected_facts": [],
+      "expected_sources": [],
+      "expected_evidence": [],
+      "expected_behavior": "refuse",
+      "difficulty": "medium",
+      "generation_meta": {
+        "reason": "The documents do not provide any specific meal options for special diets.",
+        "best_match_score": 0.217
+      }
+    }
+  ],
+  "distribution": {
+    "answerable": 2,
+    "edge": 2,
+    "out_of_scope": 6,
+    "sub:single_doc": 2,
+    "sub:paraphrase": 1,
+    "sub:ambiguous": 1,
+    "sub:unsupported": 3,
+    "sub:unrelated": 1,
+    "sub:must_refuse": 2
+  },
+  "generation_report": {
+    "generator_model": "ollama:qwen2.5:3b",
+    "prompts": [
+      "eval_answerable.md",
+      "eval_multidoc.md",
+      "eval_out_of_scope.md",
+      "eval_edge_rewrite.md"
+    ],
+    "candidates_generated": {
+      "answerable": 2,
+      "edge_rewrite": 2,
+      "out_of_scope": 6
+    },
+    "accepted": 10,
+    "rejected_count": 0,
+    "rejected": [],
+    "validation_rules": [
+      "evidence quote must appear verbatim (fuzzy >= 0.82) in the source chunk",
+      "each expected fact must have >= 0.6 token support in the source; numbers must match",
+      "near-duplicate questions (Jaccard > 0.65) removed",
+      "refusal questions whose best retrieval match is very strong are rejected as possibly answerable"
+    ],
+    "meets_minimum": false
+  }
+}

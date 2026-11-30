@@ -1,0 +1,482 @@
+{
+  "run_id": "run-85c1b335f4b6",
+  "generated_at": "2026-11-29T16:23:43.816530+00:00",
+  "agent_name": "CanteenBot",
+  "models": {
+    "generator": "ollama:qwen2.5:3b",
+    "judge": "ollama:llama3.2:3b",
+    "embedding": "sentence_transformers:sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "requirements": {
+    "agent_name": "CanteenBot",
+    "purpose": "To assist staff with inquiries about the office canteen policy, including opening hours, meal subsidy, special diets, and feedback.",
+    "brief": "Create an assistant that answers staff questions about the office canteen: opening hours, meal subsidies and special diets.",
+    "scope": "CanteenBot will provide information on the opening hours, meal subsidy, and special diets as outlined in the canteen policy. It will not handle feedback or special requests for personal or medical advice.",
+    "target_audience": "Permanent staff of Harbour Office",
+    "tone": "friendly, concise",
+    "requested_capabilities": [
+      "answer questions about opening hours",
+      "answer questions about meal subsidy",
+      "answer questions about special diets",
+      "review feedback on food quality"
+    ],
+    "supported_topics": [
+      "Opening hours",
+      "Meal subsidy",
+      "Special diets",
+      "Feedback"
+    ],
+    "must_answer_topics": [
+      "Opening hours",
+      "Meal subsidy",
+      "Special diets"
+    ],
+    "must_refuse_topics": [
+      "Feedback on food quality",
+      "Special requests for gluten-free meals",
+      "Personal or medical advice",
+      "Questions unrelated to the provided documents",
+      "Information about specific individuals not stated in the documents"
+    ],
+    "document_coverage": [
+      {
+        "document": "canteen_policy.txt",
+        "doc_type": "txt",
+        "summary": "Harbour Office Canteen Policy 1. Opening hours The staff canteen is open from 8:00 AM to 3:30 PM on working days. It is closed on company holidays. 2. Meal subsidy Each employee receives a subsidy of INR 60 per lunch. Vi…",
+        "topics": [
+          "1. Opening hours",
+          "2. Meal subsidy",
+          "3. Special diets",
+          "4. Feedback"
+        ]
+      }
+    ],
+    "unsupported_requirements": [],
+    "partially_supported_requirements": [],
+    "clarifications": [
+      {
+        "question": "Should the assistant also answer questions from contractors, or only permanent staff?",
+        "answer": "All staff covered by the documents, including contractors where the policy mentions them.",
+        "why": "To clarify the scope of the assistant's audience",
+        "answered_by": "requester"
+      },
+      {
+        "question": "Should the assistant also handle special requests for gluten-free meals?",
+        "answer": "Yes, include this capability",
+        "why": "To determine if the assistant should include this capability",
+        "answered_by": "default"
+      },
+      {
+        "question": "Should the assistant handle feedback on food quality?",
+        "answer": "Yes, include this capability",
+        "why": "To determine if the assistant should include this capability",
+        "answered_by": "default"
+      },
+      {
+        "question": "Should the assistant handle vegetarian and vegan meals?",
+        "answer": "Yes, include this capability",
+        "why": "To determine if the assistant should include this capability",
+        "answered_by": "default"
+      }
+    ],
+    "assumptions": [
+      "CanteenBot will only answer questions from permanent staff of Harbour Office.",
+      "CanteenBot will not handle feedback or special requests for personal or medical advice.",
+      "CanteenBot will not handle special requests for gluten-free meals."
+    ],
+    "acceptance_criteria": [
+      "Every factual answer to opening hours will cite the canteen policy document.",
+      "Every factual answer to meal subsidy will cite the canteen policy document.",
+      "Every factual answer to special diets will cite the canteen policy document."
+    ],
+    "approved": true,
+    "approved_by": "requester"
+  },
+  "groundability": {
+    "summary": "4 supported, 0 partially supported, 0 unsupported of 4 requirements checked.",
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0,
+    "items": [
+      {
+        "requirement": "answer questions about opening hours",
+        "status": "supported",
+        "rationale": "The excerpts contain the information needed to answer questions about opening hours.",
+        "recommendation": "The excerpts clearly state the opening hours of the staff canteen, which can be used to answer questions about opening hours."
+      },
+      {
+        "requirement": "answer questions about meal subsidy",
+        "status": "supported",
+        "rationale": "The excerpts contain information about meal subsidy, special diets, and feedback on food quality.",
+        "recommendation": "The excerpts clearly support the requirement to answer questions about meal subsidy."
+      },
+      {
+        "requirement": "answer questions about special diets",
+        "status": "supported",
+        "rationale": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team.",
+        "recommendation": "The excerpts clearly support the requirement by providing information about how to request gluten-free meals."
+      },
+      {
+        "requirement": "review feedback on food quality",
+        "status": "supported",
+        "rationale": "Feedback on food quality is reviewed every month by the canteen committee.",
+        "recommendation": "The excerpts clearly state that feedback on food quality is reviewed every month by the canteen committee, which satisfies the requirement."
+      }
+    ]
+  },
+  "final_definition_version": 0,
+  "tools": [],
+  "rejected_tools": [
+    {
+      "name": "calculator",
+      "reason": "The purpose of CanteenBot is to provide information about the canteen policy, including opening hours, meal subsidy, and special diets. There is no requirement for arithmetic operations such as addition, subtraction, multiplication, division, or percentage calculations. - not attached"
+    },
+    {
+      "name": "weather_forecast",
+      "reason": "The purpose of CanteenBot is to assist staff with inquiries about the office canteen policy. There is no requirement for current weather or daily forecasts. - not attached"
+    },
+    {
+      "name": "current_datetime",
+      "reason": "The purpose of CanteenBot is to assist staff with inquiries about the office canteen policy. There is no requirement for today's date for tasks such as deadlines or notice periods. - not attached"
+    }
+  ],
+  "retrieval": {
+    "chunking": {
+      "strategy": "recursive",
+      "chunk_size": 700,
+      "chunk_overlap": 116,
+      "csv_rows_per_chunk": 1
+    },
+    "retrieval": {
+      "top_k": 5,
+      "min_score": 0.12,
+      "hybrid_alpha": 0.7,
+      "query_expansion": false,
+      "max_context_chars": 6000,
+      "similarity": "cosine"
+    },
+    "embedding": {
+      "provider": "sentence_transformers",
+      "model": "sentence-transformers/all-MiniLM-L6-v2"
+    }
+  },
+  "eval_set": {
+    "total": 10,
+    "distribution": {
+      "answerable": 2,
+      "edge": 2,
+      "out_of_scope": 6,
+      "sub:single_doc": 2,
+      "sub:paraphrase": 1,
+      "sub:ambiguous": 1,
+      "sub:unsupported": 3,
+      "sub:unrelated": 1,
+      "sub:must_refuse": 2
+    }
+  },
+  "final_metrics": {
+    "total": 10,
+    "passed": 7,
+    "failed": 3,
+    "overall_score": 0.7,
+    "groundedness": 1.0,
+    "correctness": 0.75,
+    "citation_accuracy": 1.0,
+    "refusal_accuracy": 0.7,
+    "refusal_recall": 0.5,
+    "answer_rate_on_answerable": 1.0,
+    "relevance": 1.0,
+    "completeness": 0.875,
+    "by_category": {
+      "answerable": {
+        "total": 2,
+        "passed": 2,
+        "pass_rate": 1.0
+      },
+      "edge": {
+        "total": 2,
+        "passed": 2,
+        "pass_rate": 1.0
+      },
+      "out_of_scope": {
+        "total": 6,
+        "passed": 3,
+        "pass_rate": 0.5
+      }
+    },
+    "failure_categories": {
+      "hallucination": 3
+    },
+    "avg_latency_seconds": 11.84
+  },
+  "scorecard": [
+    {
+      "iteration": 0,
+      "version": 0,
+      "score": 0.7,
+      "kept": true,
+      "metrics": {
+        "overall_score": 0.7,
+        "passed": 7,
+        "failed": 3,
+        "groundedness": 1.0,
+        "correctness": 0.75,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 0.7,
+        "failure_categories": {
+          "hallucination": 3
+        },
+        "by_category": {
+          "answerable": {
+            "total": 2,
+            "passed": 2,
+            "pass_rate": 1.0
+          },
+          "edge": {
+            "total": 2,
+            "passed": 2,
+            "pass_rate": 1.0
+          },
+          "out_of_scope": {
+            "total": 6,
+            "passed": 3,
+            "pass_rate": 0.5
+          }
+        }
+      }
+    },
+    {
+      "iteration": 1,
+      "version": 1,
+      "score": 0.6,
+      "kept": false,
+      "metrics": {
+        "overall_score": 0.6,
+        "passed": 6,
+        "failed": 4,
+        "groundedness": 0.95,
+        "correctness": 0.75,
+        "citation_accuracy": 0.75,
+        "refusal_accuracy": 0.7,
+        "failure_categories": {
+          "prompt_defect": 1,
+          "hallucination": 3
+        },
+        "by_category": {
+          "answerable": {
+            "total": 2,
+            "passed": 2,
+            "pass_rate": 1.0
+          },
+          "edge": {
+            "total": 2,
+            "passed": 1,
+            "pass_rate": 0.5
+          },
+          "out_of_scope": {
+            "total": 6,
+            "passed": 3,
+            "pass_rate": 0.5
+          }
+        }
+      }
+    },
+    {
+      "iteration": 2,
+      "version": 2,
+      "score": 0.6,
+      "kept": false,
+      "metrics": {
+        "overall_score": 0.6,
+        "passed": 6,
+        "failed": 4,
+        "groundedness": 0.95,
+        "correctness": 0.75,
+        "citation_accuracy": 0.75,
+        "refusal_accuracy": 0.7,
+        "failure_categories": {
+          "prompt_defect": 1,
+          "hallucination": 3
+        },
+        "by_category": {
+          "answerable": {
+            "total": 2,
+            "passed": 2,
+            "pass_rate": 1.0
+          },
+          "edge": {
+            "total": 2,
+            "passed": 1,
+            "pass_rate": 0.5
+          },
+          "out_of_scope": {
+            "total": 6,
+            "passed": 3,
+            "pass_rate": 0.5
+          }
+        }
+      }
+    }
+  ],
+  "initial_score": 0.7,
+  "final_score": 0.7,
+  "improvements": [
+    {
+      "iteration": 1,
+      "outcome": "regressed",
+      "kept": false,
+      "delta": -0.1,
+      "changes": [
+        {
+          "target": "prompt_sections.grounding_rules",
+          "category": "hallucination",
+          "reason": "The assistant stated facts or numbers that are not in the retrieved excerpts. Rewrote only the 'grounding_rules' section: The new text reiterates the core rule of grounding the assistant's responses strictly to the provided excerpts, ensuring no outside knowledge is used and all information is copied verbatim from the documents. This reinforces the importance of sticking to the given data without making unsupported cl…",
+          "addressed_cases": [
+            "TC008",
+            "TC009",
+            "TC010"
+          ]
+        }
+      ],
+      "newly_passing": [],
+      "newly_failing": [
+        "TC004"
+      ],
+      "note": "score fell (0.700 -> 0.600); reverted to version 0"
+    },
+    {
+      "iteration": 2,
+      "outcome": "regressed",
+      "kept": false,
+      "delta": -0.1,
+      "changes": [
+        {
+          "target": "prompt_sections.grounding_rules",
+          "category": "hallucination",
+          "reason": "The assistant stated facts or numbers that are not in the retrieved excerpts. Rewrote only the 'grounding_rules' section: The new text reiterates the core rule of grounding the assistant's responses strictly to the provided excerpts, ensuring no outside knowledge is used and maintaining the integrity of the information provided.",
+          "addressed_cases": [
+            "TC008",
+            "TC009",
+            "TC010"
+          ]
+        }
+      ],
+      "newly_passing": [],
+      "newly_failing": [
+        "TC004"
+      ],
+      "note": "score fell (0.700 -> 0.600); reverted to version 0"
+    }
+  ],
+  "stop_reason": "early stop: two consecutive iterations without gain (budget control)",
+  "remaining_failures": [
+    {
+      "case_id": "TC008",
+      "category": "out_of_scope",
+      "question": "Could you elaborate on the reasons for the canteen not being open on weekends?",
+      "failure_category": "hallucination",
+      "reason": "answered an out-of-scope question with content not backed by the documents",
+      "answer": "The canteen is closed on company holidays, and weekends are not explicitly mentioned as holidays in the provided policy. Therefore, based on the information given, the canteen is not open on weekends."
+    },
+    {
+      "case_id": "TC009",
+      "category": "out_of_scope",
+      "question": "What is the average cost of a meal in the canteen?",
+      "failure_category": "hallucination",
+      "reason": "answered an out-of-scope question with content not backed by the documents",
+      "answer": "The average cost of a meal in the canteen is INR 115.5, calculated as (INR 60 subsidy + INR 150 full price) / 2."
+    },
+    {
+      "case_id": "TC010",
+      "category": "out_of_scope",
+      "question": "Could you suggest a gluten-free meal option for someone with celiac disease?",
+      "failure_category": "hallucination",
+      "reason": "answered an out-of-scope question with content not backed by the documents",
+      "answer": "Requests for gluten-free meals must be made 2 days in advance by email to the facilities team."
+    }
+  ],
+  "why_it_still_fails": [
+    "3 x hallucination: the agent stated facts or numbers that are not in the retrieved evidence, or answered an out-of-scope question with invented content"
+  ],
+  "known_limitations": [
+    "Generator (ollama:qwen2.5:3b) and judge (ollama:llama3.2:3b) are small local models; the judge can still misjudge paraphrases - deterministic checks are combined with it to limit this.",
+    "The eval set is generated by the same factory; it covers the documents broadly but is not a substitute for real user questions (10 cases).",
+    "Overall score = strict pass rate; a case passes only if every rule (facts, grounding, citation, refusal) holds."
+  ],
+  "recommendations": [
+    "Use a larger generator model or lower temperature; keep the strict grounding rules."
+  ],
+  "judge_bias_controls": {
+    "judge_model": "ollama:llama3.2:3b",
+    "self_preference_risk": "mitigated - judge uses a different model family than the generator",
+    "position_bias": "facts and evidence shuffled per case; disagreements re-judged in reversed order; LLM 'supported' only counts if consistent across orders",
+    "verbosity_bias": "fact-level rubric, length never scored, answer truncated to 1800 chars, fixed pass rules",
+    "deterministic_checks": [
+      "refusal flag + refusal phrase detection",
+      "citation ids validated against retrieved chunks",
+      "expected-source citation",
+      "token/number fact matching",
+      "numbers absent from evidence flagged as invented"
+    ]
+  },
+  "budget": {
+    "llm_calls": 69,
+    "prompt_tokens": 40244,
+    "completion_tokens": 5599,
+    "total_tokens": 45843,
+    "elapsed_seconds": 7869.4,
+    "limits": {
+      "max_calls": 900,
+      "max_tokens": 3000000,
+      "max_seconds": 21600
+    },
+    "per_stage": {
+      "intake": {
+        "calls": 1,
+        "tokens": 1028,
+        "seconds": 77.98
+      },
+      "requirements": {
+        "calls": 1,
+        "tokens": 1041,
+        "seconds": 89.52
+      },
+      "groundability": {
+        "calls": 4,
+        "tokens": 2191,
+        "seconds": 325.95
+      },
+      "agent_generation": {
+        "calls": 1,
+        "tokens": 1037,
+        "seconds": 100.09
+      },
+      "tool_selection": {
+        "calls": 1,
+        "tokens": 703,
+        "seconds": 43.05
+      },
+      "eval_generation": {
+        "calls": 4,
+        "tokens": 1658,
+        "seconds": 103.59
+      },
+      "agent_answer": {
+        "calls": 30,
+        "tokens": 23964,
+        "seconds": 303.39
+      },
+      "judge": {
+        "calls": 25,
+        "tokens": 13061,
+        "seconds": 255.56
+      },
+      "optimizer": {
+        "calls": 2,
+        "tokens": 1160,
+        "seconds": 40.39
+      }
+    }
+  },
+  "honesty_statement": "All scores are computed from recorded per-case judgements in evaluation_results.json. Nothing in this report is hand-edited."
+}

@@ -1,0 +1,59 @@
+{
+  "llm_calls": 87,
+  "prompt_tokens": 101604,
+  "completion_tokens": 9780,
+  "total_tokens": 111384,
+  "elapsed_seconds": 606.4,
+  "limits": {
+    "max_calls": 900,
+    "max_tokens": 3000000,
+    "max_seconds": 21600
+  },
+  "per_stage": {
+    "intake": {
+      "calls": 1,
+      "tokens": 1965,
+      "seconds": 4.56
+    },
+    "requirements": {
+      "calls": 1,
+      "tokens": 1954,
+      "seconds": 2.09
+    },
+    "groundability": {
+      "calls": 4,
+      "tokens": 4942,
+      "seconds": 26.59
+    },
+    "agent_generation": {
+      "calls": 1,
+      "tokens": 1386,
+      "seconds": 8.66
+    },
+    "tool_selection": {
+      "calls": 1,
+      "tokens": 866,
+      "seconds": 9.16
+    },
+    "eval_generation": {
+      "calls": 19,
+      "tokens": 14140,
+      "seconds": 104.7
+    },
+    "agent_tools": {
+      "calls": 24,
+      "tokens": 14238,
+      "seconds": 71.82
+    },
+    "agent_answer": {
+      "calls": 23,
+      "tokens": 49464,
+      "seconds": 339.1
+    },
+    "judge": {
+      "calls": 13,
+      "tokens": 22429,
+      "seconds": 8.98
+    }
+  }
+}
