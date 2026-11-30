@@ -19,7 +19,8 @@ It distrusts its own pipeline: every model output that matters is checked determ
 | | |
 |---|---|
 | **Live app** | https://forgeai-henna.vercel.app |
-| **Demo video** (4 min 46 s) | https://github.com/PragyanshSuman/ForgeAI/releases/download/v1.0/ForgeAI_demo.mp4 |
+| **Demo video** (4 min 46 s) | https://drive.google.com/file/d/14wx3vvFcgkCzOd1wLF49W9uofF2aRBhe/view?usp=sharing |
+| Demo video (backup download) | https://github.com/PragyanshSuman/ForgeAI/releases/download/v1.0/ForgeAI_demo.mp4 |
 | **Backend API** (OpenAPI docs) | https://forgeai-backend-303a.onrender.com/docs |
 | **Repository** | https://github.com/PragyanshSuman/ForgeAI |
 
